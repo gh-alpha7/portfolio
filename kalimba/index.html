@@ -73,6 +73,43 @@ h1{margin:0;font:400 clamp(30px,4.4vw,42px)/1.05 Marcellus,serif;letter-spacing:
 </div>
 
 <style>
+#ed{position:fixed;inset:0;z-index:30;display:grid;place-items:center;padding:12px;background:#05031299;backdrop-filter:blur(3px)}
+.edbox{width:min(540px,100%);max-height:calc(100svh - 24px);overflow:auto;padding:18px 18px 16px;border-radius:22px;background:#17113a;border:1px solid var(--line);box-shadow:0 30px 80px #000b;display:grid;gap:12px}
+.edbox h2{margin:0;font:400 24px Marcellus,serif;color:var(--gold)}
+.edbox label{display:grid;gap:4px;font-size:14px;color:var(--mute)}
+.edbox input,.edbox textarea{width:100%;min-height:44px;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:#0f0b28;color:var(--ink);font-size:16px}
+.edbox textarea{font-family:Outfit,sans-serif;line-height:1.6;resize:vertical}
+.edbox details{font-size:14px;color:var(--mute);background:var(--glass);border-radius:12px;padding:8px 12px}
+.edbox summary{cursor:pointer;color:var(--ink);min-height:28px}
+.edbox code{color:var(--gold);font-family:inherit;font-weight:600}
+.edbox .bpm{display:flex;align-items:center;gap:8px}
+.edbox .bpm input{width:96px}
+#edInfo{margin:-4px 0 0;font-size:14px;color:var(--mute)}
+#edInfo.bad{color:var(--saf)}
+.edrow{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
+.edrow button{min-height:44px;padding:0 16px;border-radius:12px;border:1px solid var(--line);background:var(--glass);font-weight:600}
+.edrow .main{background:linear-gradient(180deg,#ffd78f,var(--gold));color:#1d1030;border-color:transparent}
+.edrow .warn{color:var(--saf)}
+.edrow .sp{flex:1}
+</style>
+<div id="ed" hidden role="dialog" aria-modal="true" aria-labelledby="edT">
+  <div class="edbox">
+    <h2 id="edT">Apna gaana jodo</h2>
+    <label>Naam<input id="edName" maxlength="60" placeholder="Mera gaana"></label>
+    <label>Sur<textarea id="edText" rows="6" placeholder="1 1 5 5 6 6 5-2 4 4 3 3 2 2 1-2"></textarea></label>
+    <p id="edInfo"></p>
+    <details><summary>Kaise likhein?</summary>
+      <p><b>Number:</b> <code>1</code> se <code>7</code> = Sa se Ni. Beech wala sabse lamba tine <code>1</code> hai. Upar ke saptak ke liye <code>'</code> lagao: <code>1'</code>, <code>5'</code>, <code>1''</code> (<code>°</code> ya <code>*</code> bhi chalega).</p>
+      <p><b>Sargam:</b> <code>Sa Re Ga Ma Pa Dha Ni</code>, upar ke liye <code>Sa'</code>. <b>Letters:</b> <code>C D E</code> ya saptak ke saath <code>C5 G5</code>.</p>
+      <p><b>Lambai:</b> <code>5-2</code> = 2 beat, <code>5-.5</code> = aadha beat. <b>Ruko:</b> <code>-</code> ya <code>r</code>. Space, <code>|</code> aur nayi line se sur alag hote hain. Ye kalimba C major mein hai, isliye <code>#</code> wale sur nahi bajte.</p>
+    </details>
+    <label class="bpm">Tempo <input id="edBpm" type="number" min="40" max="220" value="100" inputmode="numeric"> BPM</label>
+    <div class="edrow"><button id="edDel" class="warn">Hatao</button><span class="sp"></span><button id="edPlay">▶ Suno</button><button id="edCopy">Copy</button><button id="edCancel">Radd</button><button id="edSave" class="main">Save</button></div>
+    <p class="lbl" style="margin:0">Gaane isi browser mein save hote hain.</p>
+  </div>
+</div>
+
+<style>
 .ctx{max-width:1180px;width:100%;margin:0 auto;padding:4px 16px 6px;display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;justify-content:center;min-height:56px}
 .ctx select,.ctx .btn{min-height:44px;border-radius:14px;border:1px solid var(--line);background:#1b1440;padding:0 14px;font-size:16px}
 .ctx select{max-width:100%}
@@ -86,6 +123,7 @@ h1{margin:0;font:400 clamp(30px,4.4vw,42px)/1.05 Marcellus,serif;letter-spacing:
 </style>
 <section class="ctx" aria-label="Controls">
   <select id="song" data-for="learn rain type" aria-label="Gaana"></select>
+  <button class="btn" id="editSong" data-for="learn rain type" aria-label="Apna gaana badlo" title="Apna gaana badlo">✎ Badlo</button>
   <span class="grp" data-for="free"><button class="btn" id="rec">● Record</button><button class="btn" id="play" disabled>▶ Suno</button></span>
   <span class="grp" data-for="learn"><button class="btn" id="restart">↺ Shuru se</button><button class="btn main" id="auto">▶ Sun ke dekho</button></span>
   <select id="speed" data-for="rain" aria-label="Speed"><option value=".7">Dheere</option><option value="1" selected>Madhyam</option><option value="1.3">Tez</option></select>
@@ -204,6 +242,12 @@ const SONGS=[
  {id:'mary',name:'Mary Had a Little Lamb',bpm:110,s:'E5 D5 C5 D5 E5 E5 E5-2 D5 D5 D5-2 E5 G5 G5-2 E5 D5 C5 D5 E5 E5 E5 E5 D5 D5 E5 D5 C5-4'},
  {id:'jacques',name:'Frère Jacques',bpm:115,s:'C5 D5 E5 C5 C5 D5 E5 C5 E5 F5 G5-2 E5 F5 G5-2 G5-.5 A5-.5 G5-.5 F5-.5 E5 C5 G5-.5 A5-.5 G5-.5 F5-.5 E5 C5 C5 G4 C5-2 C5 G4 C5-2'},
  {id:'grace',name:'Amazing Grace',bpm:90,s:'G4 C5-2 E5-.5 C5-.5 E5-2 D5 C5-2 A4 G4-2 G4 C5-2 E5-.5 C5-.5 E5-2 D5 G5-5 E5 G5-1.5 E5-.5 G5-.5 E5-.5 C5-2 G4 A4-1.5 C5-.5 C5-.5 A4-.5 G4-2 G4 C5-2 E5-.5 C5-.5 E5-2 D5 C5-3'},
+ {id:'canon',name:'Canon in D (Pachelbel)',bpm:84,s:'E5-2 D5-2 C5-2 B4-2 A4-2 G4-2 A4-2 B4-2 C5-2 B4-2 A4-2 G4-2 F4-2 E4-2 F4-2 D4-2 C5 E5 G5 F5 E5 C5 E5 D5 C5 A4 C5 G5 F5 A5 G5 F5 E5-2 D5-2 C5-4'},
+ {id:'auld',name:'Auld Lang Syne',bpm:96,s:'G4 C5-1.5 C5-.5 C5 E5 D5-1.5 C5-.5 D5 E5 C5-1.5 C5-.5 E5 G5 A5-3 A5 G5-1.5 E5-.5 E5 C5 D5-1.5 C5-.5 D5 E5 C5-1.5 A4-.5 A4 G4 C5-3'},
+ {id:'brahms',name:'Brahms Lullaby',bpm:96,s:'E5-.5 E5-.5 G5-2 E5-.5 E5-.5 G5-2 E5-.5 G5-.5 C6 B5-1.5 A5-.5 A5 G5 D5-.5 E5-.5 F5 D5 D5-.5 E5-.5 F5-2 D5-.5 F5-.5 B5-.5 A5-.5 G5 B5 C6-2 C5-.5 C5-.5 C6-2 A5-.5 F5-.5 G5-2 E5-.5 C5-.5 F5 G5 A5 G5-2 C5-.5 C5-.5 C6-2 A5-.5 F5-.5 G5-2 E5-.5 C5-.5 F5 E5 D5 C5-3'},
+ {id:'saints',name:'When the Saints Go Marching In',bpm:150,s:'C5 E5 F5 G5-4 C5 E5 F5 G5-4 C5 E5 F5 G5-2 E5-2 C5-2 E5-2 D5-4 E5 E5 D5 C5-3 C5 E5 G5-2 G5 F5-3 E5 F5 G5-2 E5-2 C5-2 D5-2 C5-4'},
+ {id:'london',name:'London Bridge',bpm:110,s:'G5-1.5 A5-.5 G5 F5 E5 F5 G5-2 D5 E5 F5-2 E5 F5 G5-2 G5-1.5 A5-.5 G5 F5 E5 F5 G5-2 D5-2 G5-2 E5 C5-3'},
+ {id:'row',name:'Row Row Row Your Boat',bpm:100,s:'C5-1.5 C5-1.5 C5 D5-.5 E5-1.5 E5 D5-.5 E5 F5-.5 G5-3 C6-.5 C6-.5 C6-.5 G5-.5 G5-.5 G5-.5 E5-.5 E5-.5 E5-.5 C5-.5 C5-.5 C5-.5 G5 F5-.5 E5 D5-.5 C5-3'},
  {id:'sargam',name:'Sa Re Ga Ma (sargam)',bpm:120,s:'C5 D5 E5 F5 G5 A5 B5 C6-2 C6 B5 A5 G5 F5 E5 D5 C5-2'}
 ].map(x=>({...x,notes:x.s.split(/\s+/).map(t=>{const[n,b]=t.split('-');return{n,b:b?+b:1}})}));
 
@@ -357,7 +401,10 @@ const up=()=>{down=false;lastCol=null};
 addEventListener('pointerup',up);addEventListener('pointercancel',up);
 
 addEventListener('keydown',e=>{
+  if(e.key==='Escape'&&!$('ed').hidden){closeEd();return}
   if(e.key==='Escape'&&!$('sheet').hidden){toggleSheet(false);return}
+  if(!$('ed').hidden)return;
+  if(e.target.matches('textarea,input:not(#tin):not([type=range])'))return;
   if(e.ctrlKey||e.metaKey||e.altKey)return;
   if(e.target.tagName==='SELECT'||e.target.type==='range')return;
   if(mode==='type'){
@@ -386,9 +433,84 @@ $('keySw').onclick=()=>{showKeys=!showKeys;syncSettings()};
 $('vol').oninput=e=>{if(master)master.gain.value=+e.target.value};
 
 /* ---------- controls ---------- */
-$('song').innerHTML=SONGS.map(s=>`<option value="${s.id}">${s.name}</option>`).join('');
-const curSong=()=>SONGS.find(s=>s.id===$('song').value)||SONGS[0];
-$('song').onchange=()=>{stopAll();if(mode==='learn')learnReset();if(mode==='rain')introRain();if(mode==='type')introType()};
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let userSongs=[];
+try{userSongs=(JSON.parse(localStorage.getItem('kalimba-songs')||'[]')||[]).filter(u=>u&&u.id&&typeof u.s==='string')}catch(e){}
+const saveUser=()=>{try{localStorage.setItem('kalimba-songs',JSON.stringify(userSongs))}catch(e){}};
+const allSongs=()=>SONGS.concat(userSongs.map(u=>({id:u.id,name:u.name,bpm:u.bpm,user:true,notes:parseTab(u.s).notes})));
+const curSong=()=>{const a=allSongs(),s=a.find(x=>x.id===$('song').value)||SONGS[0];return s.notes.length?s:SONGS[0]};
+let prevSong=SONGS[0].id;
+function fillSongs(sel){
+  const o=x=>`<option value="${esc(x.id)}">${esc(x.name)}</option>`;
+  $('song').innerHTML=`<optgroup label="Mashhoor dhunein">${SONGS.map(o).join('')}</optgroup>`+
+    (userSongs.length?`<optgroup label="Apne gaane">${userSongs.map(o).join('')}</optgroup>`:'')+
+    `<option value="__new">+ Apna gaana jodo…</option>`;
+  $('song').value=allSongs().some(x=>x.id===sel)?sel:SONGS[0].id;prevSong=$('song').value;editBtn();
+}
+function editBtn(){$('editSong').hidden=mode==='free'||!userSongs.some(u=>u.id===$('song').value)}
+function songChanged(){stopAll();editBtn();if(mode==='learn')learnReset();if(mode==='rain')introRain();if(mode==='type')introType()}
+$('song').onchange=()=>{
+  if($('song').value==='__new'){$('song').value=prevSong;openEd(null);return}
+  prevSong=$('song').value;songChanged();
+};
+$('editSong').onclick=()=>openEd(userSongs.find(u=>u.id===$('song').value)||null);
+
+/* ---------- apna gaana: parser + editor ---------- */
+const SARI={sa:0,re:1,ri:1,ga:2,ma:3,pa:4,dha:5,dh:5,ni:6};
+function parseTab(src){
+  const notes=[],errors=[];
+  for(const raw of String(src).replace(/[|,;\n\r\t]+/g,' ').split(' ')){
+    if(!raw)continue;
+    let tok=raw,b=1;
+    const di=tok.search(/[-:](\d+(\.\d+)?|\.\d+)$/);
+    if(di>0){b=parseFloat(tok.slice(di+1));tok=tok.slice(0,di)}
+    if(/^(-+|_|r|0)$/i.test(tok)){notes.push({n:'r',b:tok.length>1&&/^-+$/.test(tok)?tok.length:b});continue}
+    if(tok.includes('#')){errors.push(raw);continue}
+    const up=(tok.match(/['°*^•\u0307]/g)||[]).length;tok=tok.replace(/['°*^•\u0307]/g,'');
+    let d=-1,o=4+up,m;
+    if(/^[1-7]$/.test(tok))d=+tok-1;
+    else if(m=tok.match(/^([a-g])([4-6])?$/i)){d=LET.indexOf(m[1].toUpperCase());if(m[2])o=+m[2]+up}
+    else if(tok.toLowerCase() in SARI)d=SARI[tok.toLowerCase()];
+    const n=d<0?'':LET[d]+o;
+    if(!ASC.includes(n)){errors.push(raw);continue}
+    notes.push({n,b:b>0&&b<=16?b:1});
+  }
+  return{notes,errors};
+}
+let edId=null,delArm=false;
+function edCheck(){
+  const r=parseTab($('edText').value),c=r.notes.filter(x=>x.n!=='r').length,info=$('edInfo');
+  info.classList.toggle('bad',r.errors.length>0);
+  info.textContent=r.errors.length?`Ye samajh nahi aaye: ${r.errors.slice(0,6).join('  ')}${r.errors.length>6?' …':''}`:c?`${c} sur taiyaar`:'Upar sur likho, jaise 1 2 3 ya Sa Re Ga';
+  return r;
+}
+function openEd(u){
+  stopAll();edId=u?u.id:null;delArm=false;
+  $('edT').textContent=u?'Gaana badlo':'Apna gaana jodo';
+  $('edName').value=u?u.name:'';$('edText').value=u?u.s:'';$('edBpm').value=u?u.bpm:100;
+  $('edDel').hidden=!u;$('edDel').textContent='Hatao';
+  edCheck();$('ed').hidden=false;setTimeout(()=>$('edName').focus(),0);
+}
+function closeEd(){stopTimers();$('ed').hidden=true;$('song').focus()}
+$('edText').addEventListener('input',edCheck);
+$('edCancel').onclick=closeEd;
+$('ed').addEventListener('pointerdown',e=>{if(e.target===$('ed'))closeEd()});
+$('edPlay').onclick=()=>{
+  stopTimers();const r=edCheck(),spb=60000/Math.min(220,Math.max(40,+$('edBpm').value||100));let t=100;
+  r.notes.forEach(x=>{if(x.n!=='r')timers.push(setTimeout(()=>sound(x.n),t));t+=x.b*spb});
+};
+$('edCopy').onclick=async()=>{try{await navigator.clipboard.writeText($('edText').value);$('edCopy').textContent='Copied'}catch(e){$('edCopy').textContent='Copy nahi hua'}setTimeout(()=>$('edCopy').textContent='Copy',1500)};
+$('edSave').onclick=()=>{
+  const r=edCheck();
+  if(!r.notes.some(x=>x.n!=='r')){$('edInfo').classList.add('bad');$('edInfo').textContent='Kam se kam ek sur likho.';$('edText').focus();return}
+  const rec={id:edId||'u'+Date.now(),name:$('edName').value.trim()||'Mera gaana',bpm:Math.min(220,Math.max(40,+$('edBpm').value||100)),s:$('edText').value.trim()};
+  const i=userSongs.findIndex(u=>u.id===rec.id);if(i>=0)userSongs[i]=rec;else userSongs.push(rec);
+  saveUser();closeEd();fillSongs(rec.id);if(mode==='free')setMode('learn');else songChanged();
+};
+$('edDel').onclick=()=>{
+  if(!delArm){delArm=true;$('edDel').textContent='Pakka hatao?';return}
+  userSongs=userSongs.filter(u=>u.id!==edId);saveUser();closeEd();fillSongs(SONGS[0].id);songChanged();
+};
 ['speed','wpm','dur'].forEach(id=>$(id).addEventListener('change',()=>{if(mode==='rain'&&!rain.run)introRain();if(mode==='type'&&!typ.run)introType()}));
 
 function stopTimers(){timers.forEach(clearTimeout);timers=[]}
@@ -410,6 +532,7 @@ function setMode(m){
   document.querySelectorAll('#tabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.m===m));
   document.querySelectorAll('[data-for]').forEach(el=>el.hidden=!el.dataset.for.split(' ').includes(m));
   $('lane').hidden=m!=='type';
+  editBtn();
   hud('');
   if(m==='learn')learnReset();
   if(m==='rain')introRain();
@@ -602,15 +725,17 @@ const msgTop=()=>{if(mode!=='type')$('msg').style.top=''};
 new MutationObserver(msgTop).observe($('msg'),{attributes:true,attributeFilter:['hidden']});
 
 /* ---------- boot ---------- */
-HOT?.snapshot(()=>({mode,song:$('song').value,labels:labelMode,keys:showKeys,rev:revOn}));
+HOT?.snapshot(()=>({mode,song:$('song').value,labels:labelMode,keys:showKeys,rev:revOn,
+  ed:$('ed').hidden?null:{id:edId,name:$('edName').value,text:$('edText').value,bpm:$('edBpm').value}}));
 function start(d){
   d=d||{};
-  if(d.song&&SONGS.some(s=>s.id===d.song))$('song').value=d.song;
+  fillSongs(d.song);
   if(d.labels)labelMode=d.labels;
   if(typeof d.keys==='boolean')showKeys=d.keys;
   if(typeof d.rev==='boolean')revOn=d.rev;
   syncSettings();drawLabels();
   setMode(d.mode||'free');
+  if(d.ed){openEd(userSongs.find(u=>u.id===d.ed.id)||null);$('edName').value=d.ed.name||'';$('edText').value=d.ed.text||'';$('edBpm').value=d.ed.bpm||100;edCheck()}
 }
 HOT?.ready?HOT.ready(start):start(HOT?.data??{});
 }
