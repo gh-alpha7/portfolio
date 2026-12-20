@@ -65,6 +65,9 @@ h1{margin:0;font:400 clamp(30px,4.4vw,42px)/1.05 Marcellus,serif;letter-spacing:
 .vol{display:grid;gap:4px}
 .vol input{width:100%;height:44px;accent-color:var(--gold)}
 .lbl{font-size:14px;color:var(--mute)}
+.krow{display:flex;gap:8px}
+.krow button{flex:1;min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--glass);font-weight:600}
+.krow button:disabled{opacity:.35;cursor:default}
 </style>
 <div id="sheet" hidden role="dialog" aria-label="Settings">
   <h2>Settings</h2>
@@ -72,6 +75,7 @@ h1{margin:0;font:400 clamp(30px,4.4vw,42px)/1.05 Marcellus,serif;letter-spacing:
     <div class="seg" id="lab"><button data-v="sar">Sa Re Ga</button><button data-v="num">1 2 3</button><button data-v="let">C D E</button></div></div>
   <button class="sw" id="revSw" role="switch" aria-checked="true">Goonj (reverb)<i></i></button>
   <button class="sw" id="keySw" role="switch" aria-checked="true">Keyboard ke akshar dikhao<i></i></button>
+  <div class="krow"><button id="remapBtn">⌨ Keys badlo</button><button id="keyReset">Default keys</button></div>
   <label class="vol"><span class="lbl">Awaaz</span><input type="range" id="vol" min="0" max="1" step="0.05" value="0.8"></label>
 </div>
 
@@ -155,6 +159,10 @@ h1{margin:0;font:400 clamp(30px,4.4vw,42px)/1.05 Marcellus,serif;letter-spacing:
 #hud .st span{font-size:12px;color:var(--mute)}
 #hud .orb{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;font:600 14px/1 Outfit;color:#1d1030;background:radial-gradient(circle at 35% 30%,#fff9,var(--c) 60%);box-shadow:0 0 14px var(--c);opacity:.55;transform:scale(.85)}
 #hud .orb.now{opacity:1;transform:scale(1.1)}
+#hud .msg{flex:1 1 100%;text-align:center;font:400 19px/1.3 Marcellus,serif;color:var(--ink)}
+#hud .msg b{color:var(--gold);font-family:Outfit,sans-serif}
+#hud .hb{pointer-events:auto;min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:#1b1440;font-weight:600}
+#hud .hb.main{background:linear-gradient(180deg,#ffd78f,var(--gold));color:#1d1030;border-color:transparent}
 #hud .pb{flex:1 1 100%;height:3px;border-radius:9px;background:#ffffff1a;overflow:hidden}
 #hud .pb i{display:block;height:100%;background:var(--gold);transition:width .25s}
 #msg{position:absolute;z-index:5;left:50%;top:clamp(56px,9vh,90px);transform:translateX(-50%);width:min(420px,calc(100% - 24px));padding:18px 20px;border-radius:22px;text-align:center;background:#150f34e8;border:1px solid var(--line);box-shadow:0 20px 60px #0008;backdrop-filter:blur(6px)}
@@ -207,6 +215,9 @@ h1{margin:0;font:400 clamp(30px,4.4vw,42px)/1.05 Marcellus,serif;letter-spacing:
   @keyframes pulse{50%{opacity:.3}}
   .key{height:28px;display:grid;place-items:end center;font:600 11px Outfit,sans-serif;color:#f6dfb0;text-transform:uppercase;opacity:.75;pointer-events:none}
   body.nokeys .key{visibility:hidden}
+  body.remap .key{visibility:visible;opacity:1;color:var(--gold);font-size:13px}
+  .key.new{animation:knew .6s ease-out}
+  @keyframes knew{30%{transform:scale(1.8);color:#fff}}
   .hole{position:relative;width:clamp(58px,11vw,92px);aspect-ratio:1;margin:12px auto 0}
   .hole svg{position:absolute;inset:-28%;width:156%;height:156%}
   .hole::before{content:"";position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle,#050208 58%,#1a0a06 74%);box-shadow:inset 0 6px 14px #000,0 0 0 2px #f2c46d66}
@@ -229,8 +240,10 @@ const $=id=>document.getElementById(id);
 const LAYOUT=['D6','B5','G5','E5','C5','A4','F4','D4','C4','E4','G4','B4','D5','F5','A5','C6','E6'];
 const ASC=['C4','D4','E4','F4','G4','A4','B4','C5','D5','E5','F5','G5','A5','B5','C6','D6','E6'];
 const KEYS='zxcvbnmasdfghjqwe';
-const KEY2NOTE={},NOTE2KEY={};
-ASC.forEach((n,i)=>{KEY2NOTE[KEYS[i]]=n;NOTE2KEY[n]=KEYS[i]});
+const KEY2NOTE={},NOTE2KEY={},DEFKEYS={};
+ASC.forEach((n,i)=>{DEFKEYS[n]=KEYS[i];KEY2NOTE[KEYS[i]]=n;NOTE2KEY[n]=KEYS[i]});
+let keyMap={...DEFKEYS};
+try{const m=JSON.parse(localStorage.getItem('kalimba-keys')||'null');if(m&&ASC.every(n=>typeof m[n]==='string'&&m[n].length===1)&&new Set(ASC.map(n=>m[n])).size===ASC.length)keyMap=m}catch(e){}
 const LET='CDEFGAB',SAR=['Sa','Re','Ga','Ma','Pa','Dha','Ni'];
 const CHAKRA=['#ff4d5a','#ff8a3d','#ffd04d','#4fd18f','#45b3ff','#7a7cff','#c27bff'];
 const deg=n=>LET.indexOf(n[0]),oct=n=>+n[1];
@@ -412,6 +425,7 @@ const sound=n=>{pluck(n);flash(n)};
 let recOn=false,recBuf=[],recT0=0,timers=[];
 function press(n){
   sound(n);
+  if(remap.on){remap.note=n;remapHud();return}
   if(recOn)recBuf.push([performance.now()-recT0,n]);
   if(mode==='learn')learnHit(n);else if(mode==='rain')rainHit(n);
 }
@@ -429,6 +443,12 @@ addEventListener('keydown',e=>{
   if(e.key==='Escape'&&!$('ed').hidden){closeEd();return}
   if(e.key==='Escape'&&!$('sheet').hidden){toggleSheet(false);return}
   if(!$('ed').hidden)return;
+  if(remap.on){
+    if(e.key==='Escape'){if(remap.note){remap.note=null;remapHud()}else endRemap();return}
+    if(remap.note&&e.key.length===1&&e.key!==' '&&!e.ctrlKey&&!e.metaKey&&!e.altKey){e.preventDefault();assignKey(e.key);return}
+    if(!remap.note){const n=KEY2NOTE[e.key.toLowerCase()];if(n&&!e.repeat){e.preventDefault();press(n)}}
+    return;
+  }
   if(e.target.matches('textarea,input:not(#tin):not([type=range])'))return;
   if(e.ctrlKey||e.metaKey||e.altKey)return;
   if(e.target.tagName==='SELECT'||e.target.type==='range')return;
@@ -442,6 +462,42 @@ addEventListener('keydown',e=>{
   if(n){e.preventDefault();press(n);return}
   if(e.key==='Enter'&&mode==='rain'&&!rain.run){e.preventDefault();startRain()}
 });
+
+/* ---------- apni keys (custom key map) ---------- */
+const remap={on:false,note:null,last:''};
+const isDefaultKeys=()=>ASC.every(n=>keyMap[n]===DEFKEYS[n]);
+function applyKeys(){
+  for(const k in KEY2NOTE)delete KEY2NOTE[k];
+  ASC.forEach(n=>{NOTE2KEY[n]=keyMap[n];KEY2NOTE[keyMap[n]]=n});
+  document.querySelectorAll('.col').forEach(c=>c.querySelector('.key').textContent=keyMap[c.dataset.n]);
+  $('keyReset').disabled=isDefaultKeys();
+  $('hint').innerHTML=!fine?'Tine pe tap karo, ya ungli ghuma ke glide karo':isDefaultKeys()?'Tap karo ya glide karo · keyboard <kbd>Z</kbd>–<kbd>M</kbd> <kbd>A</kbd>–<kbd>J</kbd> <kbd>Q</kbd><kbd>W</kbd><kbd>E</kbd>':'Tap karo ya glide karo · keyboard: har tine ke neeche likhi tumhari keys';
+}
+const saveKeys=()=>{try{if(isDefaultKeys())localStorage.removeItem('kalimba-keys');else localStorage.setItem('kalimba-keys',JSON.stringify(keyMap))}catch(e){}};
+function remapHud(){
+  document.querySelectorAll('.tine.next').forEach(t=>t.classList.remove('next'));
+  if(remap.note){
+    tineOf[remap.note].classList.add('next');
+    hud(`<div class="msg">Ab <b>${label(remap.note).replace(/<[^>]+>|&nbsp;/g,'')}</b> ke liye koi bhi key dabao</div><button class="hb" data-r="back">Radd</button>`);
+  }else{
+    hud(`<div class="msg">${remap.last||'Jis tine ki key badalni hai, us pe tap karo'}</div><button class="hb" data-r="reset">Default keys</button><button class="hb main" data-r="done">Ho gaya</button>`);
+  }
+}
+function startRemap(){toggleSheet(false);stopAll();remap.on=true;remap.note=null;remap.last='';document.body.classList.add('remap');remapHud()}
+function endRemap(){remap.on=false;remap.note=null;document.body.classList.remove('remap');document.querySelectorAll('.tine.next').forEach(t=>t.classList.remove('next'));hud('');if(mode==='learn')learnShow()}
+function assignKey(k){
+  k=k.toLowerCase();const n=remap.note,old=keyMap[n],other=ASC.find(x=>x!==n&&keyMap[x]===k);
+  if(other)keyMap[other]=old;
+  keyMap[n]=k;saveKeys();applyKeys();
+  [n,other].forEach(x=>{if(!x)return;const el=document.querySelector(`.col[data-n="${x}"] .key`);el.classList.remove('new');void el.offsetWidth;el.classList.add('new')});
+  const nm=x=>label(x).replace(/<[^>]+>|&nbsp;/g,'');
+  remap.last=`<b>${nm(n)}</b> = ${k.toUpperCase()}`+(other?` · <b>${nm(other)}</b> ko ${old.toUpperCase()} mil gaya`:'')+' · agla tine chuno';
+  remap.note=null;remapHud();
+}
+function resetKeys(){keyMap={...DEFKEYS};saveKeys();applyKeys();if(remap.on){remap.last='Default keys wapas aa gayi';remapHud()}}
+$('hud').addEventListener('click',e=>{const b=e.target.closest('[data-r]');if(!b)return;const a=b.dataset.r;if(a==='done')endRemap();else if(a==='reset')resetKeys();else{remap.note=null;remapHud()}});
+$('remapBtn').onclick=startRemap;
+$('keyReset').onclick=resetKeys;
 
 /* ---------- settings sheet ---------- */
 function toggleSheet(open){$('sheet').hidden=!open;$('gear').setAttribute('aria-expanded',open)}
@@ -547,7 +603,6 @@ $('rec').onclick=()=>{
   hud(recOn?'<div class="st"><b style="color:var(--saf)">●</b><span>Record ho raha hai</span></div>':'');
 };
 $('play').onclick=()=>{stopTimers();recBuf.forEach(([t,n])=>timers.push(setTimeout(()=>sound(n),t+120)))};
-$('hint').innerHTML=fine?'Tap karo ya glide karo · keyboard <kbd>Z</kbd>–<kbd>M</kbd> <kbd>A</kbd>–<kbd>J</kbd> <kbd>Q</kbd><kbd>W</kbd><kbd>E</kbd>':'Tine pe tap karo, ya ungli ghuma ke glide karo';
 $('soundPill').onclick=()=>{unlock();setTimeout(()=>{if(ctx&&ctx.state==='running')pluck('C5',.7)},60)};
 $('stop').onclick=()=>{
   if(rain.run)endRain(true);else if(typ.run)endType(true);
@@ -573,6 +628,7 @@ $('tabs').addEventListener('keydown',e=>{
 });
 
 function stopAll(){
+  if(remap.on)endRemap();
   stopTimers();stopAuto();
   if(rain.run){rain.run=false}
   if(typ.run){typ.run=false;cancelAnimationFrame(typ.raf)}
@@ -759,7 +815,7 @@ function start(d){
   if(d.labels)labelMode=d.labels;
   if(typeof d.keys==='boolean')showKeys=d.keys;
   if(typeof d.rev==='boolean')revOn=d.rev;
-  syncSettings();drawLabels();
+  syncSettings();drawLabels();applyKeys();
   setMode(d.mode||'free');
   if(d.ed){openEd(userSongs.find(u=>u.id===d.ed.id)||null);$('edName').value=d.ed.name||'';$('edText').value=d.ed.text||'';$('edBpm').value=d.ed.bpm||100;edCheck()}
 }
