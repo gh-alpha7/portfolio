@@ -147,6 +147,7 @@ h1{margin:0;font:400 clamp(30px,4.4vw,42px)/1.05 Marcellus,serif;letter-spacing:
 #mandala g.breathe{transform-origin:0 0;animation:breathe 9s ease-in-out infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
 @keyframes breathe{50%{transform:scale(1.04)}}
+#soundPill{position:absolute;z-index:6;left:50%;top:10px;transform:translateX(-50%);min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--gold);background:#1b1440f2;color:var(--ink);font-weight:600;box-shadow:0 0 24px #f2c46d55;max-width:calc(100% - 24px)}
 #fx{position:absolute;inset:0;width:100%;height:100%;z-index:3;pointer-events:none}
 #hud{position:absolute;z-index:4;top:8px;left:50%;transform:translateX(-50%);display:flex;gap:6px 22px;align-items:center;justify-content:center;flex-wrap:wrap;width:calc(100% - 24px);max-width:760px;pointer-events:none}
 #hud .st{text-align:center;line-height:1.05}
@@ -180,6 +181,7 @@ h1{margin:0;font:400 clamp(30px,4.4vw,42px)/1.05 Marcellus,serif;letter-spacing:
   <div id="aura"></div>
   <svg id="mandala" viewBox="-100 -100 200 200" aria-hidden="true"></svg>
   <div id="hud" aria-live="polite"></div>
+  <button id="soundPill" hidden>Awaaz chalu karne ke liye yahan tap karo</button>
   <div id="lane" hidden><div id="strip"></div><input id="tin" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Typing"></div>
   <div id="msg" hidden></div>
 
@@ -300,6 +302,25 @@ function audio(){
   const nd=noiseBuf.getChannelData(0);for(let i=0;i<nd.length;i++)nd[i]=Math.random()*2-1;
   return ctx;
 }
+/* phones: unlock audio on a real gesture (touch pointerdown doesn't count on Android),
+   and on iPhone switch to "playback" so the silent switch doesn't mute the page */
+const SILENT='data:audio/wav;base64,UklGRkQDAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YSADAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgA==';
+let silentEl=null;
+function unlock(){
+  try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch(e){}
+  audio();
+  if(ctx.state!=='running'){ctx.resume().then(syncSoundPill,()=>{})}
+  try{const b=ctx.createBuffer(1,1,22050),s=ctx.createBufferSource();s.buffer=b;s.connect(ctx.destination);s.start(0)}catch(e){}
+  if(!silentEl){try{silentEl=new Audio(SILENT);silentEl.loop=true;silentEl.setAttribute('playsinline','');silentEl.play().catch(()=>{})}catch(e){}}
+  else if(silentEl.paused)silentEl.play().catch(()=>{});
+  syncSoundPill();
+}
+['touchend','pointerup','click','keydown'].forEach(t=>addEventListener(t,unlock,{capture:true,passive:true}));
+function syncSoundPill(){
+  const pill=$('soundPill');if(!pill)return;
+  pill.hidden=!ctx||ctx.state==='running';
+}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&ctx&&ctx.state!=='running')syncSoundPill()});
 function impulse(sec){
   const r=ctx.sampleRate,len=r*sec|0,b=ctx.createBuffer(2,len,r);
   for(let c=0;c<2;c++){const d=b.getChannelData(c);for(let i=0;i<len;i++)d[i]=(Math.random()*2-1)*(1-i/len)**3.6}
@@ -307,6 +328,7 @@ function impulse(sec){
 }
 function pluck(n,vel=1){
   audio();
+  if(ctx.state!=='running'){ctx.resume().then(()=>{syncSoundPill();if(ctx.state==='running')pluck(n,vel)},()=>{});setTimeout(syncSoundPill,400);return}
   const f=freq(n),t=ctx.currentTime+.004;
   const dur=Math.max(1.2,Math.min(3.8,3.8-(f-260)/460));
   const out=ctx.createGain();out.gain.value=vel;
@@ -328,7 +350,7 @@ function pluck(n,vel=1){
   s.connect(bp);bp.connect(g);g.connect(out);s.start(t);s.stop(t+.05);
 }
 function thud(){
-  audio();const t=ctx.currentTime,o=ctx.createOscillator(),g=ctx.createGain();
+  audio();if(ctx.state!=='running')return;const t=ctx.currentTime,o=ctx.createOscillator(),g=ctx.createGain();
   o.type='triangle';o.frequency.setValueAtTime(140,t);o.frequency.exponentialRampToValueAtTime(60,t+.12);
   g.gain.setValueAtTime(.2,t);g.gain.exponentialRampToValueAtTime(.0001,t+.15);
   o.connect(g);g.connect(master);o.start(t);o.stop(t+.2);
@@ -526,6 +548,7 @@ $('rec').onclick=()=>{
 };
 $('play').onclick=()=>{stopTimers();recBuf.forEach(([t,n])=>timers.push(setTimeout(()=>sound(n),t+120)))};
 $('hint').innerHTML=fine?'Tap karo ya glide karo · keyboard <kbd>Z</kbd>–<kbd>M</kbd> <kbd>A</kbd>–<kbd>J</kbd> <kbd>Q</kbd><kbd>W</kbd><kbd>E</kbd>':'Tine pe tap karo, ya ungli ghuma ke glide karo';
+$('soundPill').onclick=()=>{unlock();setTimeout(()=>{if(ctx&&ctx.state==='running')pluck('C5',.7)},60)};
 $('stop').onclick=()=>{
   if(rain.run)endRain(true);else if(typ.run)endType(true);
 };
