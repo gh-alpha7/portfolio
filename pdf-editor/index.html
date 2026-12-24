@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PDF text editor</title>
+<meta name="claude:search" content="A PDF editor that runs in the browser. Open a PDF, click any line to change its words, font, size or colour, add or move text, cover an area, rotate or delete pages, then download the new PDF. White pages sit on a light blue desk with a red pencil accent. Similar to an online PDF text editor or PDF modifier.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--desk:light-dark(#a9dcec,#0f3440);--bar:light-dark(#fff,#0a222b);--ink:light-dark(#10262e,#e6f5f9);--soft:light-dark(#43606a,#a3c3cc);--line:light-dark(#c9dde3,#24505d);--red:light-dark(#cf2233,#ff6b74);--on:light-dark(#fff,#2a0507);--tint:light-dark(#e6f5fa,#163f4c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--desk);color:var(--ink);font:16px/1.5 "Schibsted Grotesk",system-ui,sans-serif;display:flex;flex-direction:column;overflow:hidden}
+button,select,input{font:inherit;color:inherit}
+button,.btn{height:44px;padding:0 14px;border:1px solid var(--line);border-radius:8px;background:var(--bar);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;white-space:nowrap;flex:none}
+button:hover:not(:disabled),.btn:hover{background:var(--tint)}button:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.main{background:var(--red);border-color:var(--red);color:var(--on);font-weight:700}.main:hover:not(:disabled){background:var(--red);filter:brightness(1.08)}
+[aria-pressed=true]{background:var(--ink);color:var(--bar);border-color:var(--ink)}[aria-pressed=true]:hover{background:var(--ink)!important}
+svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+[hidden]{display:none!important}.ico{width:44px;padding:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{background:var(--bar);padding:10px max(16px,env(safe-area-inset-left,0px));border-bottom:1px solid var(--line);z-index:5}
+.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.row+.row{margin-top:8px}
+h1{font-size:20px;line-height:1.1;margin:0;font-weight:700}
+#name{color:var(--soft);font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:36ch}
+.sp{flex:1}.grp{display:flex;gap:4px}#fmt select,#fmt input[type=number]{height:44px;border:1px solid var(--line);border-radius:8px;background:var(--bar);padding:0 8px}
+#size{width:76px}#color{width:44px;height:44px;padding:4px;border:1px solid var(--line);border-radius:8px;background:var(--bar)}
+#hint{color:var(--soft);font-size:14px}
+.wide{margin-left:-4px}
+@media(max-width:620px){.wide,#hint,.lbl{display:none}#name{max-width:16ch}header{padding-block:8px}.row{flex-wrap:nowrap;overflow-x:auto}#fmt{flex-wrap:wrap}header:has(#fmt:not([hidden])) #tools{display:none}}
+</style>
+<header>
+ <div class="row"><div><h1>PDF editor</h1><div id="name">Loading…</div></div><span class="sp"></span>
+  <label class="btn" for="file" id="open" tabindex="0" role="button"><svg viewBox="0 0 24 24"><path d="M12 16V4M7 9l5-5 5 5M4 16v4h16v-4"/></svg>Open<span class="lbl" style="margin-left:-4px">PDF</span></label><input id="file" type="file" accept="application/pdf,.pdf" hidden>
+  <button class="main" id="save" disabled><svg viewBox="0 0 24 24"><path d="M12 4v12M7 11l5 5 5-5M4 20h16"/></svg>Download</button></div>
+ <div class="row" id="tools">
+  <div class="grp" role="group" aria-label="Tool">
+   <button data-tool="edit" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M4 20l1-5L16 4l4 4L9 19z"/></svg>Edit<span class="wide">text</span></button>
+   <button data-tool="add" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M4 7V4h12v3M10 4v13M18 14v6M15 17h6"/></svg>Add<span class="wide">text</span></button>
+   <button data-tool="rect" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M4 6h16v12H4z"/></svg>Cover</button></div>
+  <div class="grp"><button class="ico" id="undo" aria-label="Undo" title="Undo (Ctrl+Z)"><svg viewBox="0 0 24 24"><path d="M8 5L4 9l4 4M4 9h10a6 6 0 010 12h-3"/></svg></button><button class="ico" id="redo" aria-label="Redo" title="Redo (Ctrl+Y)"><svg viewBox="0 0 24 24"><path d="M16 5l4 4-4 4M20 9H10a6 6 0 000 12h3"/></svg></button></div>
+  <div class="grp"><button class="ico" id="zout" aria-label="Zoom out"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button><button id="zfit" title="Fit width">100%</button><button class="ico" id="zin" aria-label="Zoom in"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></svg></button></div>
+  <span id="hint"></span></div>
+ <div class="row" id="fmt" hidden>
+  <select id="fam" aria-label="Font"><option value="orig">Same font</option><option value="sans">Sans</option><option value="serif">Serif</option><option value="mono">Mono</option></select>
+  <input id="size" type="number" min="2" max="300" step="0.5" aria-label="Text size">
+  <button class="ico" id="bold" aria-label="Bold" aria-pressed="false"><b>B</b></button><button class="ico" id="ital" aria-label="Italic" aria-pressed="false"><i>I</i></button>
+  <input id="color" type="color" aria-label="Colour"><button id="del">Delete</button><button id="cancel">Cancel</button><button class="main" id="done">Done</button></div>
+</header>
+<style>
+main{flex:1;overflow:auto;padding:20px 16px 60px;position:relative}
+.pg{margin:0 auto 28px;width:max-content}.cap{display:flex;align-items:center;gap:6px;font-size:14px;margin-bottom:6px}.cap button{height:44px;padding:0 10px;background:none;border-color:transparent;font-size:14px}
+.cap button:hover{background:var(--bar)!important}
+.sheet{position:relative;background:#fff;box-shadow:0 2px 0 rgb(0 40 60/.18),0 10px 24px rgb(0 40 60/.2);touch-action:pan-x pan-y}
+.sheet canvas{position:absolute;inset:0;width:100%;height:100%}.lay{position:absolute;inset:0;overflow:hidden}
+.gone{opacity:.55}.gone .sheet{display:none}.note{background:var(--bar);padding:8px 12px;border-radius:8px;font-size:14px;margin-bottom:6px;max-width:560px}
+.t{position:absolute;left:0;top:0;transform-origin:0 0;cursor:text;border-radius:2px}
+.t:hover,.t:focus-visible{outline:2px solid #cf2233;outline-offset:1px;background:rgb(207 34 51/.08)}
+.t.ed{border-bottom:2px solid rgb(207 34 51/.55)}
+.add .sheet,.rect .sheet{cursor:crosshair}.add .t,.rect .t{pointer-events:none}.rect .sheet{touch-action:none}
+textarea{position:absolute;left:0;top:0;transform-origin:0 0;margin:0;padding:0;border:0;outline:2px solid #cf2233;outline-offset:3px;resize:none;overflow:hidden;white-space:pre;line-height:1.2;z-index:3;border-radius:0}
+textarea:focus-visible{outline:2px solid #cf2233;outline-offset:3px}
+.draw{position:absolute;outline:2px dashed #cf2233}
+#msg{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bar);padding:12px 16px;border-radius:8px;width:max-content;max-width:min(92vw,520px);z-index:9}
+.drop main{outline:4px dashed var(--red);outline-offset:-12px}
+</style>
+<main id="view" tabindex="-1"></main>
+<div id="msg" role="status" hidden></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
+<script src="engine.js"></script>
+<script src="app.js"></script>
+</body></html>
