@@ -1,6 +1,15 @@
 {
- "updatedAt": "2026-12-25T19:26:09+00:00",
+ "updatedAt": "2026-12-25T19:34:18+00:00",
  "items": [
+  {
+   "id": "387062d5072c",
+   "topic": "World",
+   "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+   "text": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-25T19:26:38+00:00"
+  },
   {
    "id": "155eab0a4675",
    "topic": "India",
@@ -65,6 +74,15 @@
    "at": "2026-12-25T19:12:20+00:00"
   },
   {
+   "id": "6f3c5c7a7252",
+   "topic": "World",
+   "title": "'Sickos': Trump Targets 'Illegal Immigrants' In Christmas Message",
+   "text": "Trump's latest remark focusses heavily on urban law enforcement and immigration controls.",
+   "source": "NDTV",
+   "url": "https://www.ndtv.com/world-news/sickos-trump-targets-illegal-immigrants-in-christmas-message-12513398#publisher=newsstand",
+   "at": "2026-12-25T18:57:55+00:00"
+  },
+  {
    "id": "f8c2715bba1c",
    "topic": "India",
    "title": "4 Burnt To Death As Rajasthan Roadways Bus Drags Car, Hits Transformer",
@@ -92,6 +110,15 @@
    "at": "2026-12-25T18:52:11+00:00"
   },
   {
+   "id": "cd69ed35a84d",
+   "topic": "World",
+   "title": "Elon Musk's Love-Hate Relationship With Nvidia Boss Jensen Huang",
+   "text": "Musk has emerged as one of Huang's strongest supporters when the Nvidia chief's position…",
+   "source": "NDTV",
+   "url": "https://www.ndtv.com/world-news/elon-musks-love-hate-relationship-with-nvidia-boss-jensen-huang-12513355#publisher=newsstand",
+   "at": "2026-12-25T18:51:44+00:00"
+  },
+  {
    "id": "6de698729647",
    "topic": "World",
    "title": "Source of MERS infection cases in China unknown: WHO",
@@ -99,6 +126,15 @@
    "source": "Hindustan Times",
    "url": "https://www.hindustantimes.com/world-news/source-of-mers-infection-cases-in-china-unknown-who-101798224520805.html",
    "at": "2026-12-25T18:49:38+00:00"
+  },
+  {
+   "id": "25c4489f1f1f",
+   "topic": "World",
+   "title": "\"Dangerous Escalation\": Kuwait Condemns Drone Attack From Iraqi Territory",
+   "text": "The foreign ministry in a statement expressed its \"denunciation, in the strongest terms…",
+   "source": "NDTV",
+   "url": "https://www.ndtv.com/world-news/dangerous-escalation-kuwait-condemns-drone-attack-from-iraqi-territory-12513394#publisher=newsstand",
+   "at": "2026-12-25T18:44:56+00:00"
   },
   {
    "id": "c63fffbe37fa",
@@ -110,12 +146,21 @@
    "at": "2026-12-25T18:43:53+00:00"
   },
   {
-   "id": "04b57bddc03d",
+   "id": "aa4b35d5f787",
    "topic": "World",
-   "title": "Trump turns Christmas message into political attack against illegal migrants, crimes in Blue States: ‘Sickos and barbarians’",
-   "text": "Trump claimed the United States had its lowest murder rate in more than a century and…",
-   "source": "Hindustan Times",
-   "url": "https://www.hindustantimes.com/world-news/us-news/trump-turns-christmas-message-into-political-attack-against-illegal-migrants-crimes-in-blue-states-sickos-and-barbarians-101798222472201.html",
+   "title": "Pakistan Revokes Al Jazeera Office Permits Over Coverage Of Balochistan Mine Attack",
+   "text": "In a letter dated Thursday, Pakistan's Board of Investment told the network that permits…",
+   "source": "NDTV",
+   "url": "https://www.ndtv.com/world-news/pakistan-revokes-al-jazeera-office-permits-over-coverage-of-balochistan-mine-attack-12513387#publisher=newsstand",
+   "at": "2026-12-25T18:39:21+00:00"
+  },
+  {
+   "id": "3428a16fcc9c",
+   "topic": "Sport",
+   "title": "RCB Star Shreyanka Patil Shatters World Record, Scripts Cricket History After 5 Sixes In 5 Balls",
+   "text": "India, RCB and Karnataka all-rounder Shreyanka Patil put up a batting show in the Senior…",
+   "source": "NDTV",
+   "url": "https://sports.ndtv.com/cricket/rcb-star-shreyanka-patil-slams-5-sixes-in-5-balls-makes-womens-cricket-history-in-indias-elite-tournament-31-runs-in-over-12512437#publisher=newsstand",
    "at": "2026-12-25T18:38:47+00:00"
   },
   {
@@ -128,40 +173,13 @@
    "at": "2026-12-25T18:32:25+00:00"
   },
   {
-   "id": "4a21964bb747",
-   "topic": "World",
-   "title": "Canadian woman denied refund after VIP New Year's Eve party gift bag disappoints",
-   "text": "A Vancouver woman sought a refund after buying eight VIP tickets, worth C$1,560, to a New…",
-   "source": "Times of India",
-   "url": "https://timesofindia.indiatimes.com/world/canada/a-canadian-woman-bought-eight-c195-vip-tickets-to-a-new-years-eve-party-promising-a-gift-bag-of-luxurious-surprises-she-got-a-chocolate-and-four-coupons-but-a-tribunal-has-refused-to-give-her-money-back/articleshow/137038825.cms",
-   "at": "2026-12-25T18:25:00+00:00"
-  },
-  {
-   "id": "08e0df6ba0d3",
-   "topic": "World",
-   "title": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau",
-   "text": "Authorities had previously tightened controls for international media outlets",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss",
-   "at": "2026-12-25T18:23:08+00:00"
-  },
-  {
-   "id": "95fe95857522",
-   "topic": "World",
-   "title": "Political analyst Gianno Caldwell says brother Joey was ‘murdered’ in California on Christmas eve",
-   "text": "Gianno Caldwell said his brother Joey was killed in Sacramento on December 24, four years…",
-   "source": "Hindustan Times",
-   "url": "https://www.hindustantimes.com/world-news/us-news/political-analyst-gianno-caldwell-says-brother-joey-was-murdered-in-california-on-christmas-eve-101798220972673.html",
-   "at": "2026-12-25T18:22:47+00:00"
-  },
-  {
-   "id": "b9384de19989",
-   "topic": "World",
-   "title": "Grandsons sell century-old Honus Wagner baseball card for $5.124 million",
-   "text": "Bernstein’s T206 Honus Wagner card, kept by his family for 116 years, sold for $5.124…",
-   "source": "Times of India",
-   "url": "https://timesofindia.indiatimes.com/world/us/an-american-collector-pulled-a-honus-wagner-baseball-card-out-of-a-cigarette-pack-around-1909-and-framed-it-with-his-other-cards-more-than-a-century-later-his-two-grandsons-sold-it-for-5-124-million/articleshow/137009245.cms",
-   "at": "2026-12-25T18:22:00+00:00"
+   "id": "407bdf18f194",
+   "topic": "Sport",
+   "title": "India Has Made A Good Start In Building Sailing Culture: Sanjeev Sanyal",
+   "text": "Sustained events such as the Ocean Gold Cup could help build a sailing culture in India…",
+   "source": "NDTV",
+   "url": "https://sports.ndtv.com/sailing/india-has-made-a-good-start-in-building-sailing-culture-sanjeev-sanyal-12513376#publisher=newsstand",
+   "at": "2026-12-25T18:31:36+00:00"
   },
   {
    "id": "7001c3426d17",
@@ -218,15 +236,6 @@
    "at": "2026-12-25T17:19:59+00:00"
   },
   {
-   "id": "3428a16fcc9c",
-   "topic": "Sport",
-   "title": "RCB Star Shreyanka Patil Shatters World Record, Scripts Cricket History After 5 Sixes In 5 Balls",
-   "text": "India, RCB and Karnataka all-rounder Shreyanka Patil put up a batting show in the Senior…",
-   "source": "NDTV",
-   "url": "https://sports.ndtv.com/cricket/rcb-star-shreyanka-patil-slams-5-sixes-in-5-balls-makes-womens-cricket-history-in-indias-elite-tournament-31-runs-in-over-12512437#publisher=newsstand",
-   "at": "2026-12-25T17:19:42+00:00"
-  },
-  {
    "id": "866dbaaa9597",
    "topic": "India",
    "title": "Four held for stabbing 17-year-old boy to death in Delhi's Sonia Vihar",
@@ -270,15 +279,6 @@
    "source": "NDTV",
    "url": "https://sports.ndtv.com/cricket/controversial-pakistan-wicketkeeper-zulqarnain-haider-retires-signs-coaching-deal-in-saudi-arabia-12512510#publisher=newsstand",
    "at": "2026-12-25T16:38:07+00:00"
-  },
-  {
-   "id": "121d5840d4d1",
-   "topic": "Sport",
-   "title": "World Cup Winner Picks Gautam Gambhir Over MS Dhoni As Best Captain: \"Main Toh Bhakt Hun\"",
-   "text": "The bowler played 192 IPL matches and picked up an equal number of wickets.",
-   "source": "NDTV",
-   "url": "https://sports.ndtv.com/cricket/world-cup-winner-picks-gautam-gambhir-over-ms-dhoni-as-best-captain-main-toh-bhakt-hun-12513108#publisher=newsstand",
-   "at": "2026-12-25T16:24:59+00:00"
   },
   {
    "id": "f0032fd28e6d",
@@ -609,7 +609,7 @@
   {
    "source": "BBC",
    "topic": "World",
-   "stories": 15,
+   "stories": 14,
    "error": null
   },
   {
@@ -645,7 +645,7 @@
   {
    "source": "Al Jazeera",
    "topic": "World",
-   "stories": 23,
+   "stories": 22,
    "error": null
   },
   {
