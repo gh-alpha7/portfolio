@@ -10,15 +10,12 @@ from email.utils import parsedate_to_datetime
 TOI = "https://timesofindia.indiatimes.com/rssfeeds/%s.cms"
 FB = "https://feeds.feedburner.com/%s"
 HINDU = "https://www.thehindu.com/%s/feeder/default.rss"
-IE = "https://indianexpress.com/section/%s/feed/"
 HT = "https://www.hindustantimes.com/feeds/rss/%s/rssfeed.xml"
 BBC = "https://feeds.bbci.co.uk/%s/rss.xml"
 GU = "https://www.theguardian.com/%s/rss"
 FEEDS = [
     ("The Hindu", "India", HINDU % "news/national"), ("The Hindu", "Business", HINDU % "business"),
     ("The Hindu", "Sport", HINDU % "sport"), ("The Hindu", "Science", HINDU % "sci-tech/science"),
-    ("The Indian Express", "India", IE % "india"), ("The Indian Express", "Business", IE % "business"),
-    ("The Indian Express", "Sport", IE % "sports"), ("The Indian Express", "Tech", IE % "technology"),
     ("NDTV", "India", FB % "ndtvnews-india-news"), ("NDTV", "World", FB % "ndtvnews-world-news"),
     ("NDTV", "Sport", FB % "ndtvsports-latest"), ("Gadgets 360", "Tech", FB % "gadgets360-latest"),
     ("Times of India", "India", TOI % "-2128936835"), ("Times of India", "World", TOI % "296589292"),
