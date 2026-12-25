@@ -32,7 +32,7 @@ FEEDS = [
 SKIP = re.compile(r"horoscope|wordle|crossword|quiz|lottery|astrolog|coupon|live updates|live score|\blive:|podcast|newsletter|photos?:|in pics|watch:|best deals", re.I)
 STOP = set("a an the of in on at to for and or as is are was with by from after over his her its it be has have will says say new india".split())
 UTC = dt.timezone.utc
-MAX_TEXT, PER_FEED, TOTAL, MAX_AGE_H = 110, 4, 60, 24
+MAX_TEXT, PER_FEED, PER_TOPIC, MAX_AGE_H = 92, 4, 10, 24
 
 
 def clean(s):
@@ -45,7 +45,7 @@ def shorten(s, n=MAX_TEXT):
         return s
     head = s[:n + 1]
     ends = [m.end() for m in re.finditer(r"(?<=[a-z0-9)]{2})[.!?](?=\s)", head)]
-    if ends and ends[-1] >= 50:
+    if ends and ends[-1] >= 45:
         return head[:ends[-1]]
     return s[:n - 1].rsplit(" ", 1)[0].rstrip(" ,;:-") + "…"
 
@@ -105,13 +105,12 @@ def pick(groups):
     kept, seen, count = [], [], {}
     for s in pool:
         k, w = (s["source"], s["topic"]), words(s["title"])
-        if count.get(k, 0) >= PER_FEED or any(same(w, o) for o in seen):
+        if count.get(k, 0) >= PER_FEED or count.get(s["topic"], 0) >= PER_TOPIC or any(same(w, o) for o in seen):
             continue
         count[k] = count.get(k, 0) + 1
+        count[s["topic"]] = count.get(s["topic"], 0) + 1
         seen.append(w)
         kept.append(s)
-        if len(kept) == TOTAL:
-            break
     return kept
 
 
