@@ -1,12 +1,165 @@
-{"updatedAt":"2026-12-25T19:20:00Z","items":[
-{"id":"ind-sl-t20","topic":"Sport","date":"24 Dec","title":"India win the T20 series against Sri Lanka","text":"Ishan Kishan hit 82 despite back pain. India won by 30 runs and lead 2-0 with one match left.","source":"The Federal","url":"https://thefederal.com/sports/cricket/2nd-t20i-ishan-kishan-shines-india-win-series-over-sri-lanka-267365"},
-{"id":"bal-puraskar","topic":"India","date":"25 Dec","title":"22 children to get national awards","text":"President Murmu gives the Bal Puraskar in Delhi on Saturday, for bravery, science, sports and more.","source":"The Statesman","url":"https://www.thestatesman.com/india/president-murmu-to-confer-bal-puraskar-on-22-children-on-veer-baal-diwas-on-dec-26-1503678602.html"},
-{"id":"ai-chip-bill","topic":"Tech","date":"25 Dec","title":"US set to tighten limits on AI chips for China","text":"Trump says he will sign a bill limiting sales of advanced AI chips to China. China may hit back.","source":"The Korea Times","url":"https://www.koreatimes.co.kr/world/20261225/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-threatens-retaliation"},
-{"id":"sensex-786","topic":"Business","date":"24 Dec","title":"Sensex falls 786 points before the holiday","text":"IT shares led a fall of almost 1%, on worries about US interest rates. Trading restarts Monday.","source":"The Shillong Times","url":"https://theshillongtimes.com/2026/12/25/sensex-tanks-786-points-nifty-ends-below-25300-dragged-by-it-stocks/"},
-{"id":"ukraine-truce","topic":"World","date":"25 Dec","title":"Russia and Ukraine accuse each other of breaking truce","text":"Both report thousands of violations of the two-day Christmas truce. Russia says it is still holding.","source":"Al Jazeera","url":"https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations"},
-{"id":"meta-glasses","topic":"Tech","date":"24 Dec","title":"Dutch court stops sale of Meta’s smart glasses","text":"The court says the camera glasses can film people without their knowledge, which harms privacy.","source":"TechCrunch","url":"https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"},
-{"id":"chief-secretaries","topic":"India","date":"25 Dec","title":"PM Modi meets top state officials this weekend","text":"The Delhi meeting on 26-27 December covers mining, technology in government and infrastructure.","source":"ANI","url":"https://www.aninews.in/news/national/general-news/pm-modi-to-chair-sixth-national-conference-of-chief-secretaries-on-december-26-2720261225131726/"},
-{"id":"hormuz-tankers","topic":"World","date":"25 Dec","title":"Two more oil tankers on fire near Hormuz, says Iran","text":"Iran says they hit sea mines while smuggling oil. Hormuz is a key sea route for the world’s oil.","source":"ANI","url":"https://www.aninews.in/news/world/middle-east/two-more-tankers-catch-fire-after-hitting-naval-mines-near-strait-of-hormuz-irgc20261225174439/"},
-{"id":"tiny-tree","topic":"Science","date":"25 Dec","title":"Scientists make a Christmas tree from one molecule","text":"Under a special microscope, the tiny carbon molecule shows patterns that look like fairy lights.","source":"Yahoo News","url":"https://www.yahoo.com/news/science/articles/tis-season-physicists-created-worlds-040000621.html"},
-{"id":"pope-ai","topic":"World","date":"25 Dec","title":"Pope uses Christmas speech to warn about AI","text":"Pope Leo asked the world to “wake up” to the risks of AI and to suffering in Ukraine and Gaza.","source":"HuffPost","url":"https://www.huffpost.com/entry/pope-leo-ai-ukraine-gaza_n_6b2eb9bbe4b0a3316b864772"}
-]}
+{
+ "updatedAt": "2026-12-25T19:33:39Z",
+ "items": [
+  {
+   "id": "ind-sl-t20",
+   "topic": "Sport",
+   "date": "24 Dec",
+   "title": "India win the T20 series against Sri Lanka",
+   "text": "India won by 30 runs. Ishan Kishan made 82. The last match is on Sunday in Pune.",
+   "source": "The Federal",
+   "url": "https://thefederal.com/sports/cricket/2nd-t20i-ishan-kishan-shines-india-win-series-over-sri-lanka-267365",
+   "also": "https://theopenpress.in/article/india-sri-lanka-t20i-result"
+  },
+  {
+   "id": "jaipur-crash",
+   "topic": "India",
+   "date": "25 Dec",
+   "title": "Four die in a bus and car crash near Jaipur",
+   "text": "A state bus hit a car and then an electricity transformer. Both vehicles caught fire.",
+   "source": "NDTV",
+   "url": "https://www.ndtv.com/india-news/4-charred-to-death-as-rajasthan-roadways-bus-drags-car-hits-transformer-12513384",
+   "also": "https://firstindia.co.in/news/rajasthan/four-killed-as-roadways-bus-catches-fire-after-car-collision-in-jaipur-1798212427"
+  },
+  {
+   "id": "sms-500",
+   "topic": "Business",
+   "date": "25 Dec",
+   "title": "Some small payments will not send an SMS",
+   "text": "From January, HDFC and ICICI Bank will stop many SMS alerts up to ₹500. Emails will still come.",
+   "source": "Gadgets 360",
+   "url": "https://www.gadgets360.com/internet/news/no-sms-for-transactions-up-to-rs-500-hdfc-sbi-icici-users-should-update-email-12508711",
+   "also": "https://www.businesstoday.in/latest/trends/photo/no-sms-for-small-payments-from-january-what-hdfc-bank-icici-bank-and-rbis-new-rules-mean-for-you-572220-2026-12-09"
+  },
+  {
+   "id": "hasina-return",
+   "topic": "World",
+   "date": "25 Dec",
+   "title": "Sheikh Hasina plans to go back to Bangladesh",
+   "text": "Her party says the former prime minister will cross the border from India on 28 December.",
+   "source": "Outlook India",
+   "url": "https://www.outlookindia.com/international/another-date-another-route-sheikh-hasina-to-return-to-bangladesh-on-dec-28-via-benapole",
+   "also": "https://www.yahoo.com/news/world/articles/bangladesh-tightens-security-hasina-revises-170322152.html"
+  },
+  {
+   "id": "ai-chip-bill",
+   "topic": "Tech",
+   "date": "25 Dec",
+   "title": "US wants to sell fewer AI chips to China",
+   "text": "Trump says he will sign a new law for this. China says it will hit back.",
+   "source": "The Korea Times",
+   "url": "https://www.koreatimes.co.kr/world/20261225/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-threatens-retaliation",
+   "also": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312"
+  },
+  {
+   "id": "bal-puraskar",
+   "topic": "India",
+   "date": "25 Dec",
+   "title": "22 children will get a national award",
+   "text": "President Murmu will give them the Bal Puraskar in Delhi on Saturday for their great work.",
+   "source": "The Statesman",
+   "url": "https://www.thestatesman.com/india/president-murmu-to-confer-bal-puraskar-on-22-children-on-veer-baal-diwas-on-dec-26-1503678602.html",
+   "also": "https://ommcomnews.com/india-news/president-to-honour-22-winners-of-pradhan-mantri-rashtriya-bal-puraskar-tomorrow/"
+  },
+  {
+   "id": "sensex-786",
+   "topic": "Business",
+   "date": "24 Dec",
+   "title": "Indian share market falls almost 1%",
+   "text": "The Sensex lost 786 points on Thursday. The market opens again on Monday.",
+   "source": "The Shillong Times",
+   "url": "https://theshillongtimes.com/2026/12/25/sensex-tanks-786-points-nifty-ends-below-25300-dragged-by-it-stocks/",
+   "also": "https://www.businesstoday.in/markets/stocks/story/stock-market-holiday-nse-bse-to-remain-closed-on-december-25-for-christmas-575580-2026-12-24"
+  },
+  {
+   "id": "ukraine-truce",
+   "topic": "World",
+   "date": "25 Dec",
+   "title": "Russia and Ukraine blame each other",
+   "text": "They agreed to a two-day Christmas break in the war. Each says the other still attacked.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations",
+   "also": "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i"
+  },
+  {
+   "id": "shreyanka-31",
+   "topic": "Sport",
+   "date": "25 Dec",
+   "title": "Shreyanka Patil hits five sixes in a row",
+   "text": "She made 31 runs in one over. It is a new record in women’s one-day cricket.",
+   "source": "ESPN",
+   "url": "https://africa.espn.com/cricket/story/_/id/50878655/karnataka-shreyanka-patil-scores-most-runs-in-women-list-cricket-senior-women-one-day-trophy",
+   "also": "https://telanganatoday.com/shreyanka-patil-smashes-five-sixes-in-an-over-during-karnatakas-170-run-win"
+  },
+  {
+   "id": "meta-glasses",
+   "topic": "Tech",
+   "date": "24 Dec",
+   "title": "Court stops sale of Meta glasses in Netherlands",
+   "text": "The glasses have a camera. The court says they can film people who do not know it.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+   "also": "https://www.cbc.ca/news/business/dutch-court-bans-meta-glasses-9.7474401"
+  },
+  {
+   "id": "chief-secretaries",
+   "topic": "India",
+   "date": "25 Dec",
+   "title": "PM Modi will meet top officers of all states",
+   "text": "They will meet in Delhi on 26 and 27 December. They will talk about how states can grow.",
+   "source": "The Federal",
+   "url": "https://thefederal.com/category/news/pm-modi-chair-chief-secretaries-conference-december-26-27-267423",
+   "also": "https://indianmasterminds.com/news/6th-national-conference-chief-secretaries-2026-261289/"
+  },
+  {
+   "id": "us-storm",
+   "topic": "World",
+   "date": "25 Dec",
+   "title": "Big storm hits the US at Christmas",
+   "text": "Over 200,000 homes and businesses had no power. Hundreds of flights were cancelled.",
+   "source": "NBC News",
+   "url": "https://www.nbcnews.com/news/us-news/flights-canceled-thousands-power-storms-christmas-day-rcna616400",
+   "also": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno"
+  },
+  {
+   "id": "tiny-tree",
+   "topic": "Science",
+   "date": "25 Dec",
+   "title": "Scientists make a very tiny Christmas tree",
+   "text": "It is made of just 39 carbon atoms. You need a special microscope to see it.",
+   "source": "Yahoo News",
+   "url": "https://www.yahoo.com/news/science/articles/tis-season-physicists-created-worlds-040000621.html",
+   "also": "https://www.mpi-halle.mpg.de/christmascene"
+  },
+  {
+   "id": "hormuz-tankers",
+   "topic": "World",
+   "date": "25 Dec",
+   "title": "Iran says two more oil ships caught fire",
+   "text": "They hit sea mines near the Strait of Hormuz, Iran says. Sea mines are bombs in the water.",
+   "source": "ANI",
+   "url": "https://www.aninews.in/news/world/middle-east/two-more-tankers-catch-fire-after-hitting-naval-mines-near-strait-of-hormuz-irgc20261225174439/",
+   "also": "https://www.yahoo.com/news/world/articles/two-tankers-strike-mines-strait-100337166.html"
+  },
+  {
+   "id": "foreign-money",
+   "topic": "Business",
+   "date": "25 Dec",
+   "title": "India may get new rules for foreign investors",
+   "text": "Reports say the Cabinet passed a plan to bring more foreign money into India.",
+   "source": "ThePrint",
+   "url": "https://theprint.in/economy/cabinet-approves-revamped-model-bilateral-investment-treaty-to-boost-foreign-investment/3136540/",
+   "also": "https://www.aninews.in/news/business/cabinet-clears-new-investment-treaty-framework-for-faster-resolution-of-foreign-investor-disputes-sources20261225190732/"
+  },
+  {
+   "id": "pope-ai",
+   "topic": "World",
+   "date": "25 Dec",
+   "title": "Pope Leo warns the world about AI",
+   "text": "In his Christmas speech, he said AI has risks. He also spoke about people hurt by wars.",
+   "source": "HuffPost",
+   "url": "https://www.huffpost.com/entry/pope-leo-ai-ukraine-gaza_n_6b2eb9bbe4b0a3316b864772",
+   "also": "https://nexa.news/pope-leo-xiv-issues-christmas-message-warning-of-ai-and-conflict"
+  }
+ ]
+}
