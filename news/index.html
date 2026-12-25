@@ -66,6 +66,7 @@ const T={
  Science:['#241a52','#ffffff','<g fill="none" stroke="#8fd8ff" stroke-width="7"><ellipse cx="200" cy="160" rx="165" ry="58"/><ellipse cx="200" cy="160" rx="165" ry="58" transform="rotate(60 200 160)"/><ellipse cx="200" cy="160" rx="165" ry="58" transform="rotate(120 200 160)"/></g><circle cx="200" cy="160" r="32" fill="#ffd62e"/><circle cx="365" cy="160" r="13" fill="#fff"/><circle cx="117" cy="17" r="13" fill="#fff"/><circle cx="117" cy="303" r="13" fill="#fff"/>']
 };
 const feed=$('feed');
+const MORE='More headlines';
 let data=null,next=null,topic='All';
 try{topic=localStorage.getItem('topic')||'All'}catch{}
 
@@ -76,16 +77,16 @@ const note=(h,p,b='')=>`<section class="card note"><h2>${h}</h2><p>${p}</p>${b}<
 
 function draw(){
   const all=(data.items||[]).filter(s=>/^https:\/\//.test(s.url));
-  const names=['All',...Object.keys(T).filter(t=>all.some(s=>s.topic===t))];
+  const names=['All',...Object.keys(T).filter(t=>all.some(s=>!s.own&&s.topic===t)),...(all.some(s=>s.own)?[MORE]:[])];
   if(!names.includes(topic))topic='All';
   $('topics').innerHTML=names.map(t=>`<button data-t="${t}" aria-pressed="${t===topic}"><span>${t}</span></button>`).join('');
-  const list=all.filter(s=>topic==='All'||s.topic===topic);
+  const list=all.filter(s=>topic===MORE?s.own:!s.own&&(topic==='All'||s.topic===topic));
   feed.innerHTML=list.map((s,i)=>{const [c,t,art]=T[s.topic]||T.World;
     return `<a class="card" style="--c:${c};--t:${t}" href="${esc(s.url)}" target="_blank" rel="noopener">
     <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${art}</svg>
-    <div class="body"><div class="meta">${esc(s.topic)}, ${esc(s.at?ago(s.at):s.date)}${s.own?', in the publisher’s words':''}</div><h2>${esc(s.title)}</h2><p>${esc(s.text)}</p>
+    <div class="body"><div class="meta">${esc(s.topic)}, ${esc(s.at?ago(s.at):s.date)}</div><h2>${esc(s.title)}</h2><p>${esc(s.text)}</p>
     <div class="go"><span>Read full story on ${esc(s.source)}</span><span>${i+1} of ${list.length}</span></div></div></a>`}).join('')
-    +(list.length?note('That’s all for now','You have read every story here.','<button id="again">Back to the top</button>'):note('No stories yet','They will show up here after the next update.'));
+    +(list.length?note('That’s all for now',topic===MORE?'These headlines are in the publishers’ own words.':'You have read every story here.','<button id="again">Back to the top</button>'):note('No stories yet','They will show up here after the next update.'));
   feed.scrollTop=0;stamp();
 }
 const step=d=>feed.scrollBy({top:d*feed.clientHeight,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
@@ -98,7 +99,7 @@ addEventListener('keydown',e=>{const d={ArrowDown:1,PageDown:1,ArrowUp:-1,PageUp
 setInterval(stamp,6e4);setInterval(()=>{if(!document.hidden)load()},9e5);
 
 // Two files on the news-data branch: stories.json (picked and rewritten in simple words, twice a day)
-// and latest.json (publishers' own headlines, collected every hour by news-bot). Picks come first.
+// and latest.json (publishers' own headlines, collected every hour by news-bot), shown under "More headlines".
 const BASE='https://raw.githubusercontent.com/gh-alpha7/portfolio/news-data/';
 const get=async u=>{const r=await fetch(u,{cache:'no-cache'});if(!r.ok)throw Error(r.status);return r.json()};
 const STOP=new Set('a an the of in on at to for and or as is are was with by from after over his her its it be has have will says say new india'.split(' '));
