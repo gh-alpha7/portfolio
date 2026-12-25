@@ -70,8 +70,8 @@ let data=null,next=null,topic='All';
 try{topic=localStorage.getItem('topic')||'All'}catch{}
 
 const ago=iso=>{const m=Math.round((Date.now()-new Date(iso))/6e4);
-  return !(m>=0)?'':m<2?'Updated just now':m<60?`Updated ${m} min ago`:m<1440?`Updated ${Math.round(m/60)} hr ago`:`Updated ${Math.round(m/1440)} days ago`};
-const stamp=()=>{$('when').textContent=data?ago(data.updatedAt):''};
+  return Number.isNaN(m)?'':m<2?'just now':m<60?m+' min ago':m<1440?Math.round(m/60)+' hr ago':Math.round(m/1440)+' days ago'};
+const stamp=()=>{$('when').textContent=data?'Updated '+ago(data.updatedAt):''};
 const note=(h,p,b='')=>`<section class="card note"><h2>${h}</h2><p>${p}</p>${b}</section>`;
 
 function draw(){
@@ -83,7 +83,7 @@ function draw(){
   feed.innerHTML=list.map((s,i)=>{const [c,t,art]=T[s.topic]||T.World;
     return `<a class="card" style="--c:${c};--t:${t}" href="${esc(s.url)}" target="_blank" rel="noopener">
     <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${art}</svg>
-    <div class="body"><div class="meta">${esc(s.topic)}, ${esc(s.date)}</div><h2>${esc(s.title)}</h2><p>${esc(s.text)}</p>
+    <div class="body"><div class="meta">${esc(s.topic)}, ${esc(s.at?ago(s.at):s.date)}${s.own?', in the publisher’s words':''}</div><h2>${esc(s.title)}</h2><p>${esc(s.text)}</p>
     <div class="go"><span>Read full story on ${esc(s.source)}</span><span>${i+1} of ${list.length}</span></div></div></a>`}).join('')
     +(list.length?note('That’s all for now','You have read every story here.','<button id="again">Back to the top</button>'):note('No stories yet','They will show up here after the next update.'));
   feed.scrollTop=0;stamp();
@@ -95,17 +95,24 @@ $('topics').addEventListener('click',e=>{const b=e.target.closest('button');if(!
 feed.addEventListener('click',e=>{if(e.target.id==='again')feed.scrollTo({top:0})});
 $('fresh').addEventListener('click',()=>{data=next;$('fresh').hidden=true;draw()});
 addEventListener('keydown',e=>{const d={ArrowDown:1,PageDown:1,ArrowUp:-1,PageUp:-1}[e.key];if(d){e.preventDefault();step(d)}});
-setInterval(stamp,6e4);
+setInterval(stamp,6e4);setInterval(()=>{if(!document.hidden)load()},9e5);
 
-// Stories live in stories.json next to this page: replace that file to refresh the news.
+// Two files on the news-data branch: stories.json (picked and rewritten in simple words, twice a day)
+// and latest.json (publishers' own headlines, collected every hour by news-bot). Picks come first.
+const BASE='https://raw.githubusercontent.com/gh-alpha7/portfolio/news-data/';
+const get=async u=>{const r=await fetch(u,{cache:'no-cache'});if(!r.ok)throw Error(r.status);return r.json()};
+const STOP=new Set('a an the of in on at to for and or as is are was with by from after over his her its it be has have will says say new india'.split(' '));
+const words=t=>new Set((String(t).toLowerCase().match(/[a-z0-9]+/g)||[]).filter(w=>!STOP.has(w)));
+const same=(a,b)=>{let n=0;for(const w of a)if(b.has(w))n++;return n>=3&&n/Math.max(1,Math.min(a.size,b.size))>=.6};
 const load=async()=>{
-  try{
-    const r=await fetch('stories.json',{cache:'no-cache'});
-    if(!r.ok)throw 0;
-    const d=await r.json();
-    if(data&&d.updatedAt===data.updatedAt)return;
-    if(data&&feed.scrollTop>40){next=d;$('fresh').hidden=false}else{data=d;draw()}
-  }catch{if(!data)feed.innerHTML=note('Couldn’t load the news','Check your connection, then open this page again.')}
+  const [p,l]=await Promise.all([get(BASE+'stories.json').catch(()=>null),get(BASE+'latest.json').catch(()=>null)]);
+  if(!p&&!l){if(!data)feed.innerHTML=note('Couldn\u2019t load the news','Check your connection, then open this page again.');return}
+  const picks=p?.items||[],seen=picks.map(s=>words(s.title)),urls=new Set(picks.map(s=>s.url));
+  const rest=(l?.items||[]).filter(s=>!urls.has(s.url)&&Date.now()-new Date(s.at)<864e5&&!seen.some(w=>same(w,words(s.title)))).map(s=>({...s,own:true}));
+  const d={key:(p?.updatedAt||'')+(l?.updatedAt||''),items:[...picks,...rest],
+    updatedAt:[p,l].filter(Boolean).map(x=>x.updatedAt).sort((a,b)=>new Date(b)-new Date(a))[0]};
+  if(data&&d.key===data.key)return;
+  if(data&&feed.scrollTop>40){next=d;$('fresh').hidden=false}else{data=d;draw()}
 };
 load();
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});
