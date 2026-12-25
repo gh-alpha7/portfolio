@@ -1,14 +1,14 @@
 {
- "updatedAt": "2026-12-25T19:23:03+00:00",
+ "updatedAt": "2026-12-25T19:24:53+00:00",
  "items": [
   {
-   "id": "b2be60880df1",
-   "topic": "World",
-   "title": "Wisconsin doctor restored farmland for endangered butterflies; land trust buys 230 acres",
-   "text": "After retiring, Wisconsin ophthalmologist John Shillinglaw devoted himself to restoring Mecan Prairie…",
-   "source": "Times of India",
-   "url": "https://timesofindia.indiatimes.com/science/nature/a-wisconsin-eye-doctor-turned-old-farmland-into-habitat-for-endangered-butterflies-planting-the-wild-lupine-their-larvae-need-a-year-after-his-death-a-land-trust-reportedly-bought-230-acres-for-a-public-preserve/articleshow/137014127.cms",
-   "at": "2026-12-25T19:20:00+00:00"
+   "id": "155eab0a4675",
+   "topic": "India",
+   "title": "Energy Efficiency Services Limited, APEPDCL explore two battery-energy storage projects in Andhra Pradesh",
+   "text": "With a combined capacity of 4 MW/16 MWh, these projects aim to demonstrate practical applications of battery…",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/energy-efficiency-services-limited-apepdcl-explore-two-battery-energy-storage-projects-in-andhra-pradesh/article71856237.ece",
+   "at": "2026-12-25T19:22:16+00:00"
   },
   {
    "id": "b9682cf4c710",
@@ -17,7 +17,16 @@
    "text": "Nearly 98,000 candidates have submited 1.24 lakh applications for 2,721 posts; candidates can download hall…",
    "source": "The Hindu",
    "url": "https://www.thehindu.com/news/national/andhra-pradesh/ap-dsc-2026-exams-to-be-held-at-103-centres-in-five-states-from-december-26/article71856526.ece",
-   "at": "2026-12-25T19:19:29+00:00"
+   "at": "2026-12-25T19:20:04+00:00"
+  },
+  {
+   "id": "b2be60880df1",
+   "topic": "World",
+   "title": "Wisconsin doctor restored farmland for endangered butterflies; land trust buys 230 acres",
+   "text": "After retiring, Wisconsin ophthalmologist John Shillinglaw devoted himself to restoring Mecan Prairie…",
+   "source": "Times of India",
+   "url": "https://timesofindia.indiatimes.com/science/nature/a-wisconsin-eye-doctor-turned-old-farmland-into-habitat-for-endangered-butterflies-planting-the-wild-lupine-their-larvae-need-a-year-after-his-death-a-land-trust-reportedly-bought-230-acres-for-a-public-preserve/articleshow/137014127.cms",
+   "at": "2026-12-25T19:20:00+00:00"
   },
   {
    "id": "bd0170746ea3",
@@ -38,15 +47,6 @@
    "at": "2026-12-25T19:15:56+00:00"
   },
   {
-   "id": "38e0dc42be5c",
-   "topic": "World",
-   "title": "Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration",
-   "text": "US president touted his administration’s record on crime and deportations while downplaying Republicans’…",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss",
-   "at": "2026-12-25T19:12:43+00:00"
-  },
-  {
    "id": "8ce7a4c90296",
    "topic": "India",
    "title": "Officials from various districts in Karnataka camping in Bengaluru unauthorisedly for transfers or deputations",
@@ -54,15 +54,6 @@
    "source": "The Hindu",
    "url": "https://www.thehindu.com/news/national/karnataka/officials-from-various-districts-in-karnataka-camping-in-bengaluru-unauthorisedly-for-transfers-or-deputations/article71853949.ece",
    "at": "2026-12-25T19:12:20+00:00"
-  },
-  {
-   "id": "565e7d0be9b9",
-   "topic": "India",
-   "title": "Union Minister J.P. Nadda recalls former Prime Minister Atal Bihari Vajpayee’s close association with Bengaluru",
-   "text": "The veteran leader had written several poems inside the prison, he noted.",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/karnataka/union-minister-jp-nadda-recalls-former-prime-minister-atal-bihari-vajpayees-close-association-with-bengaluru/article71857215.ece",
-   "at": "2026-12-25T19:10:48+00:00"
   },
   {
    "id": "f8c2715bba1c",
@@ -225,6 +216,15 @@
    "source": "NDTV",
    "url": "https://www.ndtv.com/world-news/indian-origin-man-kills-wife-sleeps-beside-her-in-bed-at-us-home-12511489#publisher=newsstand",
    "at": "2026-12-25T17:54:00+00:00"
+  },
+  {
+   "id": "9b23b41a22f0",
+   "topic": "World",
+   "title": "Air attack kills two at Yemen fuel port",
+   "text": "Saudi-led coalition says it destroyed a Houthi drone bound for Riyadh as thousands of families flee fighting…",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
+   "at": "2026-12-25T17:51:58+00:00"
   },
   {
    "id": "213a5bfaa672",
@@ -568,30 +568,6 @@
    "error": null
   },
   {
-   "source": "The Indian Express",
-   "topic": "India",
-   "stories": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-   "source": "The Indian Express",
-   "topic": "Business",
-   "stories": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-   "source": "The Indian Express",
-   "topic": "Sport",
-   "stories": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-   "source": "The Indian Express",
-   "topic": "Tech",
-   "stories": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
    "source": "NDTV",
    "topic": "India",
    "stories": 20,
@@ -696,7 +672,7 @@
   {
    "source": "Al Jazeera",
    "topic": "World",
-   "stories": 22,
+   "stories": 23,
    "error": null
   },
   {
