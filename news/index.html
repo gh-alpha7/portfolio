@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Three-line news</title>
-<meta name="claude:search" content="A swipeable short news reader. Each story fills one bold, coloured screen with a headline and a summary of two or three simple lines; swipe up for the next, tap to open the full article at the publisher. A switch changes the language: English, Hindi or Kannada. Each story can be opened in Claude or ChatGPT to ask questions, or copied. Topics can be filtered. Similar to Inshorts or a reels-style news feed.">
+<meta name="claude:search" content="A swipeable short news reader. Each story fills one bold, coloured screen with a headline and a summary of two or three simple lines; swipe up for the next, tap to open the full article at the publisher. A switch changes the language: English, Hindi or Kannada. A play button reads the headlines aloud one after another. Each story can be opened in Claude or ChatGPT to ask questions, or copied. Topics can be filtered. Similar to Inshorts or a reels-style news feed.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@400;500;700&family=Anek+Kannada:wght@400;500;700&family=Anek+Latin:wght@400;500;700&display=swap">
 <style>
 :root{color-scheme:light;--ink:#141414;--paper:#fff}
@@ -48,6 +48,12 @@ nav button[aria-pressed=true] span{border-color:#141414}
 .body{flex:none;width:100%;max-width:720px;margin:0 auto;padding:20px 22px 24px}
 .meta{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:15px;font-weight:500}
 .ask{position:relative;z-index:1;flex:none;min-height:44px;padding:0 16px;border:2px solid currentColor;border-radius:22px;background:none;font-weight:700}
+.meta span{flex:1}
+.play{position:relative;z-index:1;flex:none;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:var(--t);color:var(--c);display:grid;place-items:center}
+.card .play svg{flex:none;width:22px;height:22px;min-height:0;fill:currentColor}
+.play .on,.playing .play .off{display:none}.playing .play .on{display:block}
+#say{position:fixed;left:16px;right:16px;bottom:20px;z-index:3;max-width:480px;margin:auto;padding:12px 18px;border-radius:14px;background:#141414;color:#fff;font-weight:500;text-align:center}
+#say:empty{display:none}
 h2{font-size:clamp(28px,7.4vw,42px);line-height:1.08;font-weight:700;margin:6px 0 12px;text-wrap:balance}
 .body p{font-size:clamp(18px,4.8vw,21px);line-height:1.42;margin:0 0 18px}
 .go::after{content:'';position:absolute;inset:0}.go:focus-visible{outline:0}.go:focus-visible::after{outline:3px solid currentColor;outline-offset:-6px}
@@ -59,6 +65,7 @@ h2{font-size:clamp(28px,7.4vw,42px);line-height:1.08;font-weight:700;margin:6px 
 </style>
 <main id="feed" tabindex="0" aria-label="Stories"><section class="card note"><h2>Loading stories</h2></section></main>
 <button id="fresh" hidden>Show new stories</button>
+<div id="say" role="status"></div>
 <style>
 #sheet{width:100%;max-width:560px;margin:auto auto 0;padding:20px 22px max(22px,env(safe-area-inset-bottom));border:0;border-radius:22px 22px 0 0;background:#fff;color:#141414}
 #sheet::backdrop{background:rgb(0 0 0/.55)}
@@ -92,18 +99,18 @@ const MORE='More headlines';
 const L={
  en:{label:'English',name:'Three-line news',topics:{},updated:a=>'Updated '+a,now:'just now',min:n=>n+' min ago',hr:n=>n+' hr ago',day:n=>n+' days ago',
   read:p=>'Read full story on '+p,of:(i,n)=>i+' of '+n,end:'That’s all for now',done:'You have read every story here.',own:'These headlines are in the publishers’ own words.',top:'Back to the top',
-  none:'No stories yet',soon:'They will show up here after the next update.',fresh:'Show new stories',loading:'Loading stories',ask:'Ask AI',askT:'Ask about this news',via:n=>'Ask '+n,copy:'Copy news for any AI',copied:'Copied. Now paste it in any AI app.',shut:'Close',
+  none:'No stories yet',soon:'They will show up here after the next update.',fresh:'Show new stories',loading:'Loading stories',ask:'Ask AI',play:'Read headlines aloud from here',pause:'Stop reading',noVoice:'This device has no English voice to read with.',noPlay:'Could not read aloud on this browser. Try Chrome or Safari.',askT:'Ask about this news',via:n=>'Ask '+n,copy:'Copy news for any AI',copied:'Copied. Now paste it in any AI app.',shut:'Close',
   prompt:'I want to ask questions about this news. First, open and read the full article if you can. If you cannot open it, tell me clearly and do not guess. Explain the news in 3 simple lines, then wait for my questions. Reply in simple English.',f:['News','Summary','Date','Source','Full article','Second source'],fail:'Couldn’t load the news',retry:'Check your connection, then open this page again.',months:{}},
  hi:{label:'हिंदी',name:'तीन लाइन में खबर',topics:{All:'सभी',India:'भारत',World:'दुनिया',Business:'बिजनेस',Tech:'टेक',Sport:'खेल',Science:'विज्ञान',[MORE]:'और खबरें (English)'},
   updated:a=>a+' अपडेट हुआ',now:'अभी',min:n=>n+' मिनट पहले',hr:n=>n+' घंटे पहले',day:n=>n+' दिन पहले',
   read:p=>p+' पर पूरी खबर पढ़ें',of:(i,n)=>i+' / '+n,end:'अभी के लिए बस इतना ही',done:'आपने यहां की सारी खबरें पढ़ लीं।',own:'ये खबरें अंग्रेजी में हैं, प्रकाशकों के अपने शब्दों में।',top:'सबसे ऊपर जाएं',
-  none:'अभी कोई खबर नहीं है',soon:'अगले अपडेट के बाद खबरें यहां दिखेंगी।',fresh:'नई खबरें देखें',loading:'खबरें आ रही हैं',ask:'AI से पूछें',askT:'इस खबर के बारे में पूछें',via:n=>n+' से पूछें',copy:'किसी भी AI के लिए खबर कॉपी करें',copied:'कॉपी हो गई। अब किसी भी AI ऐप में पेस्ट करें।',shut:'बंद करें',
+  none:'अभी कोई खबर नहीं है',soon:'अगले अपडेट के बाद खबरें यहां दिखेंगी।',fresh:'नई खबरें देखें',loading:'खबरें आ रही हैं',ask:'AI से पूछें',play:'यहां से हेडिंग सुनें',pause:'सुनना रोकें',noVoice:'इस फोन या कंप्यूटर में हिंदी आवाज नहीं है। सेटिंग्स में हिंदी आवाज डाउनलोड करें।',noPlay:'इस ब्राउजर में आवाज नहीं चल पाई। Chrome या Safari में खोलकर देखें।',askT:'इस खबर के बारे में पूछें',via:n=>n+' से पूछें',copy:'किसी भी AI के लिए खबर कॉपी करें',copied:'कॉपी हो गई। अब किसी भी AI ऐप में पेस्ट करें।',shut:'बंद करें',
   prompt:'मुझे इस खबर पर सवाल पूछने हैं। पहले हो सके तो पूरा लेख खोलकर पढ़ो। अगर न खुले तो साफ बताओ, अंदाजा मत लगाओ। खबर को 3 आसान लाइनों में समझाओ, फिर मेरे सवालों का इंतजार करो। जवाब आसान हिंदी में दो।',f:['खबर','सार','तारीख','स्रोत','पूरा लेख','दूसरा स्रोत'],fail:'खबरें नहीं खुल पाईं',retry:'इंटरनेट देखें और पेज फिर से खोलें।',
   months:{Jan:'जनवरी',Feb:'फरवरी',Mar:'मार्च',Apr:'अप्रैल',May:'मई',Jun:'जून',Jul:'जुलाई',Aug:'अगस्त',Sep:'सितंबर',Oct:'अक्टूबर',Nov:'नवंबर',Dec:'दिसंबर'}},
  kn:{label:'ಕನ್ನಡ',name:'ಮೂರು ಸಾಲಿನ ಸುದ್ದಿ',topics:{All:'ಎಲ್ಲಾ',India:'ಭಾರತ',World:'ಜಗತ್ತು',Business:'ವ್ಯಾಪಾರ',Tech:'ಟೆಕ್',Sport:'ಕ್ರೀಡೆ',Science:'ವಿಜ್ಞಾನ',[MORE]:'ಇನ್ನಷ್ಟು ಸುದ್ದಿ (English)'},
   updated:a=>a+' ಅಪ್‌ಡೇಟ್ ಆಗಿದೆ',now:'ಈಗ',min:n=>n+' ನಿಮಿಷ ಹಿಂದೆ',hr:n=>n+' ಗಂಟೆ ಹಿಂದೆ',day:n=>n+' ದಿನ ಹಿಂದೆ',
   read:p=>'ಪೂರ್ತಿ ಸುದ್ದಿ ಓದಿ: '+p,of:(i,n)=>i+' / '+n,end:'ಸದ್ಯಕ್ಕೆ ಇಷ್ಟೇ',done:'ಇಲ್ಲಿನ ಎಲ್ಲಾ ಸುದ್ದಿ ಓದಿದ್ದೀರಿ.',own:'ಈ ಸುದ್ದಿಗಳು ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿ, ಪ್ರಕಾಶಕರ ಮಾತಿನಲ್ಲೇ ಇವೆ.',top:'ಮೇಲಕ್ಕೆ ಹೋಗಿ',
-  none:'ಇನ್ನೂ ಸುದ್ದಿ ಇಲ್ಲ',soon:'ಮುಂದಿನ ಅಪ್‌ಡೇಟ್ ನಂತರ ಸುದ್ದಿ ಇಲ್ಲಿ ಕಾಣುತ್ತದೆ.',fresh:'ಹೊಸ ಸುದ್ದಿ ನೋಡಿ',loading:'ಸುದ್ದಿ ಬರುತ್ತಿದೆ',ask:'AI ಬಳಿ ಕೇಳಿ',askT:'ಈ ಸುದ್ದಿ ಬಗ್ಗೆ ಕೇಳಿ',via:n=>n+' ಬಳಿ ಕೇಳಿ',copy:'ಯಾವುದೇ AI ಗಾಗಿ ಸುದ್ದಿ ಕಾಪಿ ಮಾಡಿ',copied:'ಕಾಪಿ ಆಯಿತು. ಈಗ ಯಾವುದೇ AI ಆ್ಯಪ್‌ನಲ್ಲಿ ಪೇಸ್ಟ್ ಮಾಡಿ.',shut:'ಮುಚ್ಚಿ',
+  none:'ಇನ್ನೂ ಸುದ್ದಿ ಇಲ್ಲ',soon:'ಮುಂದಿನ ಅಪ್‌ಡೇಟ್ ನಂತರ ಸುದ್ದಿ ಇಲ್ಲಿ ಕಾಣುತ್ತದೆ.',fresh:'ಹೊಸ ಸುದ್ದಿ ನೋಡಿ',loading:'ಸುದ್ದಿ ಬರುತ್ತಿದೆ',ask:'AI ಬಳಿ ಕೇಳಿ',play:'ಇಲ್ಲಿಂದ ಶೀರ್ಷಿಕೆಗಳನ್ನು ಕೇಳಿ',pause:'ಓದುವುದನ್ನು ನಿಲ್ಲಿಸಿ',noVoice:'ಈ ಸಾಧನದಲ್ಲಿ ಕನ್ನಡ ಧ್ವನಿ ಇಲ್ಲ. ಸೆಟ್ಟಿಂಗ್ಸ್‌ನಲ್ಲಿ ಕನ್ನಡ ಧ್ವನಿ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ.',noPlay:'ಈ ಬ್ರೌಸರ್‌ನಲ್ಲಿ ಧ್ವನಿ ಬರಲಿಲ್ಲ. Chrome ಅಥವಾ Safari ನಲ್ಲಿ ತೆರೆದು ನೋಡಿ.',askT:'ಈ ಸುದ್ದಿ ಬಗ್ಗೆ ಕೇಳಿ',via:n=>n+' ಬಳಿ ಕೇಳಿ',copy:'ಯಾವುದೇ AI ಗಾಗಿ ಸುದ್ದಿ ಕಾಪಿ ಮಾಡಿ',copied:'ಕಾಪಿ ಆಯಿತು. ಈಗ ಯಾವುದೇ AI ಆ್ಯಪ್‌ನಲ್ಲಿ ಪೇಸ್ಟ್ ಮಾಡಿ.',shut:'ಮುಚ್ಚಿ',
   prompt:'ಈ ಸುದ್ದಿ ಬಗ್ಗೆ ನನಗೆ ಪ್ರಶ್ನೆಗಳಿವೆ. ಸಾಧ್ಯವಾದರೆ ಮೊದಲು ಪೂರ್ತಿ ಲೇಖನ ತೆರೆದು ಓದಿ. ತೆರೆಯದಿದ್ದರೆ ಸ್ಪಷ್ಟವಾಗಿ ಹೇಳಿ, ಊಹಿಸಬೇಡಿ. ಸುದ್ದಿಯನ್ನು 3 ಸರಳ ಸಾಲುಗಳಲ್ಲಿ ವಿವರಿಸಿ, ನಂತರ ನನ್ನ ಪ್ರಶ್ನೆಗಳಿಗೆ ಕಾಯಿರಿ. ಸರಳ ಕನ್ನಡದಲ್ಲಿ ಉತ್ತರಿಸಿ.',f:['ಸುದ್ದಿ','ಸಾರಾಂಶ','ದಿನಾಂಕ','ಮೂಲ','ಪೂರ್ತಿ ಲೇಖನ','ಎರಡನೇ ಮೂಲ'],fail:'ಸುದ್ದಿ ತೆರೆಯಲಿಲ್ಲ',retry:'ಇಂಟರ್ನೆಟ್ ನೋಡಿ, ಪುಟವನ್ನು ಮತ್ತೆ ತೆರೆಯಿರಿ.',
   months:{Jan:'ಜನವರಿ',Feb:'ಫೆಬ್ರವರಿ',Mar:'ಮಾರ್ಚ್',Apr:'ಏಪ್ರಿಲ್',May:'ಮೇ',Jun:'ಜೂನ್',Jul:'ಜುಲೈ',Aug:'ಆಗಸ್ಟ್',Sep:'ಸೆಪ್ಟೆಂಬರ್',Oct:'ಅಕ್ಟೋಬರ್',Nov:'ನವೆಂಬರ್',Dec:'ಡಿಸೆಂಬರ್'}}
 };
@@ -131,7 +138,42 @@ function openAsk(s){const l=L[lang],c=context(s),q=encodeURIComponent(c);
   $('toClaude').textContent=l.via('Claude');$('toClaude').href='https://claude.ai/new?q='+q;
   $('toGpt').textContent=l.via('ChatGPT');$('toGpt').href='https://chatgpt.com/?q='+q;
   $('copy').textContent=l.copy;$('shut').textContent=l.shut;$('ctx').value=c;$('ctx').hidden=true;$('sheet').showModal()}
+// Read headlines aloud: start at one card, then move to the next until the end or until stopped.
+const tts=window.speechSynthesis;
+let on=-1,utter=null,timer=0,lock=null; // on: index of the card being read, -1 when stopped
+const calm=()=>matchMedia('(prefers-reduced-motion:reduce)').matches;
+const here=()=>Math.max(0,[...feed.children].filter(c=>c.offsetTop<feed.scrollTop+feed.clientHeight/2).length-1);
+const say=t=>{$('say').textContent=t;clearTimeout(say.t);if(t)say.t=setTimeout(()=>say(''),6000)};
+function marks(){feed.classList.toggle('playing',on>=0);
+  for(const b of feed.querySelectorAll('.play'))b.setAttribute('aria-label',on>=0?L[lang].pause:L[lang].play)}
+function stop(msg){clearTimeout(timer);on=-1;utter=null;tts?.cancel();lock?.release().catch(()=>{});lock=null;marks();if(msg)say(msg)}
+async function awake(){if(lock&&!lock.released)return;try{const w=await navigator.wakeLock.request('screen');if(on<0)w.release();else lock=w}catch{}}
+function read(i){
+  clearTimeout(timer);utter=null;
+  if(!shown[i])return stop();
+  if(!tts)return stop(L[lang].noPlay);
+  const s=shown[i],w=inLang(s),k=w===s?'en':lang,all=tts.getVoices(),mine=all.filter(v=>v.lang.toLowerCase().startsWith(k));
+  if(all.length&&!mine.length)return stop(L[k].noVoice);
+  on=i;marks();awake();
+  if(tts.speaking||tts.pending)tts.cancel();
+  const u=utter=new SpeechSynthesisUtterance(w.title);
+  u.lang=k+'-IN';const v=mine.find(v=>/[-_]IN/i.test(v.lang))||mine[0];if(v)u.voice=v;
+  // Events of a headline that was cut short are ignored: utter has moved on by then.
+  u.onstart=()=>{if(utter===u)clearTimeout(timer)};
+  u.onend=()=>{if(utter!==u)return;clearTimeout(timer);
+    if(!shown[i+1])return stop();
+    on=i+1;feed.scrollTo({top:feed.children[on].offsetTop,behavior:calm()?'auto':'smooth'});timer=setTimeout(()=>read(on),700)};
+  u.onerror=e=>{if(utter===u)stop(/language|voice/.test(e.error)?L[k].noVoice:L[lang].noPlay)};
+  timer=setTimeout(()=>stop(L[lang].noPlay),8000);
+  tts.speak(u);
+}
+// Swiping while it reads: carry on from the card the reader stopped at.
+let settle=0;
+feed.addEventListener('scroll',()=>{if(on<0)return;clearTimeout(settle);settle=setTimeout(()=>{if(on>=0&&here()!==on)read(here())},250)});
+addEventListener('pagehide',()=>stop());
+tts?.getVoices();
 function draw(at=0){
+  stop();
   const l=L[lang];
   const all=(data.items||[]).filter(s=>/^https:\/\//.test(s.url));
   const names=['All',...Object.keys(T).filter(t=>all.some(s=>!s.own&&s.topic===t)),...(all.some(s=>s.own)?[MORE]:[])];
@@ -142,17 +184,17 @@ function draw(at=0){
   feed.innerHTML=list.map((s,i)=>{const [c,t,art]=T[s.topic]||T.World,w=inLang(s);
     return `<article class="card" style="--c:${c};--t:${t}">
     <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${art}</svg>
-    <div class="body"><div class="meta"><span>${esc(tn(s.topic))}, ${esc(s.at?ago(s.at):day(s.date))}</span><button class="ask" data-i="${i}">${l.ask}</button></div><h2>${esc(w.title)}</h2><p>${esc(w.text)}</p>
+    <div class="body"><div class="meta"><span>${esc(tn(s.topic))}, ${esc(s.at?ago(s.at):day(s.date))}</span><button class="play" data-i="${i}"><svg class="off" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg><svg class="on" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button><button class="ask" data-i="${i}">${l.ask}</button></div><h2>${esc(w.title)}</h2><p>${esc(w.text)}</p>
     <a class="go" href="${esc(s.url)}" target="_blank" rel="noopener"><span>${esc(l.read(s.source))}</span><span>${l.of(i+1,list.length)}</span></a></div></article>`}).join('')
     +(list.length?note(l.end,topic===MORE?l.own:l.done,`<button id="again">${l.top}</button>`):note(l.none,l.soon));
-  feed.scrollTo({top:feed.children[at]?.offsetTop||0,behavior:'instant'});stamp();
+  feed.scrollTo({top:feed.children[at]?.offsetTop||0,behavior:'instant'});marks();stamp();
 }
-const step=d=>feed.scrollBy({top:d*feed.clientHeight,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+const step=d=>feed.scrollBy({top:d*feed.clientHeight,behavior:calm()?'auto':'smooth'});
 
 $('langs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.dataset.l===lang)return;
   lang=b.dataset.l;try{localStorage.setItem('lang',lang)}catch{}
   chrome();$('langs').querySelector(`[data-l=${lang}]`).focus();
-  if(data)draw([...feed.children].filter(c=>c.offsetTop<feed.scrollTop+feed.clientHeight/2).length-1)});
+  if(data){const i=on>=0?on:here(),go=on>=0;draw(i);if(go)read(i)}});
 $('topics').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
   topic=b.dataset.t;try{localStorage.setItem('topic',topic)}catch{}draw()});
 for(const i of ['toClaude','toGpt','shut'])$(i).addEventListener('click',()=>setTimeout(()=>$('sheet').close()));
@@ -160,7 +202,9 @@ $('sheet').addEventListener('click',e=>{if(e.target===$('sheet')&&e.clientY<$('s
 $('copy').addEventListener('click',async()=>{const c=$('ctx');
   try{await navigator.clipboard.writeText(c.value)}catch{c.hidden=false;c.focus();c.select();return}
   $('copy').textContent=L[lang].copied});
-feed.addEventListener('click',e=>{const b=e.target.closest('.ask');if(b)return openAsk(shown[b.dataset.i]);if(e.target.id==='again')feed.scrollTo({top:0})});
+feed.addEventListener('click',e=>{const p=e.target.closest('.play');if(p){say('');return on>=0?stop():read(+p.dataset.i)}
+  if(e.target.closest('.ask,.go')&&on>=0)stop();
+  const b=e.target.closest('.ask');if(b)return openAsk(shown[b.dataset.i]);if(e.target.id==='again')feed.scrollTo({top:0})});
 $('fresh').addEventListener('click',()=>{data=next;$('fresh').hidden=true;draw()});
 addEventListener('keydown',e=>{if($('sheet').open)return;const d={ArrowDown:1,PageDown:1,ArrowUp:-1,PageUp:-1}[e.key];if(d){e.preventDefault();step(d)}});
 setInterval(stamp,6e4);setInterval(()=>{if(!document.hidden)load()},9e5);
@@ -180,7 +224,7 @@ const load=async()=>{
   const d={key:(p?.updatedAt||'')+(l?.updatedAt||''),items:[...picks,...rest],
     updatedAt:[p,l].filter(Boolean).map(x=>x.updatedAt).sort((a,b)=>new Date(b)-new Date(a))[0]};
   if(data&&d.key===data.key)return;
-  if(data&&feed.scrollTop>40){next=d;$('fresh').hidden=false}else{data=d;draw()}
+  if(data&&(feed.scrollTop>40||on>=0)){next=d;$('fresh').hidden=false}else{data=d;draw()}
 };
 chrome();feed.innerHTML=note(L[lang].loading,'');
 load();
