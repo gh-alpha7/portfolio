@@ -1,40 +1,74 @@
 {
- "updatedAt": "2026-12-26T01:23:06Z",
+ "updatedAt": "2026-12-26T13:25:48Z",
  "items": [
   {
    "id": "kyiv-after-truce",
    "topic": "World",
    "date": "26 Dec",
-   "title": "Missiles hit Kyiv after the Christmas break",
-   "text": "The city’s mayor says Russia attacked soon after the two-day break in the war ended.",
-   "source": "The Jerusalem Post",
-   "url": "https://www.jpost.com/international/internationalrussia-ukraine-war/article-919384",
-   "also": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+   "title": "Russia attacks Ukraine after the Christmas break",
+   "text": "The fighting had stopped for Christmas. New missiles killed 1 person and hurt 13 in Kyiv.",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+   "also": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor",
    "hi": {
-    "title": "क्रिसमस के बाद कीव पर मिसाइल हमला",
-    "text": "लड़ाई दो दिन रुकी थी। मेयर ने कहा कि इसके कुछ ही समय बाद रूस ने हमला किया।"
-   },
-   "kn": {
-    "title": "ಕ್ರಿಸ್‌ಮಸ್ ನಂತರ ಕೀವ್ ಮೇಲೆ ಕ್ಷಿಪಣಿ ದಾಳಿ",
-    "text": "ಯುದ್ಧ ಎರಡು ದಿನ ನಿಂತಿತ್ತು. ಅದು ಮುಗಿದ ಸ್ವಲ್ಪ ಹೊತ್ತಿಗೆ ರಷ್ಯಾ ದಾಳಿ ಮಾಡಿತು ಎಂದು ಮೇಯರ್ ಹೇಳಿದ್ದಾರೆ."
+    "title": "क्रिसमस के बाद यूक्रेन पर फिर रूस का हमला",
+    "text": "क्रिसमस के लिए लड़ाई रुकी थी। नई मिसाइलों से कीव में 1 व्यक्ति की मौत हुई और 13 घायल हुए।"
    }
   },
   {
-   "id": "chief-secretaries",
+   "id": "kashmir-snow",
    "topic": "India",
-   "date": "25 Dec",
-   "title": "PM Modi will meet top officers of all states",
-   "text": "They will meet in Delhi on 26 and 27 December. They will talk about how states can grow.",
-   "source": "The Federal",
-   "url": "https://thefederal.com/category/news/pm-modi-chair-chief-secretaries-conference-december-26-27-267423",
-   "also": "https://indianmasterminds.com/news/6th-national-conference-chief-secretaries-2026-261289/",
+   "date": "26 Dec",
+   "title": "9 people die in Kashmir and Ladakh",
+   "text": "Snow slides and a falling rock killed them. Srinagar flights stopped. More snow may come.",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/ladakh/several-people-dead-and-many-rescued-following-avalanche-in-ladakh/article71858625.ece",
+   "also": "https://businessupturn.com/nation/heavy-snow-paralyses-kashmir-nine-dead-seven-missing-as-avalanches-hit-gurez-and-ladakh-flights-grounded/",
    "hi": {
-    "title": "पीएम मोदी सभी राज्यों के बड़े अफसरों से मिलेंगे",
-    "text": "यह बैठक 26 और 27 दिसंबर को दिल्ली में है। राज्यों के विकास पर बात होगी।"
-   },
-   "kn": {
-    "title": "ಎಲ್ಲಾ ರಾಜ್ಯಗಳ ಉನ್ನತ ಅಧಿಕಾರಿಗಳ ಜೊತೆ ಮೋದಿ ಸಭೆ",
-    "text": "ಡಿಸೆಂಬರ್ 26 ಮತ್ತು 27ರಂದು ದೆಹಲಿಯಲ್ಲಿ ಸಭೆ ಇದೆ. ರಾಜ್ಯಗಳ ಬೆಳವಣಿಗೆ ಬಗ್ಗೆ ಮಾತನಾಡುತ್ತಾರೆ."
+    "title": "कश्मीर और लद्दाख में 9 लोगों की मौत",
+    "text": "बर्फ खिसकने और चट्टान गिरने से मौतें हुईं। श्रीनगर की उड़ानें रुकीं। और बर्फ गिर सकती है।"
+   }
+  },
+  {
+   "id": "kinshasa-floods",
+   "topic": "World",
+   "date": "26 Dec",
+   "title": "Floods kill at least 115 people in DR Congo",
+   "text": "Heavy rain hit Kinshasa, the capital city. Walls fell and rivers flooded.",
+   "source": "Hindustan Times",
+   "url": "https://www.hindustantimes.com/world-news/heavy-rainfall-floods-wreak-havoc-in-dr-congos-kinshasa-people-killed-several-buildings-roads-swept-away-101798253666426.html",
+   "also": "https://gulfnews.com/world/africa/at-least-115-killed-in-dr-congo-after-days-of-flooding-in-capital-kinshasa-1.500795583",
+   "hi": {
+    "title": "डीआर कांगो में बाढ़ से कम से कम 115 मौतें",
+    "text": "राजधानी किंशासा में भारी बारिश हुई। दीवारें गिरीं और नदियों में बाढ़ आ गई।"
+   }
+  },
+  {
+   "id": "ecuador-peru",
+   "topic": "World",
+   "date": "26 Dec",
+   "title": "Heavy rain kills many in Ecuador and Peru",
+   "text": "At least 17 people died in Ecuador. In Peru, a mudslide killed more than 70.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
+   "also": "https://www.euronews.com/2026/12/26/ecuador-floods-and-landslides-linked-to-el-nino-leave-at-least-17-dead",
+   "hi": {
+    "title": "इक्वाडोर और पेरू में भारी बारिश से कई मौतें",
+    "text": "इक्वाडोर में कम से कम 17 लोगों की मौत हुई। पेरू में कीचड़ और मलबे से 70 से ज्यादा लोग मारे गए।"
+   }
+  },
+  {
+   "id": "bank-attacks",
+   "topic": "Business",
+   "date": "25 Dec",
+   "title": "Online attacks hit several Indian banks",
+   "text": "Over ₹92 crore was stolen at Bank of Maharashtra. If you lose money to online fraud, call 1930.",
+   "source": "Free Press Journal",
+   "url": "https://www.freepressjournal.in/tech/cyberattacks-on-indian-banks-what-users-need-to-do-to-protect-their-accounts",
+   "also": "https://www.indiatvnews.com/business/news/cyberattacks-rock-banks-in-december-money-up-to-rs-200-crore-at-risk-know-how-to-protect-your-account-2026-12-25-1062851",
+   "hi": {
+    "title": "भारत के कई बैंकों पर ऑनलाइन हमले",
+    "text": "बैंक ऑफ महाराष्ट्र से ₹92 करोड़ से ज्यादा चोरी हुए। ऑनलाइन ठगी में पैसा जाए तो 1930 पर कॉल करें।"
    }
   },
   {
@@ -49,118 +83,160 @@
    "hi": {
     "title": "अमेरिका चीन को कम एआई चिप बेचना चाहता है",
     "text": "ट्रंप ने कहा कि वे इसके लिए नए कानून पर साइन करेंगे। चीन ने कहा कि वह जवाब देगा।"
-   },
-   "kn": {
-    "title": "ಚೀನಾಕ್ಕೆ ಕಡಿಮೆ ಎಐ ಚಿಪ್ ಮಾರಲು ಅಮೆರಿಕ ಯೋಜನೆ",
-    "text": "ಇದಕ್ಕಾಗಿ ಹೊಸ ಕಾನೂನಿಗೆ ಸಹಿ ಹಾಕುವುದಾಗಿ ಟ್ರಂಪ್ ಹೇಳಿದ್ದಾರೆ. ತಕ್ಕ ಉತ್ತರ ಕೊಡುವುದಾಗಿ ಚೀನಾ ಹೇಳಿದೆ."
    }
   },
   {
-   "id": "ind-sl-t20",
-   "topic": "Sport",
-   "date": "24 Dec",
-   "title": "India win the T20 series against Sri Lanka",
-   "text": "India won by 30 runs. Ishan Kishan made 82. The last match is on Sunday in Pune.",
-   "source": "The Federal",
-   "url": "https://thefederal.com/sports/cricket/2nd-t20i-ishan-kishan-shines-india-win-series-over-sri-lanka-267365",
-   "also": "https://theopenpress.in/article/india-sri-lanka-t20i-result",
-   "hi": {
-    "title": "भारत ने श्रीलंका से टी20 सीरीज जीती",
-    "text": "भारत 30 रन से जीता। ईशान किशन ने 82 रन बनाए। आखिरी मैच रविवार को पुणे में है।"
-   },
-   "kn": {
-    "title": "ಶ್ರೀಲಂಕಾ ವಿರುದ್ಧ ಟಿ20 ಸರಣಿ ಗೆದ್ದ ಭಾರತ",
-    "text": "ಭಾರತ 30 ರನ್‌ಗಳಿಂದ ಗೆದ್ದಿತು. ಇಶಾನ್ ಕಿಶನ್ 82 ರನ್ ಹೊಡೆದರು. ಕೊನೆಯ ಪಂದ್ಯ ಭಾನುವಾರ ಪುಣೆಯಲ್ಲಿದೆ."
-   }
-  },
-  {
-   "id": "himachal-snow",
-   "topic": "India",
-   "date": "25 Dec",
-   "title": "Very heavy snow may fall in Himachal",
-   "text": "The weather office gave its top warning for Lahaul-Spiti and Kinnaur. Tourists must be careful.",
-   "source": "NDTV",
-   "url": "https://www.ndtv.com/india-news/red-alert-issued-for-heavy-snowfall-in-himachals-lahaul-spiti-kinnaur-12513423",
-   "also": "https://www.aninews.in/news/national/general-news/hp-imd-issues-red-alert-for-heavy-snowfall-in-lahaul-spiti-kinnaur-tourists-advised-to-exercise-caution20261225214506/",
-   "hi": {
-    "title": "हिमाचल में बहुत भारी बर्फबारी हो सकती है",
-    "text": "मौसम विभाग ने लाहौल-स्पीति और किन्नौर के लिए सबसे बड़ी चेतावनी दी है। पर्यटक सावधान रहें।"
-   },
-   "kn": {
-    "title": "ಹಿಮಾಚಲದಲ್ಲಿ ಭಾರಿ ಹಿಮ ಬೀಳಬಹುದು",
-    "text": "ಲಾಹೌಲ್-ಸ್ಪಿತಿ ಮತ್ತು ಕಿನ್ನೌರ್‌ಗೆ ಹವಾಮಾನ ಇಲಾಖೆ ದೊಡ್ಡ ಎಚ್ಚರಿಕೆ ನೀಡಿದೆ. ಪ್ರವಾಸಿಗರು ಜಾಗ್ರತೆಯಿಂದಿರಿ."
-   }
-  },
-  {
-   "id": "foreign-money",
-   "topic": "Business",
-   "date": "25 Dec",
-   "title": "India may get new rules for foreign investors",
-   "text": "Reports say the Cabinet passed a plan to bring more foreign money into India.",
-   "source": "ThePrint",
-   "url": "https://theprint.in/economy/cabinet-approves-revamped-model-bilateral-investment-treaty-to-boost-foreign-investment/3136540/",
-   "also": "https://www.aninews.in/news/business/cabinet-clears-new-investment-treaty-framework-for-faster-resolution-of-foreign-investor-disputes-sources20261225190732/",
-   "hi": {
-    "title": "विदेशी निवेशकों के लिए नए नियम आ सकते हैं",
-    "text": "खबरों के मुताबिक, कैबिनेट ने भारत में ज्यादा विदेशी पैसा लाने की योजना पास की है।"
-   },
-   "kn": {
-    "title": "ವಿದೇಶಿ ಹೂಡಿಕೆದಾರರಿಗೆ ಹೊಸ ನಿಯಮ ಬರಬಹುದು",
-    "text": "ಭಾರತಕ್ಕೆ ಹೆಚ್ಚು ವಿದೇಶಿ ಹಣ ತರುವ ಯೋಜನೆಗೆ ಸಂಪುಟ ಒಪ್ಪಿದೆ ಎಂದು ವರದಿಗಳು ಹೇಳುತ್ತವೆ."
-   }
-  },
-  {
-   "id": "finland-missile",
+   "id": "cuba-warship",
    "topic": "World",
-   "date": "25 Dec",
-   "title": "Finland shoots down a missile over its land",
-   "text": "Finland says it was very likely a Russian missile. It was shot down earlier this week.",
+   "date": "26 Dec",
+   "title": "US warship seen near Cuba",
+   "text": "Trump has threatened to use the military against Cuba. Many fear that the US may attack.",
    "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile",
-   "also": "https://ktvz.com/news/national-world/cnn-world/2026/12/25/finland-says-it-shot-down-a-russian-cruise-missile-that-violated-its-airspace/",
+   "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far",
+   "also": "https://www.timesofisrael.com/us-warship-spotted-off-cubas-coast-amid-fears-of-possible-american-military-strike/",
    "hi": {
-    "title": "फिनलैंड ने एक मिसाइल को हवा में मार गिराया",
-    "text": "फिनलैंड का कहना है कि बहुत संभव है यह रूस की मिसाइल थी। इसे इसी हफ्ते गिराया गया।"
-   },
-   "kn": {
-    "title": "ತನ್ನ ದೇಶದ ಮೇಲೆ ಬಂದ ಕ್ಷಿಪಣಿ ಹೊಡೆದ ಫಿನ್‌ಲ್ಯಾಂಡ್",
-    "text": "ಅದು ರಷ್ಯಾದ ಕ್ಷಿಪಣಿ ಆಗಿರುವ ಸಾಧ್ಯತೆ ಹೆಚ್ಚು ಎಂದು ಫಿನ್‌ಲ್ಯಾಂಡ್ ಹೇಳಿದೆ. ಇದು ಇದೇ ವಾರ ನಡೆದಿದೆ."
+    "title": "क्यूबा के पास दिखा अमेरिका का जंगी जहाज",
+    "text": "ट्रंप क्यूबा पर सेना के इस्तेमाल की धमकी दे चुके हैं। कई लोगों को डर है कि अमेरिका हमला कर सकता है।"
    }
   },
   {
-   "id": "starliner-january",
-   "topic": "Science",
-   "date": "25 Dec",
-   "title": "Boeing spacecraft may fly again in January",
-   "text": "Starliner will carry no people on this trip. It had problems on a flight in 2024.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/science/2026/dec/25/nasa-2027-plans",
-   "also": "https://www.wesh.com/article/nasa-boeing-starliner-uncrewed-flight-2027/74709265",
+   "id": "chad-attack",
+   "topic": "World",
+   "date": "26 Dec",
+   "title": "56 soldiers killed in Chad, in Africa",
+   "text": "The army says the armed group Boko Haram attacked them near the border with Niger.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack",
+   "also": "https://gulfnews.com/world/africa/56-chadian-soldiers-killed-in-boko-haram-attack-1.500796507",
    "hi": {
-    "title": "बोइंग का अंतरिक्ष यान जनवरी में उड़ सकता है",
-    "text": "इस बार स्टारलाइनर में कोई इंसान नहीं होगा। 2024 की उड़ान में इसमें दिक्कतें आई थीं।"
-   },
-   "kn": {
-    "title": "ಬೋಯಿಂಗ್ ನೌಕೆ ಜನವರಿಯಲ್ಲಿ ಮತ್ತೆ ಹಾರಬಹುದು",
-    "text": "ಈ ಬಾರಿ ಸ್ಟಾರ್‌ಲೈನರ್‌ನಲ್ಲಿ ಜನರು ಇರುವುದಿಲ್ಲ. 2024ರ ಹಾರಾಟದಲ್ಲಿ ಅದಕ್ಕೆ ತೊಂದರೆಗಳಾಗಿದ್ದವು."
+    "title": "अफ्रीका के देश चाड में 56 सैनिक मारे गए",
+    "text": "सेना ने कहा कि हथियारबंद गुट बोको हराम ने नाइजर की सीमा के पास उन पर हमला किया।"
+   }
+  },
+  {
+   "id": "meghalaya-mine",
+   "topic": "India",
+   "date": "26 Dec",
+   "title": "8 workers die in a coal mine in Meghalaya",
+   "text": "There was a blast in an illegal mine. Teams are looking for others who may be trapped.",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/meghalaya/meghalaya-mine-blast-victim-autopsy-details-december-26-2026/article71858507.ece",
+   "also": "https://www.thequint.com/news/breaking-news/meghalaya-mine-blast-eight-dead-workers-trapped",
+   "hi": {
+    "title": "मेघालय की कोयला खदान में 8 मजदूरों की मौत",
+    "text": "एक अवैध खदान में धमाका हुआ। टीमें उन लोगों को ढूंढ रही हैं जो अंदर फंसे हो सकते हैं।"
    }
   },
   {
    "id": "hasina-return",
    "topic": "World",
-   "date": "25 Dec",
-   "title": "Sheikh Hasina plans to go back to Bangladesh",
-   "text": "Her party says the former prime minister will cross the border from India on 28 December.",
-   "source": "Outlook India",
-   "url": "https://www.outlookindia.com/international/another-date-another-route-sheikh-hasina-to-return-to-bangladesh-on-dec-28-via-benapole",
-   "also": "https://www.yahoo.com/news/world/articles/bangladesh-tightens-security-hasina-revises-170322152.html",
+   "date": "26 Dec",
+   "title": "Thousands in Bangladesh protest for Hasina",
+   "text": "Her party says the former PM will come back from India on Monday. She faces a death sentence.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return",
+   "also": "https://www.hindustantimes.com/world-news/over-10-000-awami-league-supporters-protest-in-bangladesh-vandalise-toll-booths-ahead-of-sheikh-hasinas-planned-return-101798278106300.html",
    "hi": {
-    "title": "शेख हसीना बांग्लादेश लौटने की तैयारी में",
-    "text": "उनकी पार्टी ने कहा कि पूर्व प्रधानमंत्री 28 दिसंबर को भारत से सीमा पार करेंगी।"
-   },
-   "kn": {
-    "title": "ಬಾಂಗ್ಲಾದೇಶಕ್ಕೆ ಮರಳಲು ಶೇಖ್ ಹಸೀನಾ ಯೋಜನೆ",
-    "text": "ಮಾಜಿ ಪ್ರಧಾನಿ ಡಿಸೆಂಬರ್ 28ರಂದು ಭಾರತದಿಂದ ಗಡಿ ದಾಟುತ್ತಾರೆ ಎಂದು ಅವರ ಪಕ್ಷ ಹೇಳಿದೆ."
+    "title": "बांग्लादेश में हसीना के लिए हजारों सड़कों पर",
+    "text": "पार्टी ने कहा कि पूर्व पीएम सोमवार को भारत से लौटेंगी। वहां उन्हें मौत की सजा सुनाई जा चुकी है।"
+   }
+  },
+  {
+   "id": "finland-missile",
+   "topic": "World",
+   "date": "26 Dec",
+   "title": "Finland shoots down a missile over its land",
+   "text": "Finland says it was very likely Russian. NATO, its military group, plans stronger defence.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+   "also": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile",
+   "hi": {
+    "title": "फिनलैंड ने एक मिसाइल को हवा में मार गिराया",
+    "text": "फिनलैंड ने कहा कि बहुत संभव है यह रूस की थी। उसका सैन्य गुट नाटो सुरक्षा और मजबूत करेगा।"
+   }
+  },
+  {
+   "id": "sudan-ethiopia",
+   "topic": "World",
+   "date": "26 Dec",
+   "title": "Sudan accuses Ethiopia of an act of war",
+   "text": "Sudan says Ethiopia is helping a group that fights Sudan’s army. Ethiopia denies this.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border",
+   "also": "https://www.anews.com.tr/world/2026/12/26/sudan-says-alleged-ethiopian-aggression-through-rsf-is-declaration-of-war",
+   "hi": {
+    "title": "सूडान का इथियोपिया पर जंग छेड़ने का आरोप",
+    "text": "सूडान ने कहा कि इथियोपिया उसकी सेना से लड़ रहे गुट की मदद कर रहा है। इथियोपिया ने इसे गलत बताया।"
+   }
+  },
+  {
+   "id": "hormuz-tankers",
+   "topic": "World",
+   "date": "26 Dec",
+   "title": "Iran says 2 more oil ships exploded",
+   "text": "Iran says it happened near Hormuz, a key sea route for oil. No one else has confirmed it.",
+   "source": "NDTV",
+   "url": "https://www.ndtv.com/world-news/iran-claims-2-more-oil-tankers-explode-in-strait-of-hormuz-12513534",
+   "also": "https://thearabianpost.com/irgc-puts-fridays-hormuz-tanker-mine-toll-at-four",
+   "hi": {
+    "title": "ईरान ने कहा, तेल के 2 और जहाजों में धमाका",
+    "text": "ईरान के मुताबिक यह होर्मुज के पास हुआ, जो तेल का अहम समुद्री रास्ता है। किसी और ने पुष्टि नहीं की।"
+   }
+  },
+  {
+   "id": "china-mers",
+   "topic": "Science",
+   "date": "26 Dec",
+   "title": "Rare MERS virus found in 3 people in China",
+   "text": "MERS can make people very ill. One of them died. The WHO does not know how they caught it.",
+   "source": "Hindustan Times",
+   "url": "https://www.hindustantimes.com/world-news/source-of-mers-infection-cases-in-china-unknown-who-101798224520805.html",
+   "also": "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know",
+   "hi": {
+    "title": "चीन में 3 लोगों में मिला दुर्लभ मर्स वायरस",
+    "text": "मर्स से लोग बहुत बीमार हो सकते हैं। एक की मौत हुई। WHO को नहीं पता कि यह उन्हें कैसे हुआ।"
+   }
+  },
+  {
+   "id": "chat-apps",
+   "topic": "Tech",
+   "date": "25 Dec",
+   "title": "India may let chat apps work together",
+   "text": "You could then send a message from one app to another. This is only a government idea for now.",
+   "source": "Hindustan Times",
+   "url": "https://www.hindustantimes.com/india-news/govt-proposes-interoperability-portability-in-messaging-apps-verification-of-online-accounts-101798218011918.html",
+   "also": "https://inc42.com/buzz/it-ministry-seeks-interoperability-between-whatsapp-other-messaging-platforms/",
+   "hi": {
+    "title": "अलग-अलग चैट ऐप आपस में जुड़ सकते हैं",
+    "text": "तब एक ऐप से दूसरे ऐप पर मैसेज भेजा जा सकेगा। यह अभी भारत सरकार का सिर्फ एक सुझाव है।"
+   }
+  },
+  {
+   "id": "queensland-cyclone",
+   "topic": "World",
+   "date": "26 Dec",
+   "title": "A cyclone may hit northeast Australia",
+   "text": "It may reach land near Cooktown on Monday. The weather office asks people to get ready.",
+   "source": "Bureau of Meteorology",
+   "url": "https://www.bom.gov.au/video/severe-weather-update-tropical-cyclone-for-far-north-queensland",
+   "also": "https://www.theguardian.com/australia-news/2026/dec/26/more-wild-weather-on-way-for-australias-south-east-as-queensland-braces-for-cyclone",
+   "hi": {
+    "title": "ऑस्ट्रेलिया के उत्तर-पूर्व में आ सकता है तूफान",
+    "text": "यह सोमवार को कुकटाउन के पास पहुंच सकता है। मौसम विभाग ने लोगों से तैयार रहने को कहा है।"
+   }
+  },
+  {
+   "id": "gambling-sponsors",
+   "topic": "Sport",
+   "date": "26 Dec",
+   "title": "UK to stop some betting ads in football",
+   "text": "Betting firms with no UK licence cannot pay clubs for ads. The rule starts in August 2027.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/society/2026/dec/26/unregulated-gambling-firms-to-be-banned-from-sponsoring-premier-league-clubs",
+   "also": "https://sbcnews.co.uk/featurednews/2026/12/26/unlicensed-gambling-companies-banned-from-sponsoring-british-sport",
+   "hi": {
+    "title": "ब्रिटेन फुटबॉल में सट्टे के कुछ विज्ञापन रोकेगा",
+    "text": "ब्रिटेन के लाइसेंस के बिना सट्टा कंपनियां क्लबों को विज्ञापन नहीं दे सकेंगी। यह अगस्त 2027 से लागू होगा।"
    }
   },
   {
@@ -175,64 +251,20 @@
    "hi": {
     "title": "कुछ छोटे पेमेंट पर SMS नहीं आएगा",
     "text": "जनवरी से HDFC और ICICI बैंक ₹500 तक के कई पेमेंट पर SMS बंद करेंगे। ईमेल आते रहेंगे।"
-   },
-   "kn": {
-    "title": "ಕೆಲವು ಸಣ್ಣ ಪಾವತಿಗಳಿಗೆ SMS ಬರುವುದಿಲ್ಲ",
-    "text": "ಜನವರಿಯಿಂದ HDFC, ICICI ಬ್ಯಾಂಕ್ ₹500ರವರೆಗಿನ ಹಲವು ಪಾವತಿಗಳಿಗೆ SMS ನಿಲ್ಲಿಸುತ್ತವೆ. ಇಮೇಲ್ ಬರುತ್ತದೆ."
    }
   },
   {
-   "id": "bal-puraskar",
-   "topic": "India",
-   "date": "25 Dec",
-   "title": "22 children will get a national award",
-   "text": "President Murmu will give them the Bal Puraskar in Delhi on Saturday for their great work.",
-   "source": "The Statesman",
-   "url": "https://www.thestatesman.com/india/president-murmu-to-confer-bal-puraskar-on-22-children-on-veer-baal-diwas-on-dec-26-1503678602.html",
-   "also": "https://ommcomnews.com/india-news/president-to-honour-22-winners-of-pradhan-mantri-rashtriya-bal-puraskar-tomorrow/",
-   "hi": {
-    "title": "22 बच्चों को राष्ट्रीय पुरस्कार मिलेगा",
-    "text": "राष्ट्रपति मुर्मू शनिवार को दिल्ली में उन्हें अच्छे काम के लिए बाल पुरस्कार देंगी।"
-   },
-   "kn": {
-    "title": "22 ಮಕ್ಕಳಿಗೆ ರಾಷ್ಟ್ರೀಯ ಪ್ರಶಸ್ತಿ",
-    "text": "ಉತ್ತಮ ಸಾಧನೆಗಾಗಿ ರಾಷ್ಟ್ರಪತಿ ಮುರ್ಮು ಶನಿವಾರ ದೆಹಲಿಯಲ್ಲಿ ಬಾಲ ಪುರಸ್ಕಾರ ನೀಡಲಿದ್ದಾರೆ."
-   }
-  },
-  {
-   "id": "rapid-blitz-chess",
-   "topic": "Sport",
-   "date": "25 Dec",
-   "title": "Indian chess stars to play in Turkey",
-   "text": "Praggnanandhaa, Arjun and Humpy are in the team. It is the world event for fast chess.",
-   "source": "Deccan Chronicle",
-   "url": "https://www.deccanchronicle.com/sports/gukesh-eyes-redemption-at-world-rapid-and-blitz-after-setback-2017365",
-   "also": "https://chessgong.com/2026/12/world-rapid-blitz-2026-istanbul-preview",
-   "hi": {
-    "title": "तुर्की में खेलेंगे भारत के शतरंज सितारे",
-    "text": "टीम में प्रज्ञानानंद, अर्जुन और हंपी हैं। यह तेज शतरंज का विश्व मुकाबला है।"
-   },
-   "kn": {
-    "title": "ಟರ್ಕಿಯಲ್ಲಿ ಆಡಲಿರುವ ಭಾರತದ ಚೆಸ್ ತಾರೆಯರು",
-    "text": "ತಂಡದಲ್ಲಿ ಪ್ರಜ್ಞಾನಂದ, ಅರ್ಜುನ್ ಮತ್ತು ಹಂಪಿ ಇದ್ದಾರೆ. ಇದು ವೇಗದ ಚೆಸ್‌ನ ವಿಶ್ವ ಸ್ಪರ್ಧೆ."
-   }
-  },
-  {
-   "id": "japan-defence",
+   "id": "pakistan-al-jazeera",
    "topic": "World",
-   "date": "25 Dec",
-   "title": "Japan plans to spend more on its military",
-   "text": "The Cabinet passed a plan of about $83 billion. This is the most ever for Japan.",
-   "source": "The Defense Post",
-   "url": "https://thedefensepost.com/2026/12/25/japan-approves-record-82-7-billion-defense-budget-for-fiscal-2027/",
-   "also": "https://www.pbs.org/newshour/world/japan-approves-a-record-82-8-billion-defense-budget-ramping-up-drones-and-stealth-capabilities",
+   "date": "26 Dec",
+   "title": "Pakistan bans news channel Al Jazeera",
+   "text": "The channel says one reason is its news reports about an attack by an armed group.",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo",
+   "also": "https://www.hindustantimes.com/world-news/pakistan-shuts-al-jazeera-office-after-coverage-of-militant-attack-101798215643527.html",
    "hi": {
-    "title": "जापान सेना पर ज्यादा खर्च करना चाहता है",
-    "text": "कैबिनेट ने करीब 83 अरब डॉलर की योजना पास की। यह जापान में अब तक सबसे ज्यादा है।"
-   },
-   "kn": {
-    "title": "ಸೇನೆಗೆ ಹೆಚ್ಚು ಖರ್ಚು ಮಾಡಲು ಜಪಾನ್ ಯೋಜನೆ",
-    "text": "ಸುಮಾರು 83 ಬಿಲಿಯನ್ ಡಾಲರ್ ಯೋಜನೆಗೆ ಸಂಪುಟ ಒಪ್ಪಿದೆ. ಜಪಾನ್‌ನಲ್ಲಿ ಇದು ಇದುವರೆಗಿನ ಅತಿ ಹೆಚ್ಚು."
+    "title": "पाकिस्तान ने न्यूज चैनल अल जजीरा पर रोक लगाई",
+    "text": "चैनल ने कहा कि इसकी एक वजह हथियारबंद गुट के हमले पर उसकी खबरें हैं।"
    }
   },
   {
@@ -247,28 +279,34 @@
    "hi": {
     "title": "नीदरलैंड में मेटा के चश्मे की बिक्री पर रोक",
     "text": "चश्मे में कैमरा है। कोर्ट ने कहा कि इससे लोगों का वीडियो बिना बताए बन सकता है।"
-   },
-   "kn": {
-    "title": "ನೆದರ್‌ಲ್ಯಾಂಡ್ಸ್‌ನಲ್ಲಿ ಮೆಟಾ ಕನ್ನಡಕ ಮಾರಾಟಕ್ಕೆ ತಡೆ",
-    "text": "ಕನ್ನಡಕದಲ್ಲಿ ಕ್ಯಾಮೆರಾ ಇದೆ. ಜನರಿಗೆ ಗೊತ್ತಿಲ್ಲದೆ ವಿಡಿಯೊ ಮಾಡಬಹುದು ಎಂದು ಕೋರ್ಟ್ ಹೇಳಿದೆ."
    }
   },
   {
-   "id": "tiny-tree",
-   "topic": "Science",
+   "id": "foreign-money",
+   "topic": "Business",
    "date": "25 Dec",
-   "title": "Scientists make a very tiny Christmas tree",
-   "text": "It is made of just 39 carbon atoms. You need a special microscope to see it.",
-   "source": "Yahoo News",
-   "url": "https://www.yahoo.com/news/science/articles/tis-season-physicists-created-worlds-040000621.html",
-   "also": "https://www.mpi-halle.mpg.de/christmascene",
+   "title": "India may get new rules for foreign investors",
+   "text": "Reports say the Cabinet passed a plan to bring more foreign money into India.",
+   "source": "ThePrint",
+   "url": "https://theprint.in/economy/cabinet-approves-revamped-model-bilateral-investment-treaty-to-boost-foreign-investment/3136540/",
+   "also": "https://www.aninews.in/news/business/cabinet-clears-new-investment-treaty-framework-for-faster-resolution-of-foreign-investor-disputes-sources20261225190732/",
    "hi": {
-    "title": "वैज्ञानिकों ने बनाया बहुत छोटा क्रिसमस ट्री",
-    "text": "यह सिर्फ 39 कार्बन परमाणुओं से बना है। इसे देखने के लिए खास माइक्रोस्कोप चाहिए।"
-   },
-   "kn": {
-    "title": "ಅತಿ ಚಿಕ್ಕ ಕ್ರಿಸ್‌ಮಸ್ ಮರ ಮಾಡಿದ ವಿಜ್ಞಾನಿಗಳು",
-    "text": "ಇದರಲ್ಲಿ ಕೇವಲ 39 ಕಾರ್ಬನ್ ಪರಮಾಣುಗಳಿವೆ. ನೋಡಲು ವಿಶೇಷ ಮೈಕ್ರೊಸ್ಕೋಪ್ ಬೇಕು."
+    "title": "विदेशी निवेशकों के लिए नए नियम आ सकते हैं",
+    "text": "खबरों के मुताबिक, कैबिनेट ने भारत में ज्यादा विदेशी पैसा लाने की योजना पास की है।"
+   }
+  },
+  {
+   "id": "japan-defence",
+   "topic": "World",
+   "date": "25 Dec",
+   "title": "Japan plans to spend more on its military",
+   "text": "The Cabinet passed a plan of about $83 billion. This is the most ever for Japan.",
+   "source": "The Defense Post",
+   "url": "https://thedefensepost.com/2026/12/25/japan-approves-record-82-7-billion-defense-budget-for-fiscal-2027/",
+   "also": "https://www.pbs.org/newshour/world/japan-approves-a-record-82-8-billion-defense-budget-ramping-up-drones-and-stealth-capabilities",
+   "hi": {
+    "title": "जापान सेना पर ज्यादा खर्च करना चाहता है",
+    "text": "कैबिनेट ने करीब 83 अरब डॉलर की योजना पास की। यह जापान में अब तक सबसे ज्यादा है।"
    }
   }
  ]
