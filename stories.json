@@ -9,7 +9,15 @@
    "text": "The city’s mayor says Russia attacked soon after the two-day break in the war ended.",
    "source": "The Jerusalem Post",
    "url": "https://www.jpost.com/international/internationalrussia-ukraine-war/article-919384",
-   "also": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"
+   "also": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+   "hi": {
+    "title": "क्रिसमस के बाद कीव पर मिसाइल हमला",
+    "text": "लड़ाई दो दिन रुकी थी। मेयर ने कहा कि इसके कुछ ही समय बाद रूस ने हमला किया।"
+   },
+   "kn": {
+    "title": "ಕ್ರಿಸ್‌ಮಸ್ ನಂತರ ಕೀವ್ ಮೇಲೆ ಕ್ಷಿಪಣಿ ದಾಳಿ",
+    "text": "ಯುದ್ಧ ಎರಡು ದಿನ ನಿಂತಿತ್ತು. ಅದು ಮುಗಿದ ಸ್ವಲ್ಪ ಹೊತ್ತಿಗೆ ರಷ್ಯಾ ದಾಳಿ ಮಾಡಿತು ಎಂದು ಮೇಯರ್ ಹೇಳಿದ್ದಾರೆ."
+   }
   },
   {
    "id": "chief-secretaries",
@@ -19,7 +27,15 @@
    "text": "They will meet in Delhi on 26 and 27 December. They will talk about how states can grow.",
    "source": "The Federal",
    "url": "https://thefederal.com/category/news/pm-modi-chair-chief-secretaries-conference-december-26-27-267423",
-   "also": "https://indianmasterminds.com/news/6th-national-conference-chief-secretaries-2026-261289/"
+   "also": "https://indianmasterminds.com/news/6th-national-conference-chief-secretaries-2026-261289/",
+   "hi": {
+    "title": "पीएम मोदी सभी राज्यों के बड़े अफसरों से मिलेंगे",
+    "text": "यह बैठक 26 और 27 दिसंबर को दिल्ली में है। राज्यों के विकास पर बात होगी।"
+   },
+   "kn": {
+    "title": "ಎಲ್ಲಾ ರಾಜ್ಯಗಳ ಉನ್ನತ ಅಧಿಕಾರಿಗಳ ಜೊತೆ ಮೋದಿ ಸಭೆ",
+    "text": "ಡಿಸೆಂಬರ್ 26 ಮತ್ತು 27ರಂದು ದೆಹಲಿಯಲ್ಲಿ ಸಭೆ ಇದೆ. ರಾಜ್ಯಗಳ ಬೆಳವಣಿಗೆ ಬಗ್ಗೆ ಮಾತನಾಡುತ್ತಾರೆ."
+   }
   },
   {
    "id": "ai-chip-bill",
@@ -29,7 +45,15 @@
    "text": "Trump says he will sign a new law for this. China says it will hit back.",
    "source": "The Korea Times",
    "url": "https://www.koreatimes.co.kr/world/20261225/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-threatens-retaliation",
-   "also": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312"
+   "also": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312",
+   "hi": {
+    "title": "अमेरिका चीन को कम एआई चिप बेचना चाहता है",
+    "text": "ट्रंप ने कहा कि वे इसके लिए नए कानून पर साइन करेंगे। चीन ने कहा कि वह जवाब देगा।"
+   },
+   "kn": {
+    "title": "ಚೀನಾಕ್ಕೆ ಕಡಿಮೆ ಎಐ ಚಿಪ್ ಮಾರಲು ಅಮೆರಿಕ ಯೋಜನೆ",
+    "text": "ಇದಕ್ಕಾಗಿ ಹೊಸ ಕಾನೂನಿಗೆ ಸಹಿ ಹಾಕುವುದಾಗಿ ಟ್ರಂಪ್ ಹೇಳಿದ್ದಾರೆ. ತಕ್ಕ ಉತ್ತರ ಕೊಡುವುದಾಗಿ ಚೀನಾ ಹೇಳಿದೆ."
+   }
   },
   {
    "id": "ind-sl-t20",
@@ -39,7 +63,15 @@
    "text": "India won by 30 runs. Ishan Kishan made 82. The last match is on Sunday in Pune.",
    "source": "The Federal",
    "url": "https://thefederal.com/sports/cricket/2nd-t20i-ishan-kishan-shines-india-win-series-over-sri-lanka-267365",
-   "also": "https://theopenpress.in/article/india-sri-lanka-t20i-result"
+   "also": "https://theopenpress.in/article/india-sri-lanka-t20i-result",
+   "hi": {
+    "title": "भारत ने श्रीलंका से टी20 सीरीज जीती",
+    "text": "भारत 30 रन से जीता। ईशान किशन ने 82 रन बनाए। आखिरी मैच रविवार को पुणे में है।"
+   },
+   "kn": {
+    "title": "ಶ್ರೀಲಂಕಾ ವಿರುದ್ಧ ಟಿ20 ಸರಣಿ ಗೆದ್ದ ಭಾರತ",
+    "text": "ಭಾರತ 30 ರನ್‌ಗಳಿಂದ ಗೆದ್ದಿತು. ಇಶಾನ್ ಕಿಶನ್ 82 ರನ್ ಹೊಡೆದರು. ಕೊನೆಯ ಪಂದ್ಯ ಭಾನುವಾರ ಪುಣೆಯಲ್ಲಿದೆ."
+   }
   },
   {
    "id": "himachal-snow",
@@ -49,7 +81,15 @@
    "text": "The weather office gave its top warning for Lahaul-Spiti and Kinnaur. Tourists must be careful.",
    "source": "NDTV",
    "url": "https://www.ndtv.com/india-news/red-alert-issued-for-heavy-snowfall-in-himachals-lahaul-spiti-kinnaur-12513423",
-   "also": "https://www.aninews.in/news/national/general-news/hp-imd-issues-red-alert-for-heavy-snowfall-in-lahaul-spiti-kinnaur-tourists-advised-to-exercise-caution20261225214506/"
+   "also": "https://www.aninews.in/news/national/general-news/hp-imd-issues-red-alert-for-heavy-snowfall-in-lahaul-spiti-kinnaur-tourists-advised-to-exercise-caution20261225214506/",
+   "hi": {
+    "title": "हिमाचल में बहुत भारी बर्फबारी हो सकती है",
+    "text": "मौसम विभाग ने लाहौल-स्पीति और किन्नौर के लिए सबसे बड़ी चेतावनी दी है। पर्यटक सावधान रहें।"
+   },
+   "kn": {
+    "title": "ಹಿಮಾಚಲದಲ್ಲಿ ಭಾರಿ ಹಿಮ ಬೀಳಬಹುದು",
+    "text": "ಲಾಹೌಲ್-ಸ್ಪಿತಿ ಮತ್ತು ಕಿನ್ನೌರ್‌ಗೆ ಹವಾಮಾನ ಇಲಾಖೆ ದೊಡ್ಡ ಎಚ್ಚರಿಕೆ ನೀಡಿದೆ. ಪ್ರವಾಸಿಗರು ಜಾಗ್ರತೆಯಿಂದಿರಿ."
+   }
   },
   {
    "id": "foreign-money",
@@ -59,7 +99,15 @@
    "text": "Reports say the Cabinet passed a plan to bring more foreign money into India.",
    "source": "ThePrint",
    "url": "https://theprint.in/economy/cabinet-approves-revamped-model-bilateral-investment-treaty-to-boost-foreign-investment/3136540/",
-   "also": "https://www.aninews.in/news/business/cabinet-clears-new-investment-treaty-framework-for-faster-resolution-of-foreign-investor-disputes-sources20261225190732/"
+   "also": "https://www.aninews.in/news/business/cabinet-clears-new-investment-treaty-framework-for-faster-resolution-of-foreign-investor-disputes-sources20261225190732/",
+   "hi": {
+    "title": "विदेशी निवेशकों के लिए नए नियम आ सकते हैं",
+    "text": "खबरों के मुताबिक, कैबिनेट ने भारत में ज्यादा विदेशी पैसा लाने की योजना पास की है।"
+   },
+   "kn": {
+    "title": "ವಿದೇಶಿ ಹೂಡಿಕೆದಾರರಿಗೆ ಹೊಸ ನಿಯಮ ಬರಬಹುದು",
+    "text": "ಭಾರತಕ್ಕೆ ಹೆಚ್ಚು ವಿದೇಶಿ ಹಣ ತರುವ ಯೋಜನೆಗೆ ಸಂಪುಟ ಒಪ್ಪಿದೆ ಎಂದು ವರದಿಗಳು ಹೇಳುತ್ತವೆ."
+   }
   },
   {
    "id": "finland-missile",
@@ -69,7 +117,15 @@
    "text": "Finland says it was very likely a Russian missile. It was shot down earlier this week.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile",
-   "also": "https://ktvz.com/news/national-world/cnn-world/2026/12/25/finland-says-it-shot-down-a-russian-cruise-missile-that-violated-its-airspace/"
+   "also": "https://ktvz.com/news/national-world/cnn-world/2026/12/25/finland-says-it-shot-down-a-russian-cruise-missile-that-violated-its-airspace/",
+   "hi": {
+    "title": "फिनलैंड ने एक मिसाइल को हवा में मार गिराया",
+    "text": "फिनलैंड का कहना है कि बहुत संभव है यह रूस की मिसाइल थी। इसे इसी हफ्ते गिराया गया।"
+   },
+   "kn": {
+    "title": "ತನ್ನ ದೇಶದ ಮೇಲೆ ಬಂದ ಕ್ಷಿಪಣಿ ಹೊಡೆದ ಫಿನ್‌ಲ್ಯಾಂಡ್",
+    "text": "ಅದು ರಷ್ಯಾದ ಕ್ಷಿಪಣಿ ಆಗಿರುವ ಸಾಧ್ಯತೆ ಹೆಚ್ಚು ಎಂದು ಫಿನ್‌ಲ್ಯಾಂಡ್ ಹೇಳಿದೆ. ಇದು ಇದೇ ವಾರ ನಡೆದಿದೆ."
+   }
   },
   {
    "id": "starliner-january",
@@ -79,7 +135,15 @@
    "text": "Starliner will carry no people on this trip. It had problems on a flight in 2024.",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/science/2026/dec/25/nasa-2027-plans",
-   "also": "https://www.wesh.com/article/nasa-boeing-starliner-uncrewed-flight-2027/74709265"
+   "also": "https://www.wesh.com/article/nasa-boeing-starliner-uncrewed-flight-2027/74709265",
+   "hi": {
+    "title": "बोइंग का अंतरिक्ष यान जनवरी में उड़ सकता है",
+    "text": "इस बार स्टारलाइनर में कोई इंसान नहीं होगा। 2024 की उड़ान में इसमें दिक्कतें आई थीं।"
+   },
+   "kn": {
+    "title": "ಬೋಯಿಂಗ್ ನೌಕೆ ಜನವರಿಯಲ್ಲಿ ಮತ್ತೆ ಹಾರಬಹುದು",
+    "text": "ಈ ಬಾರಿ ಸ್ಟಾರ್‌ಲೈನರ್‌ನಲ್ಲಿ ಜನರು ಇರುವುದಿಲ್ಲ. 2024ರ ಹಾರಾಟದಲ್ಲಿ ಅದಕ್ಕೆ ತೊಂದರೆಗಳಾಗಿದ್ದವು."
+   }
   },
   {
    "id": "hasina-return",
@@ -89,7 +153,15 @@
    "text": "Her party says the former prime minister will cross the border from India on 28 December.",
    "source": "Outlook India",
    "url": "https://www.outlookindia.com/international/another-date-another-route-sheikh-hasina-to-return-to-bangladesh-on-dec-28-via-benapole",
-   "also": "https://www.yahoo.com/news/world/articles/bangladesh-tightens-security-hasina-revises-170322152.html"
+   "also": "https://www.yahoo.com/news/world/articles/bangladesh-tightens-security-hasina-revises-170322152.html",
+   "hi": {
+    "title": "शेख हसीना बांग्लादेश लौटने की तैयारी में",
+    "text": "उनकी पार्टी ने कहा कि पूर्व प्रधानमंत्री 28 दिसंबर को भारत से सीमा पार करेंगी।"
+   },
+   "kn": {
+    "title": "ಬಾಂಗ್ಲಾದೇಶಕ್ಕೆ ಮರಳಲು ಶೇಖ್ ಹಸೀನಾ ಯೋಜನೆ",
+    "text": "ಮಾಜಿ ಪ್ರಧಾನಿ ಡಿಸೆಂಬರ್ 28ರಂದು ಭಾರತದಿಂದ ಗಡಿ ದಾಟುತ್ತಾರೆ ಎಂದು ಅವರ ಪಕ್ಷ ಹೇಳಿದೆ."
+   }
   },
   {
    "id": "sms-500",
@@ -99,7 +171,15 @@
    "text": "From January, HDFC and ICICI Bank will stop many SMS alerts up to ₹500. Emails will still come.",
    "source": "Gadgets 360",
    "url": "https://www.gadgets360.com/internet/news/no-sms-for-transactions-up-to-rs-500-hdfc-sbi-icici-users-should-update-email-12508711",
-   "also": "https://www.businesstoday.in/latest/trends/photo/no-sms-for-small-payments-from-january-what-hdfc-bank-icici-bank-and-rbis-new-rules-mean-for-you-572220-2026-12-09"
+   "also": "https://www.businesstoday.in/latest/trends/photo/no-sms-for-small-payments-from-january-what-hdfc-bank-icici-bank-and-rbis-new-rules-mean-for-you-572220-2026-12-09",
+   "hi": {
+    "title": "कुछ छोटे पेमेंट पर SMS नहीं आएगा",
+    "text": "जनवरी से HDFC और ICICI बैंक ₹500 तक के कई पेमेंट पर SMS बंद करेंगे। ईमेल आते रहेंगे।"
+   },
+   "kn": {
+    "title": "ಕೆಲವು ಸಣ್ಣ ಪಾವತಿಗಳಿಗೆ SMS ಬರುವುದಿಲ್ಲ",
+    "text": "ಜನವರಿಯಿಂದ HDFC, ICICI ಬ್ಯಾಂಕ್ ₹500ರವರೆಗಿನ ಹಲವು ಪಾವತಿಗಳಿಗೆ SMS ನಿಲ್ಲಿಸುತ್ತವೆ. ಇಮೇಲ್ ಬರುತ್ತದೆ."
+   }
   },
   {
    "id": "bal-puraskar",
@@ -109,7 +189,15 @@
    "text": "President Murmu will give them the Bal Puraskar in Delhi on Saturday for their great work.",
    "source": "The Statesman",
    "url": "https://www.thestatesman.com/india/president-murmu-to-confer-bal-puraskar-on-22-children-on-veer-baal-diwas-on-dec-26-1503678602.html",
-   "also": "https://ommcomnews.com/india-news/president-to-honour-22-winners-of-pradhan-mantri-rashtriya-bal-puraskar-tomorrow/"
+   "also": "https://ommcomnews.com/india-news/president-to-honour-22-winners-of-pradhan-mantri-rashtriya-bal-puraskar-tomorrow/",
+   "hi": {
+    "title": "22 बच्चों को राष्ट्रीय पुरस्कार मिलेगा",
+    "text": "राष्ट्रपति मुर्मू शनिवार को दिल्ली में उन्हें अच्छे काम के लिए बाल पुरस्कार देंगी।"
+   },
+   "kn": {
+    "title": "22 ಮಕ್ಕಳಿಗೆ ರಾಷ್ಟ್ರೀಯ ಪ್ರಶಸ್ತಿ",
+    "text": "ಉತ್ತಮ ಸಾಧನೆಗಾಗಿ ರಾಷ್ಟ್ರಪತಿ ಮುರ್ಮು ಶನಿವಾರ ದೆಹಲಿಯಲ್ಲಿ ಬಾಲ ಪುರಸ್ಕಾರ ನೀಡಲಿದ್ದಾರೆ."
+   }
   },
   {
    "id": "rapid-blitz-chess",
@@ -119,7 +207,15 @@
    "text": "Praggnanandhaa, Arjun and Humpy are in the team. It is the world event for fast chess.",
    "source": "Deccan Chronicle",
    "url": "https://www.deccanchronicle.com/sports/gukesh-eyes-redemption-at-world-rapid-and-blitz-after-setback-2017365",
-   "also": "https://chessgong.com/2026/12/world-rapid-blitz-2026-istanbul-preview"
+   "also": "https://chessgong.com/2026/12/world-rapid-blitz-2026-istanbul-preview",
+   "hi": {
+    "title": "तुर्की में खेलेंगे भारत के शतरंज सितारे",
+    "text": "टीम में प्रज्ञानानंद, अर्जुन और हंपी हैं। यह तेज शतरंज का विश्व मुकाबला है।"
+   },
+   "kn": {
+    "title": "ಟರ್ಕಿಯಲ್ಲಿ ಆಡಲಿರುವ ಭಾರತದ ಚೆಸ್ ತಾರೆಯರು",
+    "text": "ತಂಡದಲ್ಲಿ ಪ್ರಜ್ಞಾನಂದ, ಅರ್ಜುನ್ ಮತ್ತು ಹಂಪಿ ಇದ್ದಾರೆ. ಇದು ವೇಗದ ಚೆಸ್‌ನ ವಿಶ್ವ ಸ್ಪರ್ಧೆ."
+   }
   },
   {
    "id": "japan-defence",
@@ -129,7 +225,15 @@
    "text": "The Cabinet passed a plan of about $83 billion. This is the most ever for Japan.",
    "source": "The Defense Post",
    "url": "https://thedefensepost.com/2026/12/25/japan-approves-record-82-7-billion-defense-budget-for-fiscal-2027/",
-   "also": "https://www.pbs.org/newshour/world/japan-approves-a-record-82-8-billion-defense-budget-ramping-up-drones-and-stealth-capabilities"
+   "also": "https://www.pbs.org/newshour/world/japan-approves-a-record-82-8-billion-defense-budget-ramping-up-drones-and-stealth-capabilities",
+   "hi": {
+    "title": "जापान सेना पर ज्यादा खर्च करना चाहता है",
+    "text": "कैबिनेट ने करीब 83 अरब डॉलर की योजना पास की। यह जापान में अब तक सबसे ज्यादा है।"
+   },
+   "kn": {
+    "title": "ಸೇನೆಗೆ ಹೆಚ್ಚು ಖರ್ಚು ಮಾಡಲು ಜಪಾನ್ ಯೋಜನೆ",
+    "text": "ಸುಮಾರು 83 ಬಿಲಿಯನ್ ಡಾಲರ್ ಯೋಜನೆಗೆ ಸಂಪುಟ ಒಪ್ಪಿದೆ. ಜಪಾನ್‌ನಲ್ಲಿ ಇದು ಇದುವರೆಗಿನ ಅತಿ ಹೆಚ್ಚು."
+   }
   },
   {
    "id": "meta-glasses",
@@ -139,7 +243,15 @@
    "text": "The glasses have a camera. The court says they can film people who do not know it.",
    "source": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
-   "also": "https://www.cbc.ca/news/business/dutch-court-bans-meta-glasses-9.7474401"
+   "also": "https://www.cbc.ca/news/business/dutch-court-bans-meta-glasses-9.7474401",
+   "hi": {
+    "title": "नीदरलैंड में मेटा के चश्मे की बिक्री पर रोक",
+    "text": "चश्मे में कैमरा है। कोर्ट ने कहा कि इससे लोगों का वीडियो बिना बताए बन सकता है।"
+   },
+   "kn": {
+    "title": "ನೆದರ್‌ಲ್ಯಾಂಡ್ಸ್‌ನಲ್ಲಿ ಮೆಟಾ ಕನ್ನಡಕ ಮಾರಾಟಕ್ಕೆ ತಡೆ",
+    "text": "ಕನ್ನಡಕದಲ್ಲಿ ಕ್ಯಾಮೆರಾ ಇದೆ. ಜನರಿಗೆ ಗೊತ್ತಿಲ್ಲದೆ ವಿಡಿಯೊ ಮಾಡಬಹುದು ಎಂದು ಕೋರ್ಟ್ ಹೇಳಿದೆ."
+   }
   },
   {
    "id": "tiny-tree",
@@ -149,7 +261,15 @@
    "text": "It is made of just 39 carbon atoms. You need a special microscope to see it.",
    "source": "Yahoo News",
    "url": "https://www.yahoo.com/news/science/articles/tis-season-physicists-created-worlds-040000621.html",
-   "also": "https://www.mpi-halle.mpg.de/christmascene"
+   "also": "https://www.mpi-halle.mpg.de/christmascene",
+   "hi": {
+    "title": "वैज्ञानिकों ने बनाया बहुत छोटा क्रिसमस ट्री",
+    "text": "यह सिर्फ 39 कार्बन परमाणुओं से बना है। इसे देखने के लिए खास माइक्रोस्कोप चाहिए।"
+   },
+   "kn": {
+    "title": "ಅತಿ ಚಿಕ್ಕ ಕ್ರಿಸ್‌ಮಸ್ ಮರ ಮಾಡಿದ ವಿಜ್ಞಾನಿಗಳು",
+    "text": "ಇದರಲ್ಲಿ ಕೇವಲ 39 ಕಾರ್ಬನ್ ಪರಮಾಣುಗಳಿವೆ. ನೋಡಲು ವಿಶೇಷ ಮೈಕ್ರೊಸ್ಕೋಪ್ ಬೇಕು."
+   }
   }
  ]
 }
