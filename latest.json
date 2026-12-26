@@ -1,6 +1,96 @@
 {
- "updatedAt": "2026-12-26T08:20:57+00:00",
+ "updatedAt": "2026-12-26T08:33:36+00:00",
  "items": [
+  {
+   "id": "8d4a4aac9c06",
+   "topic": "India",
+   "title": "Mallikarjun Kharge recalls his five-decade-long friendship with former CM Dharam Singh",
+   "text": "Recalling their long association, Mr. Kharge recalled that Dharam Singh had visited him on…",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/karnataka/mallikarjun-kharge-recalls-his-five-decade-long-friendship-with-former-cm-dharam-singh/article71856610.ece",
+   "at": "2026-12-26T08:26:53+00:00"
+  },
+  {
+   "id": "b96749e71f4f",
+   "topic": "India",
+   "title": "Vasantha Mohan Foundation honours 17th Vishishta Puraskarams recipients in Visakhapatnam",
+   "text": "Presiding over the programme, Acharya Balamohan, President of Vasantha Mohan Foundation…",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/cities/Visakhapatnam/vishishta-sahiti-puraskarams-presented-under-the-auspices-of-vasantha-mohan-foundation/article71858621.ece",
+   "at": "2026-12-26T08:26:12+00:00"
+  },
+  {
+   "id": "6c0dfcad246d",
+   "topic": "India",
+   "title": "Cop Uses Official Intel For Robbery, Arrested For Rs 17 Lakh Andhra Heist",
+   "text": "According to police, the gang used the information provided by the police inspector to…",
+   "source": "NDTV",
+   "url": "https://www.ndtv.com/india-news/cop-uses-official-intel-for-robbery-arrested-for-rs-17-lakh-andhra-heist-12514455#publisher=newsstand",
+   "at": "2026-12-26T08:26:03+00:00"
+  },
+  {
+   "id": "a9827434e67a",
+   "topic": "India",
+   "title": "Phone call to family from Goa helped cops track Coimbatore techie’s murder accused",
+   "text": "According to the latest probe details, Sanjay allegedly threw Swathi's severed head into…",
+   "source": "Hindustan Times",
+   "url": "https://www.hindustantimes.com/india-news/phone-call-to-family-from-goa-helped-cops-track-coimbatore-techie-s-murder-accused-101798271423116.html",
+   "at": "2026-12-26T08:24:17+00:00"
+  },
+  {
+   "id": "6d759f7febec",
+   "topic": "Sport",
+   "title": "BCCI Selectors Blasted By World Cup Winner For Random Selection For Zimbabwe ODIs: \"Ask Yashasvi Jaiswal\"",
+   "text": "As expected, the BCCI selectors have gone ahead with a fresh squad for the ODI series…",
+   "source": "NDTV",
+   "url": "https://sports.ndtv.com/cricket/bcci-selectors-blasted-by-world-cup-winner-k-srikkanth-for-random-selection-for-zimbabwe-odis-ask-yashasvi-jaiswal-12514424#publisher=newsstand",
+   "at": "2026-12-26T08:23:11+00:00"
+  },
+  {
+   "id": "769e6680658f",
+   "topic": "India",
+   "title": "'Chala, Chala, Darr Mat': Delhi Teen Shoots Self While Making Video, Dies",
+   "text": "The 17-year-old boy's family had alleged that he was killed by his friends.",
+   "source": "NDTV",
+   "url": "https://www.ndtv.com/delhi-news/chala-chala-darr-mat-delhi-teen-shoots-self-while-making-video-dies-12514429#publisher=newsstand",
+   "at": "2026-12-26T08:17:40+00:00"
+  },
+  {
+   "id": "f2a32dd25da2",
+   "topic": "World",
+   "title": "‘This is going to take longer than Christmas’: how homelessness charities met Burnham’s rough-sleeper challenge",
+   "text": "The Guardian has been shadowing outreach workers since September.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/society/2026/dec/26/this-is-going-to-take-longer-than-christmas-tracking-the-impact-of-burnhams-rough-sleeper-programme",
+   "at": "2026-12-26T08:16:12+00:00"
+  },
+  {
+   "id": "b18941d4b0be",
+   "topic": "India",
+   "title": "Terrorists Killed His Wife, FIR Said Cardiac Arrest, Now Daughter Is J&K MLA",
+   "text": "The killing of Girija Tikoo remains one of the most horrific episodes of Kashmir's…",
+   "source": "NDTV",
+   "url": "https://www.ndtv.com/india-news/jammu-and-kashmir-rechata-tikoo-terrorists-killed-his-wife-fir-said-cardiac-arrest-now-daughter-is-j-k-mla-12514409#publisher=newsstand",
+   "at": "2026-12-26T08:15:29+00:00"
+  },
+  {
+   "id": "43cf14131482",
+   "topic": "India",
+   "title": "Uncertainty over Nimisha Priya’s fate resurfaces as Yemeni family rejects reports of blood money deal",
+   "text": "Abdul Fatah Mahdi, the brother of Talal Abdo Mahdi, termed the latest reports in the…",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/kerala/uncertainty-over-nimisha-priyas-fate-resurfaces-with-yemeni-family-rejects-reports-of-blood-money-deal/article71858456.ece",
+   "at": "2026-12-26T08:15:15+00:00"
+  },
+  {
+   "id": "2758df234cd4",
+   "topic": "India",
+   "title": "Bangladesh's J-10CE deal with China puts renewed focus on India's eastern border",
+   "text": "Dhaka signed the contract for 20 fighters on December 24; Pakistan already flies the same…",
+   "source": "Hindustan Times",
+   "url": "https://www.hindustantimes.com/india-news/bangladeshs-j-10ce-deal-with-china-puts-renewed-focus-on-indias-eastern-border-101798264265983.html",
+   "at": "2026-12-26T08:10:03+00:00"
+  },
   {
    "id": "24bd683713de",
    "topic": "India",
@@ -11,26 +101,17 @@
    "at": "2026-12-26T08:10:02+00:00"
   },
   {
-   "id": "be46b35ef87b",
-   "topic": "India",
-   "title": "How is the Govt. curbing toll evasion challenge in its multi-lane free flow system? | Explained",
-   "text": "Union Minister Nitin Gadkari said some motorists hide or tamper with their registration…",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/how-is-the-govt-tackling-toll-evasion-in-its-multi-lane-free-flow-system-explained/article71858377.ece",
-   "at": "2026-12-26T08:09:08+00:00"
-  },
-  {
-   "id": "98160152b4c3",
-   "topic": "India",
-   "title": "MLAs, MPs, former Ministers, legislators invited for Sunday’s general council meeting of the AIADMK: “Agri” Krishnamurthy",
-   "text": "In the wake of rebellion against his leadership in mid-May, Edappadi Palaniswami removed…",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/mlas-mps-former-ministers-legislators-invited-for-sundays-general-council-meeting-of-the-aiadmk-agri-krishnamurthy/article71858627.ece",
-   "at": "2026-12-26T08:08:17+00:00"
+   "id": "530df3dfa38a",
+   "topic": "World",
+   "title": "The great Italian wine heist: who stole 30,000 bottles from high-end winery?",
+   "text": "Unsolved theft in Tuscany worth €5m and two smaller raids in Piedmont show how wine is…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/26/great-italian-wine-heist-30000-bottles-crime-marchesi-antinori",
+   "at": "2026-12-26T08:08:26+00:00"
   },
   {
    "id": "6795f32abb82",
-   "topic": "Tech",
+   "topic": "World",
    "title": "Western public opinion towards AI defined by distrust, survey finds",
    "text": "Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards…",
    "source": "The Guardian",
@@ -38,22 +119,13 @@
    "at": "2026-12-26T08:08:11+00:00"
   },
   {
-   "id": "c955c1099da4",
+   "id": "ed2254e76fef",
    "topic": "India",
-   "title": "Political, social Leaders pay tribute to Dr. Mukhtar Ahmad Ansari on 146th birth anniversary",
-   "text": "The occasion was also marked by the Annual Function of the institution, bringing together…",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/uttar-pradesh/political-social-leaders-pay-tribute-to-dr-mukhtar-ahmad-ansari-on-146th-birth-anniversary/article71856959.ece",
-   "at": "2026-12-26T08:03:14+00:00"
-  },
-  {
-   "id": "f2a32dd25da2",
-   "topic": "World",
-   "title": "‘This is going to take longer than Christmas’: Tracking the impact of Burnham’s rough-sleeper programme",
-   "text": "The Guardian has been shadowing outreach workers since September.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/society/2026/dec/26/this-is-going-to-take-longer-than-christmas-tracking-the-impact-of-burnhams-rough-sleeper-programme",
-   "at": "2026-12-26T08:00:18+00:00"
+   "title": "IIT Kharagpur Student Ranks Among Top 1% In Global Math Challenge, Wins Gold Honour",
+   "text": "The International Youth Math Challenge is a global mathematics competition that encourages…",
+   "source": "NDTV",
+   "url": "https://www.ndtv.com/education/iit-kharagpur-student-archisman-nandy-wins-international-mathematics-competition-ranks-among-top-1-12514310#publisher=newsstand",
+   "at": "2026-12-26T08:01:28+00:00"
   },
   {
    "id": "88ae1fa4d843",
@@ -65,13 +137,13 @@
    "at": "2026-12-26T08:00:17+00:00"
   },
   {
-   "id": "999149d3c6b1",
-   "topic": "India",
-   "title": "Vaishno Devi Yatra suspended amid heavy rainfall, snowfall in Jammu and Kashmir",
-   "text": "Rain and snowfall across Jammu and Kashmir forced officials to suspend the Vaishno Devi…",
-   "source": "Times of India",
-   "url": "https://timesofindia.indiatimes.com/india/vaishno-devi-yatra-suspended-amid-heavy-rainfall-snowfall-in-jammu-and-kashmir/articleshow/137056568.cms",
-   "at": "2026-12-26T07:58:30+00:00"
+   "id": "b2f6b249db4d",
+   "topic": "Sport",
+   "title": "Stephen Curry Says He Will Keep Playing Through Elbow Injury Until It Heals",
+   "text": "Stephen Curry says he will play through his right elbow injury until it heals.",
+   "source": "NDTV",
+   "url": "https://sports.ndtv.com/us/nba/stephen-curry-says-he-will-keep-playing-through-elbow-injury-until-it-heals-12514360#publisher=newsstand",
+   "at": "2026-12-26T07:57:29+00:00"
   },
   {
    "id": "dc260f6d60f3",
@@ -81,6 +153,15 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
    "at": "2026-12-26T07:55:15+00:00"
+  },
+  {
+   "id": "a2cbaa5c8d42",
+   "topic": "Sport",
+   "title": "Denver Broncos Receiver Pat Bryant Blames Himself For A Christmas Fumble As Bo Nix And Teammates Rally Around Him",
+   "text": "Pat Bryant took responsibility for the costly Christmas fumble that ended the Denver…",
+   "source": "NDTV",
+   "url": "https://sports.ndtv.com/us/nfl/denver-broncos-receiver-pat-bryant-blames-himself-for-a-christmas-fumble-as-bo-nix-and-teammates-rally-around-him-12514342#publisher=newsstand",
+   "at": "2026-12-26T07:54:40+00:00"
   },
   {
    "id": "816d2b4beb7d",
@@ -99,6 +180,15 @@
    "source": "Hindustan Times",
    "url": "https://www.hindustantimes.com/world-news/us-news/selfdescribed-patient-in-virginia-ambushes-shoots-doctor-in-luigi-mangione-like-revenge-attack-101798271105202.html",
    "at": "2026-12-26T07:54:13+00:00"
+  },
+  {
+   "id": "fd4a247039c3",
+   "topic": "Sport",
+   "title": "Paige Left With Possible Injury After Blake Monroe’s Brutal WWE SmackDown Attack",
+   "text": "Paige could be facing time on the sidelines after Blake Monroe attacked her following the…",
+   "source": "NDTV",
+   "url": "https://sports.ndtv.com/us/wwe/paige-left-with-possible-injury-after-blake-monroe-s-brutal-wwe-smackdown-attack-12514333#publisher=newsstand",
+   "at": "2026-12-26T07:54:07+00:00"
   },
   {
    "id": "018f871e7ac0",
@@ -146,87 +236,6 @@
    "at": "2026-12-26T07:30:02+00:00"
   },
   {
-   "id": "a36702658d68",
-   "topic": "India",
-   "title": "'Are You A Sex Worker'? Russian Woman Harassed At Ghaziabad Hotel",
-   "text": "Due to the long-haul flight, the Russian woman and her fiance had pre-booked a room at the…",
-   "source": "NDTV",
-   "url": "https://www.ndtv.com/india-news/russian-woman-indian-fiance-harassed-at-ghaziabad-hotel-are-you-a-sex-worker-12514298#publisher=newsstand",
-   "at": "2026-12-26T07:28:40+00:00"
-  },
-  {
-   "id": "bf870791dc54",
-   "topic": "World",
-   "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
-   "text": "El Niño-related weather disasters have caused havoc in Latin America At least 17 people…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
-   "at": "2026-12-26T07:27:33+00:00"
-  },
-  {
-   "id": "53c2b1218da9",
-   "topic": "Sport",
-   "title": "3rd T20I: Shreyas Iyer's Form In Focus As India Eye Series Sweep vs Sri Lanka",
-   "text": "Skipper Shreyas Iyer will be keen to banish concerns over his form after a string of lean…",
-   "source": "NDTV",
-   "url": "https://sports.ndtv.com/india-vs-sri-lanka-2026-27/3rd-t20i-shreyas-iyer-s-form-in-focus-as-india-eye-series-sweep-against-sri-lanka-12514201#publisher=newsstand",
-   "at": "2026-12-26T07:25:21+00:00"
-  },
-  {
-   "id": "b63a0890f5e2",
-   "topic": "Sport",
-   "title": "Milwaukee Bucks Terminate Gary Trent Jr.'s Contract After NBA Probe, Portland Trail Blazers Next?",
-   "text": "The Bucks have terminated Gary Trent Jr.'s contract after the NBA found salary cap…",
-   "source": "NDTV",
-   "url": "https://sports.ndtv.com/us/nba/milwaukee-bucks-terminate-gary-trent-jr-s-contract-after-nba-probe-portland-trail-blazers-next-12514276#publisher=newsstand",
-   "at": "2026-12-26T07:22:49+00:00"
-  },
-  {
-   "id": "ce6adc68dcf0",
-   "topic": "Sport",
-   "title": "IYO SKY’s WWE Future Looks Uncertain In 2027 After Adam Pearce’s Big RAW Announcement",
-   "text": "IYO SKY may miss the entirety of 2027 in WWE, with sources reportedly surprised if she…",
-   "source": "NDTV",
-   "url": "https://sports.ndtv.com/us/wwe/iyo-sky-s-wwe-future-looks-uncertain-in-2027-after-adam-pearce-s-big-raw-announcement-12514274#publisher=newsstand",
-   "at": "2026-12-26T07:22:36+00:00"
-  },
-  {
-   "id": "da48a7f04681",
-   "topic": "World",
-   "title": "Hezbollah supporters clash with security forces in Beirut after Christmas",
-   "text": "Hezbollah supporters clashed with Lebanese security forces near government headquarters in…",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-clash-with-security-forces-in-beirut-after-christmas?traffic_source=rss",
-   "at": "2026-12-26T07:22:36+00:00"
-  },
-  {
-   "id": "20c10daeaf21",
-   "topic": "Sport",
-   "title": "Donte DiVincenzo Holds Back After Learning Shai Gilgeous-Alexander Was Mic'd Up",
-   "text": "Donte DiVincenzo asked Shai Gilgeous-Alexander if he was mic'd up, then said \"Nevermind…",
-   "source": "NDTV",
-   "url": "https://sports.ndtv.com/us/nba/donte-divincenzo-holds-back-after-learning-shai-gilgeous-alexander-was-micd-up-12514226#publisher=newsstand",
-   "at": "2026-12-26T07:22:22+00:00"
-  },
-  {
-   "id": "b2133b1f4b27",
-   "topic": "India",
-   "title": "Rohit Pawar calls meeting of NCP (SP) leaders who quit party over delimitation bill",
-   "text": "Rohit Pawar quit as NCP (SP) state general secretary and frontal cells in-charge after the…",
-   "source": "Hindustan Times",
-   "url": "https://www.hindustantimes.com/india-news/rohit-pawar-calls-meeting-of-ncp-sp-leaders-who-quit-party-over-delimitation-bill-101798267155913.html",
-   "at": "2026-12-26T07:22:21+00:00"
-  },
-  {
-   "id": "8cfbfcfa46c5",
-   "topic": "India",
-   "title": "Chandigarh Setback For AAP Ahead Of Punjab Polls, BJP And Congress Gain",
-   "text": "In the 2021 Chandigarh Municipal Corporation elections, the Aam Aadmi Party had emerged as…",
-   "source": "NDTV",
-   "url": "https://www.ndtv.com/india-news/chandigarh-municipal-corporation-election-chandigarh-setback-for-aap-ahead-of-punjab-polls-bjp-and-congress-gain-12514253#publisher=newsstand",
-   "at": "2026-12-26T07:12:10+00:00"
-  },
-  {
    "id": "22177286ac8b",
    "topic": "Sport",
    "title": "'May you score at least 78': Why Akhtar wants Mandhana to achieve this special feat",
@@ -243,24 +252,6 @@
    "source": "Mint",
    "url": "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-monday-experts-see-further-downside-towards-25-000-check-support-and-resistance-levels-next-week-11798267489775.html",
    "at": "2026-12-26T06:57:07+00:00"
-  },
-  {
-   "id": "79e0a528e906",
-   "topic": "India",
-   "title": "JEE Main 2027 Session 1: Check City Intimation Slip And Admit Card Dates",
-   "text": "To access the JEE Main Session 1 exam city slip and admit card once released by the…",
-   "source": "NDTV",
-   "url": "https://www.ndtv.com/education/jee-main-2027-session-1-check-city-intimation-slip-and-admit-card-dates-12514163#publisher=newsstand",
-   "at": "2026-12-26T06:41:50+00:00"
-  },
-  {
-   "id": "3d8aae7ecc1c",
-   "topic": "India",
-   "title": "Rajasthan govt websites hit by suspected ransomware threat: CMO, state assembly sites inaccessible",
-   "text": "Rajasthan's IT department said government websites and apps were being restored in phases…",
-   "source": "Hindustan Times",
-   "url": "https://www.hindustantimes.com/india-news/rajasthan-govt-websites-hit-by-suspected-ransomware-threat-cmo-state-assembly-sites-inaccessible-101798266851440.html",
-   "at": "2026-12-26T06:39:08+00:00"
   },
   {
    "id": "069f7c7056c4",
@@ -470,6 +461,15 @@
    "at": "2026-12-25T13:00:53+00:00"
   },
   {
+   "id": "7eae0a5f76de",
+   "topic": "Tech",
+   "title": "Floating drones use UV light to clear US lakes of dangerous algae",
+   "text": "Algal blooms, exacerbated by climate change and intensive agriculture, usually require…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/environment/2026/dec/25/great-lakes-algae-drones",
+   "at": "2026-12-25T12:00:53+00:00"
+  },
+  {
    "id": "3d3234ba56c7",
    "topic": "Science",
    "title": "Hate compulsory cheer at Christmas? Here’s why science is on your side | Helen Pilcher",
@@ -486,15 +486,6 @@
    "source": "BBC",
    "url": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss",
    "at": "2026-12-25T09:14:22+00:00"
-  },
-  {
-   "id": "c008e83007e0",
-   "topic": "Science",
-   "title": "How the West's new animal arrivals are settling in",
-   "text": "Keepers give the BBC an update on several new arrivals to mark Christmas and have shared…",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cm0qjx3ylj4eo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-25T08:32:25+00:00"
   }
  ],
  "feeds": [
@@ -543,7 +534,7 @@
   {
    "source": "Gadgets 360",
    "topic": "Tech",
-   "stories": 5,
+   "stories": 4,
    "error": null
   },
   {
@@ -573,7 +564,7 @@
   {
    "source": "Hindustan Times",
    "topic": "India",
-   "stories": 51,
+   "stories": 53,
    "error": null
   },
   {
@@ -585,7 +576,7 @@
   {
    "source": "Mint",
    "topic": "Business",
-   "stories": 26,
+   "stories": 25,
    "error": null
   },
   {
@@ -603,7 +594,7 @@
   {
    "source": "BBC",
    "topic": "Science",
-   "stories": 4,
+   "stories": 3,
    "error": null
   },
   {
