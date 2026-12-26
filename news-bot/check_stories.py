@@ -11,7 +11,7 @@ HARD = set("amid unassailable bilateral legislation curb curbs slams vows tumble
 
 
 # language key: (name, its letters)
-LANGS = {"hi": ("Hindi", r"[\u0900-\u097f]"), "kn": ("Kannada", r"[\u0c80-\u0cff]")}
+LANGS = {"hi": ("Hindi", r"[\u0900-\u097f]")}
 
 
 def numbers(s):
