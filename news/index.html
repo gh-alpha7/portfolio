@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Three-line news</title>
-<meta name="claude:search" content="A swipeable short news reader. Each story fills one bold, coloured screen with a headline and a summary of two or three simple lines; swipe up for the next, tap to open the full article at the publisher. Topics can be filtered. Similar to Inshorts or a reels-style news feed.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wght@400;500;700&display=swap">
+<meta name="claude:search" content="A swipeable short news reader. Each story fills one bold, coloured screen with a headline and a summary of two or three simple lines; swipe up for the next, tap to open the full article at the publisher. A switch changes the language: English, Hindi or Kannada. Topics can be filtered. Similar to Inshorts or a reels-style news feed.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@400;500;700&family=Anek+Kannada:wght@400;500;700&family=Anek+Latin:wght@400;500;700&display=swap">
 <style>
 :root{color-scheme:light;--ink:#141414;--paper:#fff}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%;margin:0}
-body{display:flex;flex-direction:column;background:var(--paper);color:var(--ink);font:400 17px/1.5 "Anek Latin",system-ui,sans-serif;overflow:hidden}
+body{display:flex;flex-direction:column;background:var(--paper);color:var(--ink);font:400 17px/1.5 "Anek Latin","Anek Devanagari","Anek Kannada",system-ui,sans-serif;overflow:hidden}
 button{font:inherit;color:inherit;cursor:pointer}
 :focus-visible{outline:3px solid #141414;outline-offset:-5px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
@@ -19,9 +19,15 @@ button{font:inherit;color:inherit;cursor:pointer}
 <body>
 <style>
 header{flex:none;background:#fff}
-.top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:12px 18px 2px}
-h1{font-size:21px;line-height:1.2;margin:0;font-weight:700}
-#when{font-size:14px;text-align:right}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px 10px 0 18px}
+h1{font-size:19px;line-height:1.25;margin:0;font-weight:700}
+#when{font-size:13px;line-height:1.3;min-height:17px}
+#langs{display:flex;flex:none}
+#langs button{min-height:44px;padding:0 7px;border:0;background:none;font-size:15px}
+#langs span{display:block;padding:3px 7px;border-radius:14px;line-height:1.4}
+#langs button[aria-pressed=true] span{background:#141414;color:#fff}
+#langs button{padding:0 1px}
+html:not([lang=en]) h2{line-height:1.22}
 nav{display:flex;overflow-x:auto;padding:0 8px;scrollbar-width:none}
 nav::-webkit-scrollbar{display:none}
 nav button{flex:none;min-height:44px;padding:0 10px;border:0;background:none;font-size:16px}
@@ -30,7 +36,7 @@ nav button[aria-pressed=true]{font-weight:700}
 nav button[aria-pressed=true] span{border-color:#141414}
 </style>
 <header>
-  <div class="top"><h1>Three-line news</h1><div id="when"></div></div>
+  <div class="top"><div><h1 id="name">Three-line news</h1><div id="when"></div></div><div id="langs" role="group" aria-label="Language"></div></div>
   <nav id="topics" aria-label="Topics"></nav>
 </header>
 
@@ -67,30 +73,58 @@ const T={
 };
 const feed=$('feed');
 const MORE='More headlines';
+// To add a language: add its words here, its font above, and {title, text} under the same key in stories.json.
+const L={
+ en:{label:'English',name:'Three-line news',topics:{},updated:a=>'Updated '+a,now:'just now',min:n=>n+' min ago',hr:n=>n+' hr ago',day:n=>n+' days ago',
+  read:p=>'Read full story on '+p,of:(i,n)=>i+' of '+n,end:'That’s all for now',done:'You have read every story here.',own:'These headlines are in the publishers’ own words.',top:'Back to the top',
+  none:'No stories yet',soon:'They will show up here after the next update.',fresh:'Show new stories',loading:'Loading stories',fail:'Couldn’t load the news',retry:'Check your connection, then open this page again.',months:{}},
+ hi:{label:'हिंदी',name:'तीन लाइन में खबर',topics:{All:'सभी',India:'भारत',World:'दुनिया',Business:'बिजनेस',Tech:'टेक',Sport:'खेल',Science:'विज्ञान',[MORE]:'और खबरें (English)'},
+  updated:a=>a+' अपडेट हुआ',now:'अभी',min:n=>n+' मिनट पहले',hr:n=>n+' घंटे पहले',day:n=>n+' दिन पहले',
+  read:p=>p+' पर पूरी खबर पढ़ें',of:(i,n)=>i+' / '+n,end:'अभी के लिए बस इतना ही',done:'आपने यहां की सारी खबरें पढ़ लीं।',own:'ये खबरें अंग्रेजी में हैं, प्रकाशकों के अपने शब्दों में।',top:'सबसे ऊपर जाएं',
+  none:'अभी कोई खबर नहीं है',soon:'अगले अपडेट के बाद खबरें यहां दिखेंगी।',fresh:'नई खबरें देखें',loading:'खबरें आ रही हैं',fail:'खबरें नहीं खुल पाईं',retry:'इंटरनेट देखें और पेज फिर से खोलें।',
+  months:{Jan:'जनवरी',Feb:'फरवरी',Mar:'मार्च',Apr:'अप्रैल',May:'मई',Jun:'जून',Jul:'जुलाई',Aug:'अगस्त',Sep:'सितंबर',Oct:'अक्टूबर',Nov:'नवंबर',Dec:'दिसंबर'}},
+ kn:{label:'ಕನ್ನಡ',name:'ಮೂರು ಸಾಲಿನ ಸುದ್ದಿ',topics:{All:'ಎಲ್ಲಾ',India:'ಭಾರತ',World:'ಜಗತ್ತು',Business:'ವ್ಯಾಪಾರ',Tech:'ಟೆಕ್',Sport:'ಕ್ರೀಡೆ',Science:'ವಿಜ್ಞಾನ',[MORE]:'ಇನ್ನಷ್ಟು ಸುದ್ದಿ (English)'},
+  updated:a=>a+' ಅಪ್‌ಡೇಟ್ ಆಗಿದೆ',now:'ಈಗ',min:n=>n+' ನಿಮಿಷ ಹಿಂದೆ',hr:n=>n+' ಗಂಟೆ ಹಿಂದೆ',day:n=>n+' ದಿನ ಹಿಂದೆ',
+  read:p=>'ಪೂರ್ತಿ ಸುದ್ದಿ ಓದಿ: '+p,of:(i,n)=>i+' / '+n,end:'ಸದ್ಯಕ್ಕೆ ಇಷ್ಟೇ',done:'ಇಲ್ಲಿನ ಎಲ್ಲಾ ಸುದ್ದಿ ಓದಿದ್ದೀರಿ.',own:'ಈ ಸುದ್ದಿಗಳು ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿ, ಪ್ರಕಾಶಕರ ಮಾತಿನಲ್ಲೇ ಇವೆ.',top:'ಮೇಲಕ್ಕೆ ಹೋಗಿ',
+  none:'ಇನ್ನೂ ಸುದ್ದಿ ಇಲ್ಲ',soon:'ಮುಂದಿನ ಅಪ್‌ಡೇಟ್ ನಂತರ ಸುದ್ದಿ ಇಲ್ಲಿ ಕಾಣುತ್ತದೆ.',fresh:'ಹೊಸ ಸುದ್ದಿ ನೋಡಿ',loading:'ಸುದ್ದಿ ಬರುತ್ತಿದೆ',fail:'ಸುದ್ದಿ ತೆರೆಯಲಿಲ್ಲ',retry:'ಇಂಟರ್ನೆಟ್ ನೋಡಿ, ಪುಟವನ್ನು ಮತ್ತೆ ತೆರೆಯಿರಿ.',
+  months:{Jan:'ಜನವರಿ',Feb:'ಫೆಬ್ರವರಿ',Mar:'ಮಾರ್ಚ್',Apr:'ಏಪ್ರಿಲ್',May:'ಮೇ',Jun:'ಜೂನ್',Jul:'ಜುಲೈ',Aug:'ಆಗಸ್ಟ್',Sep:'ಸೆಪ್ಟೆಂಬರ್',Oct:'ಅಕ್ಟೋಬರ್',Nov:'ನವೆಂಬರ್',Dec:'ಡಿಸೆಂಬರ್'}}
+};
+let lang=(navigator.language||'en').slice(0,2);
+try{lang=localStorage.getItem('lang')||lang}catch{}
+if(!Object.hasOwn(L,lang))lang='en';
+const tn=t=>L[lang].topics[t]||t;
+const day=d=>String(d??'').replace(/[A-Z][a-z]{2}/,m=>L[lang].months[m]||m);
+function chrome(){const l=L[lang];document.documentElement.lang=lang;$('name').textContent=document.title=l.name;$('fresh').textContent=l.fresh;
+  $('langs').innerHTML=Object.keys(L).map(k=>`<button data-l="${k}" lang="${k}" aria-pressed="${k===lang}"><span>${L[k].label}</span></button>`).join('')}
 let data=null,next=null,topic='All';
 try{topic=localStorage.getItem('topic')||'All'}catch{}
 
 const ago=iso=>{const m=Math.round((Date.now()-new Date(iso))/6e4);
-  return Number.isNaN(m)?'':m<2?'just now':m<60?m+' min ago':m<1440?Math.round(m/60)+' hr ago':Math.round(m/1440)+' days ago'};
-const stamp=()=>{$('when').textContent=data?'Updated '+ago(data.updatedAt):''};
+  return Number.isNaN(m)?'':m<2?L[lang].now:m<60?L[lang].min(m):m<1440?L[lang].hr(Math.round(m/60)):L[lang].day(Math.round(m/1440))};
+const stamp=()=>{$('when').textContent=data?L[lang].updated(ago(data.updatedAt)):''};
 const note=(h,p,b='')=>`<section class="card note"><h2>${h}</h2><p>${p}</p>${b}</section>`;
 
-function draw(){
+function draw(at=0){
+  const l=L[lang];
   const all=(data.items||[]).filter(s=>/^https:\/\//.test(s.url));
   const names=['All',...Object.keys(T).filter(t=>all.some(s=>!s.own&&s.topic===t)),...(all.some(s=>s.own)?[MORE]:[])];
   if(!names.includes(topic))topic='All';
-  $('topics').innerHTML=names.map(t=>`<button data-t="${t}" aria-pressed="${t===topic}"><span>${t}</span></button>`).join('');
+  $('topics').innerHTML=names.map(t=>`<button data-t="${t}" aria-pressed="${t===topic}"><span>${tn(t)}</span></button>`).join('');
   const list=all.filter(s=>topic===MORE?s.own:!s.own&&(topic==='All'||s.topic===topic));
-  feed.innerHTML=list.map((s,i)=>{const [c,t,art]=T[s.topic]||T.World;
+  feed.innerHTML=list.map((s,i)=>{const [c,t,art]=T[s.topic]||T.World,w=s[lang]?.title&&s[lang]?.text?s[lang]:s;
     return `<a class="card" style="--c:${c};--t:${t}" href="${esc(s.url)}" target="_blank" rel="noopener">
     <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${art}</svg>
-    <div class="body"><div class="meta">${esc(s.topic)}, ${esc(s.at?ago(s.at):s.date)}</div><h2>${esc(s.title)}</h2><p>${esc(s.text)}</p>
-    <div class="go"><span>Read full story on ${esc(s.source)}</span><span>${i+1} of ${list.length}</span></div></div></a>`}).join('')
-    +(list.length?note('That’s all for now',topic===MORE?'These headlines are in the publishers’ own words.':'You have read every story here.','<button id="again">Back to the top</button>'):note('No stories yet','They will show up here after the next update.'));
-  feed.scrollTop=0;stamp();
+    <div class="body"><div class="meta">${esc(tn(s.topic))}, ${esc(s.at?ago(s.at):day(s.date))}</div><h2>${esc(w.title)}</h2><p>${esc(w.text)}</p>
+    <div class="go"><span>${esc(l.read(s.source))}</span><span>${l.of(i+1,list.length)}</span></div></div></a>`}).join('')
+    +(list.length?note(l.end,topic===MORE?l.own:l.done,`<button id="again">${l.top}</button>`):note(l.none,l.soon));
+  feed.scrollTo({top:feed.children[at]?.offsetTop||0,behavior:'instant'});stamp();
 }
 const step=d=>feed.scrollBy({top:d*feed.clientHeight,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
 
+$('langs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.dataset.l===lang)return;
+  lang=b.dataset.l;try{localStorage.setItem('lang',lang)}catch{}
+  chrome();$('langs').querySelector(`[data-l=${lang}]`).focus();
+  if(data)draw([...feed.children].filter(c=>c.offsetTop<feed.scrollTop+feed.clientHeight/2).length-1)});
 $('topics').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
   topic=b.dataset.t;try{localStorage.setItem('topic',topic)}catch{}draw()});
 feed.addEventListener('click',e=>{if(e.target.id==='again')feed.scrollTo({top:0})});
@@ -107,7 +141,7 @@ const words=t=>new Set((String(t).toLowerCase().match(/[a-z0-9]+/g)||[]).filter(
 const same=(a,b)=>{let n=0;for(const w of a)if(b.has(w))n++;return n>=3&&n/Math.max(1,Math.min(a.size,b.size))>=.6};
 const load=async()=>{
   const [p,l]=await Promise.all([get(BASE+'stories.json').catch(()=>null),get(BASE+'latest.json').catch(()=>null)]);
-  if(!p&&!l){if(!data)feed.innerHTML=note('Couldn\u2019t load the news','Check your connection, then open this page again.');return}
+  if(!p&&!l){if(!data)feed.innerHTML=note(L[lang].fail,L[lang].retry);return}
   const picks=p?.items||[],seen=picks.map(s=>words(s.title)),urls=new Set(picks.map(s=>s.url));
   const rest=(l?.items||[]).filter(s=>!urls.has(s.url)&&Date.now()-new Date(s.at)<864e5&&!seen.some(w=>same(w,words(s.title)))).map(s=>({...s,own:true}));
   const d={key:(p?.updatedAt||'')+(l?.updatedAt||''),items:[...picks,...rest],
@@ -115,6 +149,7 @@ const load=async()=>{
   if(data&&d.key===data.key)return;
   if(data&&feed.scrollTop>40){next=d;$('fresh').hidden=false}else{data=d;draw()}
 };
+chrome();feed.innerHTML=note(L[lang].loading,'');
 load();
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});
 }
