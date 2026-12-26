@@ -142,6 +142,10 @@ function marks(){feed.classList.toggle('playing',on>=0);
   for(const b of feed.querySelectorAll('.play'))b.setAttribute('aria-label',on>=0?L[lang].pause:L[lang].play)}
 function stop(msg){clearTimeout(timer);on=-1;utter=null;tts?.cancel();lock?.release().catch(()=>{});lock=null;marks();if(msg)say(msg)}
 async function awake(){if(lock&&!lock.released)return;try{const w=await navigator.wakeLock.request('screen');if(on<0)w.release();else lock=w}catch{}}
+// English voices read short forms as words ("US" as "us"), so spell them out: "U.S.". Only the voice gets this text.
+// SAID: short forms that people do say as a word, and plain words that headlines put in capitals.
+const SAID=new Set('NASA ISRO NATO UNESCO UNICEF INTERPOL OPEC FIFA UEFA SAARC ASEAN BRICS COVID AIDS SARS MERS NEET CLAT CMAT GATE CAT AIIMS NITI SEBI TRAI FEMA FASTAG GAIL SAIL IRCON PAN SIM PIN SWAT ICE RAW SKY TED LIVE WATCH NEW NOW TOP BIG NOT NO AND THE FOR IN ON OF TO IS'.split(' '));
+const aloud=t=>/[a-z]/.test(t)?t.replace(/\bIND\b/g,'India').replace(/\bvs\b\.?/g,'versus').replace(/\b([A-Z]{2,7})(s?)\b/g,(m,w,s)=>SAID.has(w)?m:[...w].join('.')+(s?"'s":'.')):t;
 function read(i){
   clearTimeout(timer);utter=null;
   if(!shown[i])return stop();
@@ -150,7 +154,7 @@ function read(i){
   if(all.length&&!mine.length)return stop(L[k].noVoice);
   on=i;marks();awake();
   if(tts.speaking||tts.pending)tts.cancel();
-  const u=utter=new SpeechSynthesisUtterance(w.title);
+  const u=utter=new SpeechSynthesisUtterance(k==='en'?aloud(w.title):w.title);
   u.lang=k+'-IN';const v=mine.find(v=>/[-_]IN/i.test(v.lang))||mine[0];if(v)u.voice=v;
   // Events of a headline that was cut short are ignored: utter has moved on by then.
   u.onstart=()=>{if(utter===u)clearTimeout(timer)};
