@@ -1,9 +1,10 @@
-"""Collect headlines from publishers' public RSS feeds into latest.json.
+"""Collect headlines from publishers' public RSS feeds into latest.json (a short list for the page)
+and all.json beside it (every story of the last 24 hours, from which the important ones are picked).
 
 Usage: python fetch_news.py OUT.json   (standard library only)
 Keeps each publisher's own headline, a short cut of its intro, and the link.
 """
-import concurrent.futures as cf, datetime as dt, hashlib, html, json, re, sys, urllib.request
+import concurrent.futures as cf, datetime as dt, hashlib, html, json, os, re, sys, urllib.request
 import xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
 
@@ -114,6 +115,23 @@ def pick(groups):
     return kept
 
 
+def everything(groups):
+    """Every story, newest first, no limit. The same event at another publisher goes in "alsoIn"."""
+    kept, seen, urls = [], [], set()
+    for s in sorted((s for g in groups for s in g), key=lambda s: s["at"], reverse=True):
+        if s["url"] in urls:
+            continue
+        urls.add(s["url"])
+        w = words(s["title"])
+        i = next((i for i, o in enumerate(seen) if same(w, o)), None)
+        if i is None:
+            seen.append(w)
+            kept.append({**s, "alsoIn": []})
+        else:
+            kept[i]["alsoIn"].append({"source": s["source"], "title": s["title"], "url": s["url"]})
+    return kept
+
+
 def main(path):
     now = dt.datetime.now(UTC)
     with cf.ThreadPoolExecutor(8) as ex:
@@ -127,7 +145,10 @@ def main(path):
         json.dump({"updatedAt": now.isoformat(timespec="seconds"), "items": items,
                    "feeds": [{"source": s, "topic": t, "stories": len(i), "error": e} for (s, t, _), i, e in res]},
                   f, ensure_ascii=False, indent=1)
-    print(len(items), "stories saved")
+    full = everything([r[1] for r in res])
+    with open(os.path.join(os.path.dirname(path), "all.json"), "w", encoding="utf-8") as f:
+        json.dump({"updatedAt": now.isoformat(timespec="seconds"), "items": full}, f, ensure_ascii=False, indent=1)
+    print(len(items), "stories saved for the page,", len(full), "in all.json")
 
 
 if __name__ == "__main__":

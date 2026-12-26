@@ -25,8 +25,8 @@ def host(u):
 
 def problems(d):
     out, ids, urls = [], set(), set()
-    if not 10 <= len(d["items"]) <= 20:
-        out.append(f"{len(d['items'])} stories, want 10 to 20")
+    if not d["items"]:  # no fixed number: importance decides how many
+        out.append("no stories")
     for s in d["items"]:
         bad = lambda m: out.append(f"{s.get('id')}: {m}")
         if any(not s.get(f) for f in FIELDS):
