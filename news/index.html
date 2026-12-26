@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Three-line news</title>
-<meta name="claude:search" content="A swipeable short news reader. Each story fills one bold, coloured screen with a headline and a summary of two or three simple lines; swipe up for the next, tap to open the full article at the publisher. A switch changes the language: English, Hindi or Kannada. Topics can be filtered. Similar to Inshorts or a reels-style news feed.">
+<meta name="claude:search" content="A swipeable short news reader. Each story fills one bold, coloured screen with a headline and a summary of two or three simple lines; swipe up for the next, tap to open the full article at the publisher. A switch changes the language: English, Hindi or Kannada. Each story can be opened in Claude or ChatGPT to ask questions, or copied. Topics can be filtered. Similar to Inshorts or a reels-style news feed.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@400;500;700&family=Anek+Kannada:wght@400;500;700&family=Anek+Latin:wght@400;500;700&display=swap">
 <style>
 :root{color-scheme:light;--ink:#141414;--paper:#fff}
@@ -43,13 +43,15 @@ nav button[aria-pressed=true] span{border-color:#141414}
 <style>
 #feed{flex:1;min-height:0;overflow-y:auto;scroll-snap-type:y mandatory;overscroll-behavior:contain;scrollbar-width:none;position:relative}
 #feed::-webkit-scrollbar{display:none}
-.card{min-height:100%;scroll-snap-align:start;scroll-snap-stop:always;display:flex;flex-direction:column;background:var(--c);color:var(--t);text-decoration:none;overflow:hidden}
+.card{position:relative;min-height:100%;scroll-snap-align:start;scroll-snap-stop:always;display:flex;flex-direction:column;background:var(--c);color:var(--t);text-decoration:none;overflow:hidden}
 .card svg{flex:1 1 0;min-height:90px;width:100%;display:block}
 .body{flex:none;width:100%;max-width:720px;margin:0 auto;padding:20px 22px 24px}
-.meta{font-size:15px;font-weight:500}
+.meta{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:15px;font-weight:500}
+.ask{position:relative;z-index:1;flex:none;min-height:44px;padding:0 16px;border:2px solid currentColor;border-radius:22px;background:none;font-weight:700}
 h2{font-size:clamp(28px,7.4vw,42px);line-height:1.08;font-weight:700;margin:6px 0 12px;text-wrap:balance}
 .body p{font-size:clamp(18px,4.8vw,21px);line-height:1.42;margin:0 0 18px}
-.go{display:flex;justify-content:space-between;align-items:center;gap:12px;border-top:2px solid currentColor;padding-top:12px;font-weight:700}
+.go::after{content:'';position:absolute;inset:0}.go:focus-visible{outline:0}.go:focus-visible::after{outline:3px solid currentColor;outline-offset:-6px}
+.go{color:inherit;text-decoration:none;display:flex;justify-content:space-between;align-items:center;gap:12px;border-top:2px solid currentColor;padding-top:12px;font-weight:700}
 .go span:last-child{font-weight:500;font-size:15px;flex:none}
 .note{align-items:center;justify-content:center;text-align:center;padding:32px;--c:#fff;--t:#141414}
 .note button,#fresh{min-height:44px;padding:0 20px;border:0;border-radius:22px;background:#141414;color:#fff;font-weight:700}
@@ -57,6 +59,19 @@ h2{font-size:clamp(28px,7.4vw,42px);line-height:1.08;font-weight:700;margin:6px 
 </style>
 <main id="feed" tabindex="0" aria-label="Stories"><section class="card note"><h2>Loading stories</h2></section></main>
 <button id="fresh" hidden>Show new stories</button>
+<style>
+#sheet{width:100%;max-width:560px;margin:auto auto 0;padding:20px 22px max(22px,env(safe-area-inset-bottom));border:0;border-radius:22px 22px 0 0;background:#fff;color:#141414}
+#sheet::backdrop{background:rgb(0 0 0/.55)}
+#sheet h2{font-size:22px;margin:0 0 4px}
+#sheet p{font-size:16px;line-height:1.45;margin:0 0 14px}
+#sheet a,#sheet button{display:flex;align-items:center;justify-content:center;width:100%;min-height:50px;margin-top:10px;border:2px solid #141414;border-radius:25px;background:#fff;color:#141414;font:inherit;font-weight:700;text-decoration:none}
+#sheet a{background:#141414;color:#fff}
+#sheet #shut{border-color:transparent;font-weight:500}
+#sheet textarea{width:100%;height:120px;margin-top:10px;font:16px/1.4 inherit}
+</style>
+<dialog id="sheet" aria-labelledby="sheetT"><h2 id="sheetT"></h2><p id="sheetS"></p>
+<a id="toClaude" target="_blank" rel="noopener"></a><a id="toGpt" target="_blank" rel="noopener"></a>
+<button id="copy"></button><textarea id="ctx" readonly hidden></textarea><button id="shut"></button></dialog>
 
 <script>
 {
@@ -77,16 +92,19 @@ const MORE='More headlines';
 const L={
  en:{label:'English',name:'Three-line news',topics:{},updated:a=>'Updated '+a,now:'just now',min:n=>n+' min ago',hr:n=>n+' hr ago',day:n=>n+' days ago',
   read:p=>'Read full story on '+p,of:(i,n)=>i+' of '+n,end:'That’s all for now',done:'You have read every story here.',own:'These headlines are in the publishers’ own words.',top:'Back to the top',
-  none:'No stories yet',soon:'They will show up here after the next update.',fresh:'Show new stories',loading:'Loading stories',fail:'Couldn’t load the news',retry:'Check your connection, then open this page again.',months:{}},
+  none:'No stories yet',soon:'They will show up here after the next update.',fresh:'Show new stories',loading:'Loading stories',ask:'Ask AI',askT:'Ask about this news',via:n=>'Ask '+n,copy:'Copy news for any AI',copied:'Copied. Now paste it in any AI app.',shut:'Close',
+  prompt:'I want to ask questions about this news. First, open and read the full article if you can. If you cannot open it, tell me clearly and do not guess. Explain the news in 3 simple lines, then wait for my questions. Reply in simple English.',f:['News','Summary','Date','Source','Full article','Second source'],fail:'Couldn’t load the news',retry:'Check your connection, then open this page again.',months:{}},
  hi:{label:'हिंदी',name:'तीन लाइन में खबर',topics:{All:'सभी',India:'भारत',World:'दुनिया',Business:'बिजनेस',Tech:'टेक',Sport:'खेल',Science:'विज्ञान',[MORE]:'और खबरें (English)'},
   updated:a=>a+' अपडेट हुआ',now:'अभी',min:n=>n+' मिनट पहले',hr:n=>n+' घंटे पहले',day:n=>n+' दिन पहले',
   read:p=>p+' पर पूरी खबर पढ़ें',of:(i,n)=>i+' / '+n,end:'अभी के लिए बस इतना ही',done:'आपने यहां की सारी खबरें पढ़ लीं।',own:'ये खबरें अंग्रेजी में हैं, प्रकाशकों के अपने शब्दों में।',top:'सबसे ऊपर जाएं',
-  none:'अभी कोई खबर नहीं है',soon:'अगले अपडेट के बाद खबरें यहां दिखेंगी।',fresh:'नई खबरें देखें',loading:'खबरें आ रही हैं',fail:'खबरें नहीं खुल पाईं',retry:'इंटरनेट देखें और पेज फिर से खोलें।',
+  none:'अभी कोई खबर नहीं है',soon:'अगले अपडेट के बाद खबरें यहां दिखेंगी।',fresh:'नई खबरें देखें',loading:'खबरें आ रही हैं',ask:'AI से पूछें',askT:'इस खबर के बारे में पूछें',via:n=>n+' से पूछें',copy:'किसी भी AI के लिए खबर कॉपी करें',copied:'कॉपी हो गई। अब किसी भी AI ऐप में पेस्ट करें।',shut:'बंद करें',
+  prompt:'मुझे इस खबर पर सवाल पूछने हैं। पहले हो सके तो पूरा लेख खोलकर पढ़ो। अगर न खुले तो साफ बताओ, अंदाजा मत लगाओ। खबर को 3 आसान लाइनों में समझाओ, फिर मेरे सवालों का इंतजार करो। जवाब आसान हिंदी में दो।',f:['खबर','सार','तारीख','स्रोत','पूरा लेख','दूसरा स्रोत'],fail:'खबरें नहीं खुल पाईं',retry:'इंटरनेट देखें और पेज फिर से खोलें।',
   months:{Jan:'जनवरी',Feb:'फरवरी',Mar:'मार्च',Apr:'अप्रैल',May:'मई',Jun:'जून',Jul:'जुलाई',Aug:'अगस्त',Sep:'सितंबर',Oct:'अक्टूबर',Nov:'नवंबर',Dec:'दिसंबर'}},
  kn:{label:'ಕನ್ನಡ',name:'ಮೂರು ಸಾಲಿನ ಸುದ್ದಿ',topics:{All:'ಎಲ್ಲಾ',India:'ಭಾರತ',World:'ಜಗತ್ತು',Business:'ವ್ಯಾಪಾರ',Tech:'ಟೆಕ್',Sport:'ಕ್ರೀಡೆ',Science:'ವಿಜ್ಞಾನ',[MORE]:'ಇನ್ನಷ್ಟು ಸುದ್ದಿ (English)'},
   updated:a=>a+' ಅಪ್‌ಡೇಟ್ ಆಗಿದೆ',now:'ಈಗ',min:n=>n+' ನಿಮಿಷ ಹಿಂದೆ',hr:n=>n+' ಗಂಟೆ ಹಿಂದೆ',day:n=>n+' ದಿನ ಹಿಂದೆ',
   read:p=>'ಪೂರ್ತಿ ಸುದ್ದಿ ಓದಿ: '+p,of:(i,n)=>i+' / '+n,end:'ಸದ್ಯಕ್ಕೆ ಇಷ್ಟೇ',done:'ಇಲ್ಲಿನ ಎಲ್ಲಾ ಸುದ್ದಿ ಓದಿದ್ದೀರಿ.',own:'ಈ ಸುದ್ದಿಗಳು ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿ, ಪ್ರಕಾಶಕರ ಮಾತಿನಲ್ಲೇ ಇವೆ.',top:'ಮೇಲಕ್ಕೆ ಹೋಗಿ',
-  none:'ಇನ್ನೂ ಸುದ್ದಿ ಇಲ್ಲ',soon:'ಮುಂದಿನ ಅಪ್‌ಡೇಟ್ ನಂತರ ಸುದ್ದಿ ಇಲ್ಲಿ ಕಾಣುತ್ತದೆ.',fresh:'ಹೊಸ ಸುದ್ದಿ ನೋಡಿ',loading:'ಸುದ್ದಿ ಬರುತ್ತಿದೆ',fail:'ಸುದ್ದಿ ತೆರೆಯಲಿಲ್ಲ',retry:'ಇಂಟರ್ನೆಟ್ ನೋಡಿ, ಪುಟವನ್ನು ಮತ್ತೆ ತೆರೆಯಿರಿ.',
+  none:'ಇನ್ನೂ ಸುದ್ದಿ ಇಲ್ಲ',soon:'ಮುಂದಿನ ಅಪ್‌ಡೇಟ್ ನಂತರ ಸುದ್ದಿ ಇಲ್ಲಿ ಕಾಣುತ್ತದೆ.',fresh:'ಹೊಸ ಸುದ್ದಿ ನೋಡಿ',loading:'ಸುದ್ದಿ ಬರುತ್ತಿದೆ',ask:'AI ಬಳಿ ಕೇಳಿ',askT:'ಈ ಸುದ್ದಿ ಬಗ್ಗೆ ಕೇಳಿ',via:n=>n+' ಬಳಿ ಕೇಳಿ',copy:'ಯಾವುದೇ AI ಗಾಗಿ ಸುದ್ದಿ ಕಾಪಿ ಮಾಡಿ',copied:'ಕಾಪಿ ಆಯಿತು. ಈಗ ಯಾವುದೇ AI ಆ್ಯಪ್‌ನಲ್ಲಿ ಪೇಸ್ಟ್ ಮಾಡಿ.',shut:'ಮುಚ್ಚಿ',
+  prompt:'ಈ ಸುದ್ದಿ ಬಗ್ಗೆ ನನಗೆ ಪ್ರಶ್ನೆಗಳಿವೆ. ಸಾಧ್ಯವಾದರೆ ಮೊದಲು ಪೂರ್ತಿ ಲೇಖನ ತೆರೆದು ಓದಿ. ತೆರೆಯದಿದ್ದರೆ ಸ್ಪಷ್ಟವಾಗಿ ಹೇಳಿ, ಊಹಿಸಬೇಡಿ. ಸುದ್ದಿಯನ್ನು 3 ಸರಳ ಸಾಲುಗಳಲ್ಲಿ ವಿವರಿಸಿ, ನಂತರ ನನ್ನ ಪ್ರಶ್ನೆಗಳಿಗೆ ಕಾಯಿರಿ. ಸರಳ ಕನ್ನಡದಲ್ಲಿ ಉತ್ತರಿಸಿ.',f:['ಸುದ್ದಿ','ಸಾರಾಂಶ','ದಿನಾಂಕ','ಮೂಲ','ಪೂರ್ತಿ ಲೇಖನ','ಎರಡನೇ ಮೂಲ'],fail:'ಸುದ್ದಿ ತೆರೆಯಲಿಲ್ಲ',retry:'ಇಂಟರ್ನೆಟ್ ನೋಡಿ, ಪುಟವನ್ನು ಮತ್ತೆ ತೆರೆಯಿರಿ.',
   months:{Jan:'ಜನವರಿ',Feb:'ಫೆಬ್ರವರಿ',Mar:'ಮಾರ್ಚ್',Apr:'ಏಪ್ರಿಲ್',May:'ಮೇ',Jun:'ಜೂನ್',Jul:'ಜುಲೈ',Aug:'ಆಗಸ್ಟ್',Sep:'ಸೆಪ್ಟೆಂಬರ್',Oct:'ಅಕ್ಟೋಬರ್',Nov:'ನವೆಂಬರ್',Dec:'ಡಿಸೆಂಬರ್'}}
 };
 let lang=(navigator.language||'en').slice(0,2);
@@ -96,7 +114,7 @@ const tn=t=>L[lang].topics[t]||t;
 const day=d=>String(d??'').replace(/[A-Z][a-z]{2}/,m=>L[lang].months[m]||m);
 function chrome(){const l=L[lang];document.documentElement.lang=lang;$('name').textContent=document.title=l.name;$('fresh').textContent=l.fresh;
   $('langs').innerHTML=Object.keys(L).map(k=>`<button data-l="${k}" lang="${k}" aria-pressed="${k===lang}"><span>${L[k].label}</span></button>`).join('')}
-let data=null,next=null,topic='All';
+let shown=[],data=null,next=null,topic='All';
 try{topic=localStorage.getItem('topic')||'All'}catch{}
 
 const ago=iso=>{const m=Math.round((Date.now()-new Date(iso))/6e4);
@@ -104,6 +122,15 @@ const ago=iso=>{const m=Math.round((Date.now()-new Date(iso))/6e4);
 const stamp=()=>{$('when').textContent=data?L[lang].updated(ago(data.updatedAt)):''};
 const note=(h,p,b='')=>`<section class="card note"><h2>${h}</h2><p>${p}</p>${b}</section>`;
 
+const inLang=s=>s[lang]?.title&&s[lang]?.text?s[lang]:s;
+// What Claude, ChatGPT or the clipboard gets: the request, then the facts and links of one story.
+function context(s){const l=L[lang],w=inLang(s),v=[w.title,w.text,day(s.at?new Date(s.at).toDateString().slice(4):s.date),s.source,s.url,s.also];
+  return l.prompt+'\n\n'+l.f.map((n,i)=>v[i]?n+': '+v[i]:'').filter(Boolean).join('\n')}
+function openAsk(s){const l=L[lang],c=context(s),q=encodeURIComponent(c);
+  $('sheetT').textContent=l.askT;$('sheetS').textContent=inLang(s).title;
+  $('toClaude').textContent=l.via('Claude');$('toClaude').href='https://claude.ai/new?q='+q;
+  $('toGpt').textContent=l.via('ChatGPT');$('toGpt').href='https://chatgpt.com/?q='+q;
+  $('copy').textContent=l.copy;$('shut').textContent=l.shut;$('ctx').value=c;$('ctx').hidden=true;$('sheet').showModal()}
 function draw(at=0){
   const l=L[lang];
   const all=(data.items||[]).filter(s=>/^https:\/\//.test(s.url));
@@ -111,11 +138,12 @@ function draw(at=0){
   if(!names.includes(topic))topic='All';
   $('topics').innerHTML=names.map(t=>`<button data-t="${t}" aria-pressed="${t===topic}"><span>${tn(t)}</span></button>`).join('');
   const list=all.filter(s=>topic===MORE?s.own:!s.own&&(topic==='All'||s.topic===topic));
-  feed.innerHTML=list.map((s,i)=>{const [c,t,art]=T[s.topic]||T.World,w=s[lang]?.title&&s[lang]?.text?s[lang]:s;
-    return `<a class="card" style="--c:${c};--t:${t}" href="${esc(s.url)}" target="_blank" rel="noopener">
+  shown=list;
+  feed.innerHTML=list.map((s,i)=>{const [c,t,art]=T[s.topic]||T.World,w=inLang(s);
+    return `<article class="card" style="--c:${c};--t:${t}">
     <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${art}</svg>
-    <div class="body"><div class="meta">${esc(tn(s.topic))}, ${esc(s.at?ago(s.at):day(s.date))}</div><h2>${esc(w.title)}</h2><p>${esc(w.text)}</p>
-    <div class="go"><span>${esc(l.read(s.source))}</span><span>${l.of(i+1,list.length)}</span></div></div></a>`}).join('')
+    <div class="body"><div class="meta"><span>${esc(tn(s.topic))}, ${esc(s.at?ago(s.at):day(s.date))}</span><button class="ask" data-i="${i}">${l.ask}</button></div><h2>${esc(w.title)}</h2><p>${esc(w.text)}</p>
+    <a class="go" href="${esc(s.url)}" target="_blank" rel="noopener"><span>${esc(l.read(s.source))}</span><span>${l.of(i+1,list.length)}</span></a></div></article>`}).join('')
     +(list.length?note(l.end,topic===MORE?l.own:l.done,`<button id="again">${l.top}</button>`):note(l.none,l.soon));
   feed.scrollTo({top:feed.children[at]?.offsetTop||0,behavior:'instant'});stamp();
 }
@@ -127,9 +155,14 @@ $('langs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b
   if(data)draw([...feed.children].filter(c=>c.offsetTop<feed.scrollTop+feed.clientHeight/2).length-1)});
 $('topics').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
   topic=b.dataset.t;try{localStorage.setItem('topic',topic)}catch{}draw()});
-feed.addEventListener('click',e=>{if(e.target.id==='again')feed.scrollTo({top:0})});
+for(const i of ['toClaude','toGpt','shut'])$(i).addEventListener('click',()=>setTimeout(()=>$('sheet').close()));
+$('sheet').addEventListener('click',e=>{if(e.target===$('sheet')&&e.clientY<$('sheet').getBoundingClientRect().top)$('sheet').close()});
+$('copy').addEventListener('click',async()=>{const c=$('ctx');
+  try{await navigator.clipboard.writeText(c.value)}catch{c.hidden=false;c.focus();c.select();return}
+  $('copy').textContent=L[lang].copied});
+feed.addEventListener('click',e=>{const b=e.target.closest('.ask');if(b)return openAsk(shown[b.dataset.i]);if(e.target.id==='again')feed.scrollTo({top:0})});
 $('fresh').addEventListener('click',()=>{data=next;$('fresh').hidden=true;draw()});
-addEventListener('keydown',e=>{const d={ArrowDown:1,PageDown:1,ArrowUp:-1,PageUp:-1}[e.key];if(d){e.preventDefault();step(d)}});
+addEventListener('keydown',e=>{if($('sheet').open)return;const d={ArrowDown:1,PageDown:1,ArrowUp:-1,PageUp:-1}[e.key];if(d){e.preventDefault();step(d)}});
 setInterval(stamp,6e4);setInterval(()=>{if(!document.hidden)load()},9e5);
 
 // Two files on the news-data branch: stories.json (picked and rewritten in simple words, twice a day)
