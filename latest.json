@@ -1,23 +1,158 @@
 {
- "updatedAt": "2026-12-26T20:47:49+00:00",
+ "updatedAt": "2026-12-27T00:37:01+00:00",
  "items": [
   {
-   "id": "cc276c3a5525",
+   "id": "9883ebb2862c",
    "topic": "World",
-   "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-   "text": "The incident comes a day after at least 19 people died in similar incidents in southern…",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-26T20:45:16+00:00"
+   "title": "Hamas chief was placed under protection in Turkey over Israeli assassination fears: Report",
+   "text": "Khalil Al-Hayya survived an Israeli airstrike targeting his office in Doha, Qatar, on…",
+   "source": "Hindustan Times",
+   "url": "https://www.hindustantimes.com/world-news/hamas-chief-khalil-al-hayya-was-placed-under-protection-in-turkey-over-israeli-assassination-fears-report-101798327350607.html",
+   "at": "2026-12-27T00:29:51+00:00"
   },
   {
-   "id": "1f57c66ad602",
+   "id": "03b63284f25b",
    "topic": "World",
-   "title": "Babe Ruth's cap kept for 42 years by baseball player sells for $261,943 at auction",
-   "text": "In 1934, semiprofessional player Samuel Schaadt received a Yankees uniform worn by Lou…",
+   "title": "Arab bus driver attacked by group of yeshiva Jews",
+   "text": "An Arab bus driver was injured after being attacked in an illegal Israeli settlement on…",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss",
+   "at": "2026-12-27T00:12:17+00:00"
+  },
+  {
+   "id": "5c6b9a518d35",
+   "topic": "World",
+   "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
+   "text": "How do Nigerians enjoy the month-long season of parties without spending money they cannot…",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-27T00:03:03+00:00"
+  },
+  {
+   "id": "aab88379ffbb",
+   "topic": "World",
+   "title": "Dominican Republic seizes Cuba-bound fuel shipment",
+   "text": "Dominican authorities confiscate diesel from Comoros-flagged vessel with help from two US…",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss",
+   "at": "2026-12-27T00:00:02+00:00"
+  },
+  {
+   "id": "d8efb1a48ad7",
+   "topic": "World",
+   "title": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
+   "text": "Iraq deploys security forces as Kataib Hezbollah warns residents to avoid the US Embassy…",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss",
+   "at": "2026-12-26T23:53:03+00:00"
+  },
+  {
+   "id": "f163061b81bb",
+   "topic": "World",
+   "title": "Pro-Netanyahu protesters clash with Israeli police leaving 31 officers injured",
+   "text": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto…",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-26T23:50:12+00:00"
+  },
+  {
+   "id": "0b915b1951b4",
+   "topic": "World",
+   "title": "Ilhan Omar’s immigration probe: US prosecutors issue 80 subpoenas, including Omar’s alleged aunt",
+   "text": "Federal prosecutors have issued at least 80 subpoenas while looking into Ilhan Omar's…",
+   "source": "Hindustan Times",
+   "url": "https://www.hindustantimes.com/world-news/us-news/ilhan-omar-s-immigration-probe-us-prosecutors-issue-80-subpoenas-including-omar-s-alleged-aunt-101798327409849.html",
+   "at": "2026-12-26T23:47:25+00:00"
+  },
+  {
+   "id": "d6c4677ab9b9",
+   "topic": "World",
+   "title": "Millions of Americans celebrate beginning of 60th anniversary of Kwanzaa",
+   "text": "Although it is often a private celebration, more Americans are publicly honoring the Pan…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/26/kwanzaa-60th-anniversary-celebration",
+   "at": "2026-12-26T23:44:34+00:00"
+  },
+  {
+   "id": "6d8b62a5c68b",
+   "topic": "Sport",
+   "title": "Inside Sidney Crosby’s Lavish Lifestyle: Million-Dollar Mansions, Luxury Cars And Business Ventures",
+   "text": "From lucrative endorsements and business investments to million-dollar mansions and luxury…",
+   "source": "NDTV",
+   "url": "https://sports.ndtv.com/us/nhl/inside-sidney-crosby-s-lavish-lifestyle-million-dollar-mansions-luxury-cars-and-business-ventures-12516250#publisher=newsstand",
+   "at": "2026-12-26T23:32:57+00:00"
+  },
+  {
+   "id": "7c60c3a48e59",
+   "topic": "Sport",
+   "title": "Caleb Williams Breaks Aaron Rodgers’ NFL Record For Lowest Career Interception Percentage",
+   "text": "Caleb Williams reached the NFL’s 1,500-attempt qualifying mark against Green Bay, moving…",
+   "source": "NDTV",
+   "url": "https://sports.ndtv.com/us/nfl/caleb-williams-breaks-aaron-rodgers-nfl-record-for-lowest-career-interception-percentage-12516307#publisher=newsstand",
+   "at": "2026-12-26T23:32:15+00:00"
+  },
+  {
+   "id": "698898eba598",
+   "topic": "World",
+   "title": "Police respond to bomb threat at TJ Maxx near Augusta Mall in Georgia; nearby businesses secured",
+   "text": "Police and bomb squads responded to a bomb threat at an Augusta, Georgia, TJ Maxx…",
+   "source": "Hindustan Times",
+   "url": "https://www.hindustantimes.com/world-news/us-news/august-mall-ga-police-respond-to-bomb-threat-at-tj-maxx-nearby-businesses-secured-101798321134810.html",
+   "at": "2026-12-26T23:31:44+00:00"
+  },
+  {
+   "id": "b3a871ecbcb4",
+   "topic": "Sport",
+   "title": "Zaire Franklin’s Agent Denies Intent To Injure Kyle Monangai As NFL Reportedly Reviews Play",
+   "text": "Drew Rosenhaus says Zaire Franklin did not intend to hurt Kyle Monangai, as ESPN reports…",
+   "source": "NDTV",
+   "url": "https://sports.ndtv.com/us/nfl/zaire-franklin-s-agent-denies-intent-to-injure-kyle-monangai-as-nfl-reportedly-reviews-play-12516381#publisher=newsstand",
+   "at": "2026-12-26T23:31:42+00:00"
+  },
+  {
+   "id": "6b0a0eb8a769",
+   "topic": "World",
+   "title": "Widower's $299,710 debt cut to $4,000 after daughter finds loan data on late mother's computer",
+   "text": "A Texas appeals court has reduced a widower's repayment order from $299,710.63 to $4,000…",
    "source": "Times of India",
-   "url": "https://timesofindia.indiatimes.com/world/us/a-semi-pro-baseball-player-was-lent-babe-ruths-cap-and-lou-gehrigs-uniform-in-1934-he-returned-the-uniform-but-kept-the-cap-until-he-died-in-1976-and-it-has-now-sold-at-auction-for-261943/articleshow/137037575.cms",
-   "at": "2026-12-26T20:29:00+00:00"
+   "url": "https://timesofindia.indiatimes.com/world/us/a-texas-widower-was-ordered-to-repay-299710-63-to-his-late-wifes-estate-after-her-daughter-found-a-spreadsheet-of-loans-on-her-computer-judges-have-now-upheld-only-4000-the-sum-on-a-note-he-signed/articleshow/137034979.cms",
+   "at": "2026-12-26T23:29:00+00:00"
+  },
+  {
+   "id": "7aa0f5d6f26d",
+   "topic": "India",
+   "title": "‘Sanjeevani’ to provide health cover to 5.3 crore people, says Minister Satya Kumar Yadav",
+   "text": "The Health Minister says that 930 health vehicles will offer 42 medical tests free of cost…",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/sanjeevani-to-provide-health-cover-to-53-crore-people-says-minister-satya-kumar-yadav/article71859231.ece",
+   "at": "2026-12-26T21:42:31+00:00"
+  },
+  {
+   "id": "1088c21ad796",
+   "topic": "Tech",
+   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "text": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days…",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+   "at": "2026-12-26T21:30:32+00:00"
+  },
+  {
+   "id": "4b8f29040cfa",
+   "topic": "Sport",
+   "title": "2011 World Cup Winner Calls Gautam Gambhir \"Best Captain\" Over MS Dhoni, Lalit Modi's Blockbuster Reaction Viral",
+   "text": "Former India cricketer Piyush Chawla picked Gautam Gambhir over MS Dhoni as the best…",
+   "source": "NDTV",
+   "url": "https://sports.ndtv.com/ipl-2027/2011-world-cup-winner-calls-gautam-gambhir-best-captain-over-ms-dhoni-lalit-modis-blockbuster-reaction-viral-12513336#publisher=newsstand",
+   "at": "2026-12-26T21:27:32+00:00"
+  },
+  {
+   "id": "dd7a0d337166",
+   "topic": "Tech",
+   "title": "It’s a tough time for influencers",
+   "text": "There’s been a sharp downturn in the financial prospects for most influencers.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
+   "at": "2026-12-26T20:56:38+00:00"
   },
   {
    "id": "5e9a51c5b7b9",
@@ -29,6 +164,15 @@
    "at": "2026-12-26T20:19:07+00:00"
   },
   {
+   "id": "633c856b32b2",
+   "topic": "India",
+   "title": "Rare newspaper archives to go online by Ugadi",
+   "text": "C. Raghavachari Media Academy signs MoU with Manasu Foundation to provide free access to…",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/rare-newspaper-archives-to-go-online-by-ugadi/article71859786.ece",
+   "at": "2026-12-26T20:01:00+00:00"
+  },
+  {
    "id": "13e1da130de2",
    "topic": "Sport",
    "title": "SAW vs INDW 1st T20I: Shafali powers India to five-wicket win in series opener",
@@ -38,76 +182,22 @@
    "at": "2026-12-26T20:00:52+00:00"
   },
   {
-   "id": "1bbf6cbcab2a",
-   "topic": "World",
-   "title": "University of Arizona shuts down email, other systems after cybersecurity incident",
-   "text": "The University of Arizona has temporarily suspended access to email, Microsoft Teams and…",
-   "source": "Hindustan Times",
-   "url": "https://www.hindustantimes.com/world-news/us-news/university-of-arizona-shuts-down-email-other-systems-after-cybersecurity-incident-101798314549571.html",
-   "at": "2026-12-26T19:54:54+00:00"
+   "id": "9ab4b9980400",
+   "topic": "India",
+   "title": "Margi Madhu’s 60th birthday celebrated with day-long cultural extravaganza",
+   "text": "Filmmaker Adoor Gopalakrishnan inaugurated the day-long celebrations named ‘Madhuparvam’",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/kerala/margi-madhus-60th-birthday-celebrated-with-day-long-cultural-extravaganza/article71859571.ece",
+   "at": "2026-12-26T19:54:10+00:00"
   },
   {
-   "id": "46371eea1d06",
-   "topic": "World",
-   "title": "Iraq deploys security forces across Baghdad after Kataib Hezbollah threatens US embassy area",
-   "text": "Iraq's Counter-Terrorism Service said it would \"strike with an iron fist\" against anyone…",
-   "source": "Hindustan Times",
-   "url": "https://www.hindustantimes.com/world-news/iraq-deploys-security-forces-across-baghdad-after-kataib-hezbollah-threatens-us-embassy-area-101798313596815.html",
-   "at": "2026-12-26T19:46:35+00:00"
-  },
-  {
-   "id": "2db6158e377a",
-   "topic": "World",
-   "title": "Bears fan punches Packers fan in wild brawl after Christmas day clash, video viral- watch",
-   "text": "A Bears fan allegedly punched a Packers supporter unconscious before another man attempted…",
-   "source": "Hindustan Times",
-   "url": "https://www.hindustantimes.com/world-news/us-news/bears-fan-punches-packers-fan-in-wild-brawl-after-christmas-day-clash-video-viral-watch-101798312656417.html",
-   "at": "2026-12-26T19:45:33+00:00"
-  },
-  {
-   "id": "2afc317a85c4",
-   "topic": "World",
-   "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
-   "text": "Voluntary evacuation comes as powerful El Nino continues to fuel extreme weather and…",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
-   "at": "2026-12-26T19:31:34+00:00"
-  },
-  {
-   "id": "7c27b2880885",
-   "topic": "World",
-   "title": "Australian builder loses claim to A$170,480 found in demolition waste, court rules",
-   "text": "After an excavator operator uncovered A$170,480 in a sports bag at Canberra’s ACT…",
-   "source": "Times of India",
-   "url": "https://timesofindia.indiatimes.com/world/australia/an-australian-recycling-workers-excavator-tore-open-a-bag-containing-a170480-in-cash-a-builder-said-he-had-forgotten-it-before-his-house-was-demolished-but-a-judge-ordered-the-money-paid-to-the-recycling-firm/articleshow/137056285.cms",
-   "at": "2026-12-26T19:29:00+00:00"
-  },
-  {
-   "id": "3a3f481ce128",
-   "topic": "World",
-   "title": "Missing Dallas woman, 67, reunited with Army veteran daughter on Christmas Eve",
-   "text": "During a coat giveaway, police found Annie Allen and recognized a missing-person report…",
-   "source": "Times of India",
-   "url": "https://timesofindia.indiatimes.com/world/us/a-67-year-old-woman-reported-missing-in-dallas-18-months-ago-was-spotted-by-houston-officers-at-a-coat-giveaway-and-days-later-she-was-reunited-with-her-army-veteran-daughter-in-north-carolina-on-christmas-eve/articleshow/137054791.cms",
-   "at": "2026-12-26T19:27:00+00:00"
-  },
-  {
-   "id": "d9d3aa5e2bd8",
-   "topic": "World",
-   "title": "Loki the Trophy Hunter: Thomas Dambo unveils salvaged-material troll; turns scrap into public art",
-   "text": "During Miami Art Week 2026, Thomas Dambo unveiled Loki at Wynwood Walls as part of its…",
-   "source": "Times of India",
-   "url": "https://timesofindia.indiatimes.com/world/us/a-danish-artist-turned-reclaimed-wood-a-rubbish-container-old-licence-plates-and-a-crushed-pickup-truck-into-a-giant-troll-sculpture-in-miami-visitors-can-now-see-the-unusual-installation-at-wynwood-walls/articleshow/137036445.cms",
-   "at": "2026-12-26T19:25:00+00:00"
-  },
-  {
-   "id": "2ba4c3860bcc",
-   "topic": "World",
-   "title": "Democrats, Republicans oppose Trump's possible military action against Cuba",
-   "text": "Donald Trump's possible military action against Cuba has faced opposition from Democrats…",
-   "source": "Hindustan Times",
-   "url": "https://www.hindustantimes.com/world-news/us-news/democrats-republicans-oppose-trumps-possible-military-action-against-cuba-101798309221552.html",
-   "at": "2026-12-26T19:09:08+00:00"
+   "id": "545541fd83c0",
+   "topic": "India",
+   "title": "Law extending protection to unauthorised structures in Delhi till December 31, 2030, gets Presidential assent",
+   "text": "The protection was extended periodically thereafter, including during the COVID-19…",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/law-extending-protection-to-unauthorised-structures-in-delhi-till-december-31-2030-gets-presidential-assent/article71860229.ece",
+   "at": "2026-12-26T19:24:37+00:00"
   },
   {
    "id": "d10e55b6f670",
@@ -128,15 +218,6 @@
    "at": "2026-12-26T18:44:44+00:00"
   },
   {
-   "id": "90c003b0510e",
-   "topic": "India",
-   "title": "Karnataka united on all irrigation projects, including Mekedatu: Bommai",
-   "text": "Former Chief Minister Basavaraj Bommai has said that there is broad unity in Karnataka…",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/karnataka/karnataka-united-on-all-irrigation-projects-including-mekedatu-bommai/article71859815.ece",
-   "at": "2026-12-26T18:43:38+00:00"
-  },
-  {
    "id": "a0e99368b9d5",
    "topic": "India",
    "title": "HT Interview | Congress poll promises will have legal backing, AAP's Punjab rule to be probed: Pargat Singh",
@@ -144,15 +225,6 @@
    "source": "Hindustan Times",
    "url": "https://www.hindustantimes.com/india-news/ht-interview-congress-poll-guarantees-will-be-legally-binding-says-pargat-singh-101798309800993.html",
    "at": "2026-12-26T18:39:17+00:00"
-  },
-  {
-   "id": "a17ea4323294",
-   "topic": "Sport",
-   "title": "Premier League On Boxing Day: Sunderland Get Boost In Relegation Race, Spurs Beat Bournemouth",
-   "text": "Sunderland produced a dominant performance to beat Everton 2-0 on Boxing Day in a clash of…",
-   "source": "NDTV",
-   "url": "https://sports.ndtv.com/football/premier-league-on-boxing-day-sunderland-get-boost-in-relegation-race-spurs-beat-bournemouth-12516296#publisher=newsstand",
-   "at": "2026-12-26T18:33:01+00:00"
   },
   {
    "id": "5447695cff50",
@@ -164,24 +236,6 @@
    "at": "2026-12-26T18:29:33+00:00"
   },
   {
-   "id": "d9a3d042dbcc",
-   "topic": "India",
-   "title": "Veteran Congress leader V.S. Vijayaraghavan passes away",
-   "text": "Vijayaraghavan had played a key role in building the party in Palakkad district and…",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/kerala/veteran-congress-leader-vs-vijayaraghavan-passes-away/article71860141.ece",
-   "at": "2026-12-26T18:25:45+00:00"
-  },
-  {
-   "id": "bcdcad386461",
-   "topic": "Sport",
-   "title": "Ex-India Star Backs Virat Kohli To Play Beyond 2027 World Cup",
-   "text": "Former India cricketer Sadagoppan Ramesh believes Virat Kohli should not be bound by his…",
-   "source": "NDTV",
-   "url": "https://sports.ndtv.com/cricket/why-should-there-be-a-limit-sadagoppan-ramesh-wants-kohli-to-continue-playing-beyond-2027-wc-12514149#publisher=newsstand",
-   "at": "2026-12-26T18:25:40+00:00"
-  },
-  {
    "id": "a2c63a5590a1",
    "topic": "Tech",
    "title": "Study finds AI chatbots abandon safe medical advice when users push back",
@@ -191,33 +245,6 @@
    "at": "2026-12-26T18:25:12+00:00"
   },
   {
-   "id": "4275e729fe76",
-   "topic": "Sport",
-   "title": "R Vaishali, Vantika Agarwal Shine As Arjun Erigaisi, R Praggnanandhaa Stumble At World Rapid Championship",
-   "text": "Indian Grandmasters Arjun Erigaisi and R. Praggnanandhaa suffered setbacks on the opening…",
-   "source": "NDTV",
-   "url": "https://sports.ndtv.com/chess/r-vaishali-vantika-agarwal-shine-as-arjun-erigaisi-r-praggnanandhaa-stumble-at-world-rapid-championship-12516253#publisher=newsstand",
-   "at": "2026-12-26T18:21:07+00:00"
-  },
-  {
-   "id": "b4858e9a7467",
-   "topic": "India",
-   "title": "Customs seize gold worth ₹65.59 lakh from two passengers at Thiruvananthapuram airport",
-   "text": "The officers recovered a gold-covered amalgam and a pouch containing gold paste inside a…",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/kerala/customs-seize-gold-worth-6559-lakh-from-two-passengers-at-thiruvananthapuram-airport/article71860175.ece",
-   "at": "2026-12-26T18:20:54+00:00"
-  },
-  {
-   "id": "9b83758af832",
-   "topic": "Sport",
-   "title": "\"Boxing Ring To Engagement Ring\": Narender Berwal Announces Engagement To Parveen Hooda",
-   "text": "ndian boxers Narender Berwal and Parveen Hooda announced their engagement on Saturday…",
-   "source": "NDTV",
-   "url": "https://sports.ndtv.com/boxing/boxing-ring-to-engagement-ring-narender-berwal-announces-engagement-to-parveen-hooda-12516171#publisher=newsstand",
-   "at": "2026-12-26T18:18:17+00:00"
-  },
-  {
    "id": "118600a26058",
    "topic": "Sport",
    "title": "Brighton hit Fulham for four, in-form Aston Villa beat Leeds",
@@ -225,15 +252,6 @@
    "source": "The Hindu",
    "url": "https://www.thehindu.com/sport/football/brighton-hit-fulham-for-four-in-form-aston-villa-beat-leeds/article71860166.ece",
    "at": "2026-12-26T18:15:58+00:00"
-  },
-  {
-   "id": "fa5e18bc90f6",
-   "topic": "India",
-   "title": "Naidu asks officials to remain alert as pilgrim footfalls rise at major temples",
-   "text": "Calling for continuous monitoring of darshan, accommodation, drinking water, sanitation…",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/naidu-asks-officials-to-remain-alert-as-pilgrim-footfalls-rise-at-major-temples/article71859983.ece",
-   "at": "2026-12-26T18:10:29+00:00"
   },
   {
    "id": "45951df77135",
@@ -380,15 +398,6 @@
    "at": "2026-12-26T15:00:24+00:00"
   },
   {
-   "id": "36ebc8e99fdd",
-   "topic": "Tech",
-   "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
-   "text": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants.",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
-   "at": "2026-12-26T15:00:00+00:00"
-  },
-  {
    "id": "63ae9aae7098",
    "topic": "Business",
    "title": "Stock split: Sunil Singhania's Abakkus portfolio stock to split into 5 shares, up 40% in 1 yr - Check record date, ratio",
@@ -459,22 +468,13 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/uk-news/2026/dec/26/astronomers-stargazers-dark-sky-reserve-scottish-highlands",
    "at": "2026-12-26T10:00:19+00:00"
-  },
-  {
-   "id": "b6be696e45ab",
-   "topic": "Tech",
-   "title": "Best Instagram Features Introduced in 2026",
-   "text": "Instagram constantly adds new updates to make the social media platform easier to use from…",
-   "source": "Gadgets 360",
-   "url": "https://www.gadgets360.com/apps/features/best-instagram-features-introduced-in-2026-12495064",
-   "at": "2026-12-26T08:30:01+00:00"
   }
  ],
  "feeds": [
   {
    "source": "The Hindu",
    "topic": "India",
-   "stories": 47,
+   "stories": 49,
    "error": null
   },
   {
@@ -486,7 +486,7 @@
   {
    "source": "The Hindu",
    "topic": "Sport",
-   "stories": 15,
+   "stories": 11,
    "error": null
   },
   {
@@ -522,13 +522,13 @@
   {
    "source": "Times of India",
    "topic": "India",
-   "stories": 6,
+   "stories": 2,
    "error": null
   },
   {
    "source": "Times of India",
    "topic": "World",
-   "stories": 10,
+   "stories": 8,
    "error": null
   },
   {
@@ -552,25 +552,25 @@
   {
    "source": "Hindustan Times",
    "topic": "World",
-   "stories": 74,
+   "stories": 73,
    "error": null
   },
   {
    "source": "Mint",
    "topic": "Business",
-   "stories": 23,
+   "stories": 22,
    "error": null
   },
   {
    "source": "BBC",
    "topic": "World",
-   "stories": 16,
+   "stories": 18,
    "error": null
   },
   {
    "source": "BBC",
    "topic": "Tech",
-   "stories": 1,
+   "stories": 0,
    "error": null
   },
   {
@@ -582,7 +582,7 @@
   {
    "source": "The Guardian",
    "topic": "World",
-   "stories": 26,
+   "stories": 27,
    "error": null
   },
   {
@@ -600,7 +600,7 @@
   {
    "source": "Al Jazeera",
    "topic": "World",
-   "stories": 22,
+   "stories": 20,
    "error": null
   },
   {
