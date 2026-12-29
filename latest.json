@@ -1,320 +1,464 @@
 {
- "updatedAt": "2026-12-29T04:11:42+00:00",
+ "updatedAt": "2026-12-29T12:59:56+00:00",
  "items": [
   {
-   "id": "206b8fc0d6e0",
+   "id": "401b6670b8be",
+   "topic": "India",
+   "title": "Delhi HC: Spam folder no excuse for missing emails regarding fee deadline",
+   "text": "DTU argued that under Clause 5.3, failure to deposit the balance fee within the schedule…",
+   "source": "Hindustan Times",
+   "url": "https://www.hindustantimes.com/india-news/delhi-hc-spam-folder-no-excuse-for-missing-emails-regarding-fee-deadline-101798548830209.html",
+   "at": "2026-12-29T12:53:49+00:00"
+  },
+  {
+   "id": "caf5ea90c9d9",
+   "topic": "Business",
+   "title": "Nifty 50 prediction for tomorrow, Wednesday, December 30: A break below this level could trigger more selling",
+   "text": "Nifty 50 prediction for tomorrow, Wednesday, December 30: The Nifty 50 fell 116 points on…",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/stock-market-news/nifty-50-prediction-for-tomorrow-wednesday-december-30-a-break-below-this-level-could-trigger-more-selling-11798547462329.html",
+   "at": "2026-12-29T12:53:16+00:00"
+  },
+  {
+   "id": "aea47e44b46f",
+   "topic": "India",
+   "title": "Bank Holidays 2027: Full List Of Dates When Banks Will Remain Closed",
+   "text": "Bank holidays will vary from state to state depending on regional festivals and national…",
+   "source": "NDTV",
+   "url": "https://www.ndtv.com/india-news/bank-holidays-2027-full-list-of-dates-when-banks-will-remain-closed-12526252#publisher=newsstand",
+   "at": "2026-12-29T12:48:55+00:00"
+  },
+  {
+   "id": "61fe757c0bd3",
    "topic": "World",
-   "title": "Temperatures soar past 40C as Victoria and SA face catastrophic fire conditions ahead of cool change",
-   "text": "BoM issues severe weather warnings in both states as Melbourne waits for intense heat to…",
+   "title": "What ties does Cuba have to Russia and China, and could they act?",
+   "text": "Moscow and Beijing have requested emergency UN Security Council session to discuss US…",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/29/what-ties-does-cuba-have-to-russia-and-china-and-could-they-act?traffic_source=rss",
+   "at": "2026-12-29T12:46:45+00:00"
+  },
+  {
+   "id": "fe13eb4177b1",
+   "topic": "World",
+   "title": "UK ‘can’t support’ US attack on Cuba as Trump threatens further strikes – live",
+   "text": "British foreign secretary says he has seen no evidence to ‘justify this military action in…",
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
-   "at": "2026-12-29T04:09:26+00:00"
+   "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+   "at": "2026-12-29T12:46:33+00:00"
   },
   {
-   "id": "7083c175a36e",
-   "topic": "India",
-   "title": "TB wards to be set up in five government hospitals in Tamil Nadu",
-   "text": "The wards will be set up at government medical college hospitals at Erode, Kanniyakumari…",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/tb-wards-to-be-set-up-in-five-government-hospitals-in-tamil-nadu/article71865367.ece",
-   "at": "2026-12-29T04:07:01+00:00"
-  },
-  {
-   "id": "abf8714a666a",
+   "id": "7ecba58620b7",
    "topic": "Business",
-   "title": "Health and education as job creators",
-   "text": "The two sectors work on both the supply and the demand sides of the labour market; while…",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/business/Economy/health-and-education-as-job-creators/article71865097.ece",
-   "at": "2026-12-29T04:06:46+00:00"
-  },
-  {
-   "id": "010747a43b00",
-   "topic": "India",
-   "title": "45 deaths, 243 heart attacks this season: Why Sabarimala’s steep climbs and long queues are raising cardiac risks",
-   "text": "Data compiled by Keralam Health authorities indicate there have been 45 deaths at…",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/kerala/45-deaths-243-heart-attacks-this-season-why-sabarimalas-steep-climbs-and-long-queues-are-raising-cardiac-risks/article71864493.ece",
-   "at": "2026-12-29T04:06:34+00:00"
-  },
-  {
-   "id": "4ae8f6866c7c",
-   "topic": "Business",
-   "title": "From euphoria to rout: Gold and silver suffer a spectacular reversal in 2026",
-   "text": "The WGC’s outlook for 2027 suggests that gold’s performance will largely depend on the…",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/business/from-euphoria-to-rout-gold-and-silver-suffer-a-spectacular-reversal-in-2026/article71859314.ece",
-   "at": "2026-12-29T04:06:04+00:00"
-  },
-  {
-   "id": "4a4d13ff97af",
-   "topic": "India",
-   "title": "Telangana SIR: Speaking orders not handed, deleted voters deprived of their right to appeal",
-   "text": "As many as 74,49,957 voters have been removed from the electoral rolls in Telangana as…",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/telangana/telangana-sir-speaking-orders-not-handed-deleted-voters-deprived-of-their-right-to-appeal/article71865910.ece",
-   "at": "2026-12-29T04:03:28+00:00"
-  },
-  {
-   "id": "0be64fa79850",
-   "topic": "Business",
-   "title": "US stock market today: Xerox share price jumps 35% despite Wall Street sell-off; rises 220% in 7 sessions",
-   "text": "US stock market today: Xerox share price today opened with an upside gap at $1.39 per…",
+   "title": "Vedanta Aluminium vs NALCO: Which stock could gain as experts see aluminium prices stabilising in 2027? Target price",
+   "text": "Aditya Birla Money initiated coverage on NALCO and Vedanta Aluminium, forecasting a…",
    "source": "Mint",
-   "url": "https://www.livemint.com/market/stock-market-news/us-stock-market-today-xerox-share-price-jumps-35-despite-wall-street-sell-off-rises-220-in-7-sessions-11798514908415.html",
-   "at": "2026-12-29T04:02:29+00:00"
+   "url": "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-vs-nalco-which-stock-could-gain-as-experts-see-aluminium-prices-stabilising-in-2027-target-price-11798545042787.html",
+   "at": "2026-12-29T12:46:20+00:00"
   },
   {
-   "id": "f46c38f1bd6d",
-   "topic": "India",
-   "title": "Human-animal conflict: ₹8-crore project to radio-collar elephants in Kodagu and Hassan",
-   "text": "Principal Chief Conservator of Forests (Wildlife), Karnataka, Kumar Pushkar, says this is…",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/karnataka/human-animal-conflict-8-crore-project-to-radio-collar-elephants-in-kodagu-and-hassan/article71865707.ece",
-   "at": "2026-12-29T03:57:53+00:00"
-  },
-  {
-   "id": "94bfa5627358",
+   "id": "32e0e7600eb9",
    "topic": "World",
-   "title": "Witnesses describe ‘war zone-like’ moment jetski ploughed into swimmers at Melbourne beach, killing two",
-   "text": "Walid Akoumi, 66, and a 16-year-old Melton West girl were struck and killed by a jetski at…",
+   "title": "Minnesota man challenges brothers over $110,000 deposit, but appeals court upholds lawsuit dismissal",
+   "text": "A Minnesota appeals court affirmed dismissal of Alan Fine’s suit alleging relatives…",
+   "source": "Times of India",
+   "url": "https://timesofindia.indiatimes.com/world/us/a-minnesota-man-challenged-a-110000-bank-deposit-he-said-his-brothers-arranged-while-their-mother-was-ill-he-sued-four-brothers-and-a-sister-in-law-but-judges-have-now-upheld-the-dismissal-of-his-civil-lawsuit/articleshow/137140644.cms",
+   "at": "2026-12-29T12:44:34+00:00"
+  },
+  {
+   "id": "8f09ba4d115c",
+   "topic": "India",
+   "title": "Shoves, Punches Fly At Ujjain's Kal Bhairav Temple As Devotees Clash Over Darshan Queue",
+   "text": "A video of the incident shows several people pushing and hitting each other while standing…",
+   "source": "NDTV",
+   "url": "https://www.ndtv.com/india-news/shoves-punches-fly-at-ujjains-kal-bhairav-temple-as-devotees-clash-over-darshan-queue-12526395#publisher=newsstand",
+   "at": "2026-12-29T12:44:21+00:00"
+  },
+  {
+   "id": "95cebd09abf3",
+   "topic": "India",
+   "title": "Congress supporters protest against M.R. Ajith Kumar’s reinstatement at party event in Alappuzha",
+   "text": "The protest took place at the Jansabha, a Congress event held in the evening at…",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/kerala/congress-supporters-protest-against-mr-ajith-kumars-reinstatement-at-party-event-in-alappuzha/article71866001.ece",
+   "at": "2026-12-29T12:42:27+00:00"
+  },
+  {
+   "id": "6c0a7da337c2",
+   "topic": "India",
+   "title": "In Nashik Twist, Sena Factions End NCP's 27-Year Hold On Market Body",
+   "text": "Unexpected alliance of the two Shiv Sena factions ended the NCP nearly 27-year-old rule…",
+   "source": "NDTV",
+   "url": "https://www.ndtv.com/india-news/in-nashik-twist-sena-factions-end-ncps-27-year-hold-on-market-body-12526567#publisher=newsstand",
+   "at": "2026-12-29T12:41:03+00:00"
+  },
+  {
+   "id": "e0523db6398b",
+   "topic": "India",
+   "title": "Scorpio Skids On Ice, Falls Into Gorge In Kinnaur. 2 Delhi Tourists Killed",
+   "text": "The accident took place near Maling Nala in the Kinnaur district.",
+   "source": "NDTV",
+   "url": "https://www.ndtv.com/india-news/scorpio-skids-on-ice-falls-into-gorge-in-kinnaur-2-delhi-tourists-killed-12526352#publisher=newsstand",
+   "at": "2026-12-29T12:39:08+00:00"
+  },
+  {
+   "id": "2fe1ea52660f",
+   "topic": "India",
+   "title": "Rare violet coral fungus recorded in Assam",
+   "text": "The violet coral fungus, Clavulinopsis zollingeri, was found in Karbi Anglong during a…",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/sci-tech/energy-and-environment/rare-violet-coral-fungus-recorded-in-assam/article71868501.ece",
+   "at": "2026-12-29T12:38:35+00:00"
+  },
+  {
+   "id": "3f7faab42779",
+   "topic": "Business",
+   "title": "Gold, silver rate forecast: Will US Fed minutes trigger fresh rally or extend correction? Price prediction, levels",
+   "text": "MCX gold rose ₹1,098 to ₹1,25,689 per 10 grams, while silver gained ₹3,376 to ₹1,51,990…",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/stock-market-news/gold-silver-rate-forecast-will-us-fed-minutes-trigger-fresh-rally-or-extend-correction-price-prediction-levels-11798542708346.html",
+   "at": "2026-12-29T12:38:12+00:00"
+  },
+  {
+   "id": "1a6b282c60ae",
+   "topic": "World",
+   "title": "Ex-Cuba President Raul Castro Instructs Family To Kill Him If US Tries To Capture Him",
+   "text": "After US forces captured Venezuelan President Nicolas Maduro in Caracas in January and…",
+   "source": "NDTV",
+   "url": "https://www.ndtv.com/world-news/ex-cuba-president-raul-castro-instructs-family-to-kill-him-if-us-tries-to-capture-him-12526510#publisher=newsstand",
+   "at": "2026-12-29T12:36:31+00:00"
+  },
+  {
+   "id": "5e19ac85bbde",
+   "topic": "Business",
+   "title": "Services activity expands 9.9% in October as transport, banking and IT drive growth",
+   "text": "India's services sector recorded 9.9% year-on-year growth in October 2026, with expansion…",
+   "source": "Times of India",
+   "url": "https://timesofindia.indiatimes.com/business/india-business/services-activity-expands-9-9-in-october-as-transport-banking-and-it-drive-growth/articleshow/137140241.cms",
+   "at": "2026-12-29T12:36:24+00:00"
+  },
+  {
+   "id": "a261b530d013",
+   "topic": "India",
+   "title": "Telangana’s new road safety bureau likely to be operational in two months",
+   "text": "Telangana-TMARS to address traffic management, highway patrolling, road accident…",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/telangana/telanganas-new-road-safety-bureau-likely-to-be-operational-in-two-months/article71868235.ece",
+   "at": "2026-12-29T12:36:13+00:00"
+  },
+  {
+   "id": "0755c468edb0",
+   "topic": "India",
+   "title": "Telangana EVs | Govt extends 100% tax exemption for electric vehicles till end of 2027",
+   "text": "As many as 2,33,675 electric vehicles had benefited from the exemption as of November 30…",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/telangana/telangana-evs-govt-extends-100-tax-exemption-for-electric-vehicles-till-end-of-2027/article71868701.ece",
+   "at": "2026-12-29T12:36:01+00:00"
+  },
+  {
+   "id": "e693f9087560",
+   "topic": "India",
+   "title": "‘If you want to live in West Bengal, you will have to sing Vande Mataram,’ says CM Suvendu Adhikari",
+   "text": "Speaking about 'Vande Mataram', Adhikari said it had been made mandatory in all schools…",
+   "source": "Hindustan Times",
+   "url": "https://www.hindustantimes.com/india-news/if-you-want-to-live-in-west-bengal-you-will-have-to-sing-vande-mataram-says-cm-suvendu-adhikari-101798547231213.html",
+   "at": "2026-12-29T12:34:45+00:00"
+  },
+  {
+   "id": "c0a94be0e2e1",
+   "topic": "World",
+   "title": "Texas man discovers $500,000 judgment after moving to Nebraska, appeals court overturns ruling",
+   "text": "A Texas appeals court overturned a $500,000 default judgment against Jake Muraskin, ruling…",
+   "source": "Times of India",
+   "url": "https://timesofindia.indiatimes.com/world/us/a-texas-man-gave-two-weeks-notice-in-2020-moved-to-nebraska-and-later-found-a-500000-judgment-against-him-during-a-background-check-appeals-judges-have-now-set-it-aside-and-sent-the-dispute-back-to-court/articleshow/137140417.cms",
+   "at": "2026-12-29T12:34:10+00:00"
+  },
+  {
+   "id": "0c74acf6e048",
+   "topic": "World",
+   "title": "New Jersey man thought $30 scratch ticket won big, but judges ruled it was worth nothing",
+   "text": "John Vukicevich’s bid to collect a New Jersey lottery scratch-ticket prize failed after…",
+   "source": "Times of India",
+   "url": "https://timesofindia.indiatimes.com/world/us/a-new-jersey-lottery-player-scanned-a-30-scratch-ticket-at-several-shops-and-each-slip-told-him-to-file-a-claim-for-a-prize-too-big-to-pay-in-store-no-numbers-matched-and-judges-have-now-ruled-he-won-nothing/articleshow/137134768.cms",
+   "at": "2026-12-29T12:30:00+00:00"
+  },
+  {
+   "id": "0cfef82255e2",
+   "topic": "Sport",
+   "title": "Kagiso Rabada, Marco Jansen Enter WTC Record Books, Achieve Feats Only 2 India Stars Have Managed",
+   "text": "South Africa talismans Kagiso Rabada and Marco Jansen entered their names into the World…",
+   "source": "NDTV",
+   "url": "https://sports.ndtv.com/cricket/kagiso-rabada-marco-jansen-enter-wtc-record-books-achieve-feats-only-2-india-stars-have-managed-12526492#publisher=newsstand",
+   "at": "2026-12-29T12:29:50+00:00"
+  },
+  {
+   "id": "b2d5901f12c5",
+   "topic": "Sport",
+   "title": "Steve Smith equals Ponting's MCG record with gritty fifty against New Zealand",
+   "text": "Australia’s fourth-day fightback was led by Smith, whose 64 matched Ponting’s MCG mark for…",
+   "source": "Times of India",
+   "url": "https://timesofindia.indiatimes.com/sports/cricket/news/steve-smith-equals-ricky-pontings-mcg-record-with-gritty-half-century-against-new-zealand/articleshow/137140279.cms",
+   "at": "2026-12-29T12:29:45+00:00"
+  },
+  {
+   "id": "c82a79221724",
+   "topic": "World",
+   "title": "After 15 years, Hooked Fish Bar secures lease renewal despite landlord's plumbing and insurance objections",
+   "text": "Hooked Fish Bar can remain at its Crescent Beach premises after a British Columbia Supreme…",
+   "source": "Times of India",
+   "url": "https://timesofindia.indiatimes.com/world/canada/a-surrey-british-columbia-couple-ran-a-fish-and-chips-restaurant-for-15-years-their-landlord-tried-to-block-a-lease-renewal-over-insurance-and-plumbing-issues-but-a-court-has-now-allowed-them-to-stay/articleshow/137138182.cms",
+   "at": "2026-12-29T12:28:00+00:00"
+  },
+  {
+   "id": "0065e027aafd",
+   "topic": "Business",
+   "title": "India gold rate forecast 2027: After 33% correction from peak, is a rebound on the cards next year? Experts weigh in",
+   "text": "Gold prices have corrected 33% from their peak, but SBI Funds Management sees 15% upside…",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/commodities/india-gold-rate-forecast-2027-after-33-correction-from-peak-is-gold-set-for-a-rebound-next-year-experts-weigh-in-11798544945172.html",
+   "at": "2026-12-29T12:17:43+00:00"
+  },
+  {
+   "id": "32125b8f68c4",
+   "topic": "Sport",
+   "title": "Yuvraj Singh Caught Abhishek Sharma Sneaking Out At Night From His House. His Punishment Was Brutal",
+   "text": "Yuvraj Singh almost always posts about Abhishek Sharma's innings whenever the Indian T20I…",
+   "source": "NDTV",
+   "url": "https://sports.ndtv.com/cricket/yuvraj-singh-caught-abhishek-sharma-sneaking-out-at-night-from-his-house-his-punishment-was-brutal-12526434#publisher=newsstand",
+   "at": "2026-12-29T12:14:19+00:00"
+  },
+  {
+   "id": "f7240dfc5e2e",
+   "topic": "World",
+   "title": "Andy Burnham says UK cannot support US strikes against Cuba",
+   "text": "Prime minister says Britain is focusing on de-escalation and diplomacy and is in touch…",
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb",
-   "at": "2026-12-29T03:55:55+00:00"
+   "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
+   "at": "2026-12-29T12:12:57+00:00"
   },
   {
-   "id": "555d6279762f",
+   "id": "9438d84a7e9b",
+   "topic": "Sport",
+   "title": "South Africa Star Aiden Markram Handed Big Punishment By ICC For Throwing Bat In Anger In 2nd Test vs England",
+   "text": "South African batter Aiden Markram was fined 20 percent of his match fee after a…",
+   "source": "NDTV",
+   "url": "https://sports.ndtv.com/cricket/south-africa-star-aiden-markram-handed-big-punishment-by-icc-for-throwing-bat-in-anger-in-2nd-test-vs-england-12526283#publisher=newsstand",
+   "at": "2026-12-29T12:10:30+00:00"
+  },
+  {
+   "id": "75e0f238fa4c",
    "topic": "Business",
-   "title": "NSE F&O stocks list: Tata Motors, Meesho, Ola among 7 stocks to enter futures and options segment from Jan 27 - List",
-   "text": "NSE F&O stocks list: Tata Motors, Meesho and Ola Electric are among seven stocks set to…",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/stock-market-news/nse-f-o-stocks-list-tata-motors-meesho-ola-electric-among-7-stocks-to-enter-futures-and-options-segment-from-jan-11798514742366.html",
-   "at": "2026-12-29T03:54:24+00:00"
+   "title": "Ojanvu unveils cloud-accessible, room-temperature quantum computer, seeks $2 million funding",
+   "text": "The startup says its Planck 2 system has drawn over 70 users globally and executed more…",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/business/Industry/ojanvu-unveils-cloud-accessible-room-temperature-quantum-computer-seeks-2-million-funding/article71868521.ece",
+   "at": "2026-12-29T12:10:04+00:00"
   },
   {
-   "id": "6bf0771f86b2",
+   "id": "fe1d756f51e5",
    "topic": "World",
-   "title": "The 32 Minutes From Order to Impact: See How the U.S. Struck Cuba",
-   "text": "Video, photos, flight-tracking data and satellite imagery show how the overnight attack on…",
-   "source": "Hindustan Times",
-   "url": "https://www.hindustantimes.com/world-news/the-32-minutes-from-order-to-impact-see-how-the-u-s-struck-cuba-101798516344548.html",
-   "at": "2026-12-29T03:53:04+00:00"
-  },
-  {
-   "id": "a9edf0fb6ed4",
-   "topic": "World",
-   "title": "The White House wants to overhaul America’s drugs regulator",
-   "text": "The agency has seen turnover, chaos and a few good ideas",
-   "source": "Hindustan Times",
-   "url": "https://www.hindustantimes.com/world-news/the-white-house-wants-to-overhaul-america-s-drugs-regulator-101798515957824.html",
-   "at": "2026-12-29T03:48:27+00:00"
-  },
-  {
-   "id": "9c9d22989b19",
-   "topic": "India",
-   "title": "Sheikh Hasina's dramatic U-turn after hours of drama at Petrapole border | Timeline",
-   "text": "Here's how the day unfolded, from Hasina's departure from Kolkata to her dramatic U-turn…",
-   "source": "Hindustan Times",
-   "url": "https://www.hindustantimes.com/india-news/sheikh-hasins-dramatic-u-turn-after-hours-of-drama-at-petrapole-border-timeline-101798509735849.html",
-   "at": "2026-12-29T03:45:38+00:00"
-  },
-  {
-   "id": "afb28f7b2777",
-   "topic": "World",
-   "title": "China scoffs at America’s new chip controls",
-   "text": "But its threats of retaliation betray its worries",
-   "source": "Hindustan Times",
-   "url": "https://www.hindustantimes.com/world-news/china-scoffs-at-america-s-new-chip-controls-101798515254217.html",
-   "at": "2026-12-29T03:43:39+00:00"
-  },
-  {
-   "id": "44fc7ec95adc",
-   "topic": "World",
-   "title": "Sheikh Hasina’s plan to return to Bangladesh was voluntary, says India",
-   "text": "New Delhi distinguished her voluntary return wish from Bangladesh’s extradition request.",
-   "source": "Hindustan Times",
-   "url": "https://www.hindustantimes.com/world-news/sheikh-hasina-s-plan-to-return-to-bangladesh-was-voluntary-says-india-101798515152483.html",
-   "at": "2026-12-29T03:40:32+00:00"
-  },
-  {
-   "id": "001932d87db1",
-   "topic": "World",
-   "title": "At least three killed as powerful storm batters US east coast",
-   "text": "Three people died when trees fell amid the storm, which also disrupted travel and knocked…",
+   "title": "A rare near-apology from Putin – but was Finland incursion really an accident?",
+   "text": "Russian leader blamed malfunction for missile entering Finnish airspace but there are…",
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/28/us-weather-storm-rain-snow",
-   "at": "2026-12-29T03:38:53+00:00"
+   "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia",
+   "at": "2026-12-29T12:08:45+00:00"
   },
   {
-   "id": "e11afeb7da79",
-   "topic": "Sport",
-   "title": "'Of course it's a surprise': Carlsen reacts after Pranav V wins World Rapid title",
-   "text": "India’s 20-year-old Grandmaster Pranav V created history by winning the 2026 World Rapid…",
-   "source": "Times of India",
-   "url": "https://timesofindia.indiatimes.com/sports/chess/of-course-its-a-surprise-world-no-1-magnus-carlsen-reacts-after-pranav-v-wins-2026-world-rapid-championship/articleshow/137126650.cms",
-   "at": "2026-12-29T03:34:30+00:00"
-  },
-  {
-   "id": "a1fdf484e120",
+   "id": "42937e474d8b",
    "topic": "World",
-   "title": "Four-Donor Kidney Swap: Mother’s kidney joins exchange; paired donations help son receive transplant",
-   "text": "When Ewenn Chrisostomo-Coelho needed a kidney, his mother could not donate directly.",
-   "source": "Times of India",
-   "url": "https://timesofindia.indiatimes.com/world/australia/an-australian-mother-could-not-donate-a-kidney-directly-to-her-three-year-old-son-so-she-gave-hers-to-a-stranger-four-donors-took-part-in-a-swap-on-the-same-day-and-her-son-received-a-kidney-from-another-donor/articleshow/137021189.cms",
-   "at": "2026-12-29T03:31:00+00:00"
-  },
-  {
-   "id": "7ffac1e95d1c",
-   "topic": "World",
-   "title": "English homeowner wins approval for carport roller door, but must keep space for one car",
-   "text": "Oxford homeowner Komkrit Osatis has secured permission to keep a roller-shutter door on…",
-   "source": "Times of India",
-   "url": "https://timesofindia.indiatimes.com/world/uk/an-english-homeowner-fitted-a-roller-door-to-an-open-carport-and-the-council-refused-permission-fearing-more-cars-on-the-street-an-inspector-has-let-the-door-stay-but-the-space-must-be-kept-free-for-one-family-car/articleshow/137104013.cms",
-   "at": "2026-12-29T03:31:00+00:00"
-  },
-  {
-   "id": "9343bf0b60b8",
-   "topic": "Business",
-   "title": "Landlord dies during eviction; tenant says widow must be added to case, court disagrees",
-   "text": "The matter originated from an eviction petition filed by a landlord against his tenant.",
-   "source": "Times of India",
-   "url": "https://timesofindia.indiatimes.com/business/india-business/landlord-dies-during-eviction-case-tenant-says-proceedings-cannot-continue-without-widow-being-included-in-case-he-also-questions-why-a-family-of-17-needs-more-space-when-a-fourth-floor-exists-but-delhi-high-court-rejects-his-challenge/articleshow/137107312.cms",
-   "at": "2026-12-29T03:31:00+00:00"
-  },
-  {
-   "id": "0a4b16163c15",
-   "topic": "India",
-   "title": "Gwalior businessman sells bank account for ₹10,000 to scammers for cyber fraud; arrested: Police",
-   "text": "Police said a complainant alleged that an unidentified person had hacked his friend's…",
+   "title": "US Treasury yields rise as 10-year tops 5.09% ahead of $44 billion auction, Fed minutes",
+   "text": "US Treasury yields rise as the 10-year yield crosses 5.09% ahead of a $44 billion bond…",
    "source": "Hindustan Times",
-   "url": "https://www.hindustantimes.com/india-news/gwalior-businessman-sells-bank-account-for-rs-10-000-to-scammers-for-cyber-fraud-arrested-police-101798514029846.html",
-   "at": "2026-12-29T03:28:03+00:00"
+   "url": "https://www.hindustantimes.com/world-news/us-news/us-treasury-yields-rise-as-10-year-tops-5-09-ahead-of-44-billion-auction-fed-minutes-101798545717704.html",
+   "at": "2026-12-29T12:08:22+00:00"
   },
   {
-   "id": "a34b5a9b0d5d",
-   "topic": "World",
-   "title": "1 Dead In California Gurdwara Shooting, Cops Say 'No Act Of Bias' In Attack",
-   "text": "Hundreds of people were present at the gurdwara in French Camp, 130 kilometres east of San…",
+   "id": "5403e6f46286",
+   "topic": "Sport",
+   "title": "'Learning Pitch And Swing Of Politics': Mohammed Shami Opens Up On New Chapter",
+   "text": "Veteran India pacer Mohammed Shami has just started bowling on the unfamiliar pitch of…",
    "source": "NDTV",
-   "url": "https://www.ndtv.com/world-news/1-dead-in-california-gurdwara-shooting-cops-say-no-act-of-bias-in-attack-12524286#publisher=newsstand",
-   "at": "2026-12-29T03:24:47+00:00"
+   "url": "https://sports.ndtv.com/cricket/learning-pitch-and-swing-of-politics-mohammed-shami-opens-up-on-new-chapter-12525799#publisher=newsstand",
+   "at": "2026-12-29T12:07:55+00:00"
   },
   {
-   "id": "b21a622f1b9c",
-   "topic": "Business",
-   "title": "Dividend, buyback record date today: Can Fin Homes, Vedanta Aluminium Metal - Details",
-   "text": "Dividend, buyback record date today: December 29 is the record date for Can Fin Homes’…",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/stock-market-news/dividend-buyback-record-date-today-can-fin-homes-vedanta-aluminium-metal-details-11798512838855.html",
-   "at": "2026-12-29T03:21:58+00:00"
+   "id": "f720a1657583",
+   "topic": "Science",
+   "title": "What sets human consciousness apart from AI? - video",
+   "text": "Why is it like something to be ourselves and how do physical processes create our…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/science/video/2026/dec/29/what-sets-human-consciousness-apart-from-ai-video",
+   "at": "2026-12-29T12:03:12+00:00"
   },
   {
-   "id": "b63d61847ab2",
-   "topic": "Business",
-   "title": "Which are the top stocks to buy on December 29, 2026?",
-   "text": "Stock market recommendations: 360 One Wam, ICICI Bank, Bajaj Finance, and Cholamandalam…",
+   "id": "319e8b8648d3",
+   "topic": "Sport",
+   "title": "'That's the shame': Green rues missed opportunities despite good form",
+   "text": "The all-rounder admitted that he was failing to make the most of his good form after his…",
    "source": "Times of India",
-   "url": "https://timesofindia.indiatimes.com/business/india-business/top-stock-recommendations-for-december-29-2026-360-one-wam-icici-bank-bajaj-finance-cholamandalam-investment-and-finance-company-stocks-to-buy-today/articleshow/137126588.cms",
-   "at": "2026-12-29T03:21:50+00:00"
+   "url": "https://timesofindia.indiatimes.com/sports/cricket/news/thats-the-shame-cameron-green-rues-missed-opportunities-despite-good-form-admits-lapse-in-concentration/articleshow/137139288.cms",
+   "at": "2026-12-29T11:56:34+00:00"
   },
   {
-   "id": "c1ef21cb4292",
-   "topic": "India",
-   "title": "Dense fog disrupts train services in Delhi, several trains delayed by over 2 hours",
-   "text": "The IMD has forecast very dense fog at isolated places in the northern plains during the…",
-   "source": "Hindustan Times",
-   "url": "https://www.hindustantimes.com/india-news/dense-fog-disrupts-train-services-in-delhi-several-trains-delayed-by-over-2-hours-101798513956678.html",
-   "at": "2026-12-29T03:21:03+00:00"
+   "id": "22aca27379c9",
+   "topic": "Sport",
+   "title": "Inside Cristiano Ronaldo's custom 992-crystal 'The Greatest' trophy in Dubai",
+   "text": "Cristiano Ronaldo received an inaugural, custom-built honor titled \"The Greatest\" at…",
+   "source": "Times of India",
+   "url": "https://timesofindia.indiatimes.com/sports/football/top-stories/what-is-cristiano-ronaldos-the-greatest-award-inside-custom-992-crystal-trophy-invented-exclusively-for-him-in-dubai/articleshow/137136703.cms",
+   "at": "2026-12-29T11:51:09+00:00"
   },
   {
-   "id": "caa0a71be9dd",
-   "topic": "India",
-   "title": "Man abducts 4-year-old, planned to kill her to avenge mother ending friendship in Pune: Police",
-   "text": "The minor was safely rescued and the accused arrested, the police said.",
-   "source": "Hindustan Times",
-   "url": "https://www.hindustantimes.com/india-news/man-abducts-4-year-old-planned-to-kill-her-to-avenge-mother-ending-friendship-in-pune-police-101798514233054.html",
-   "at": "2026-12-29T03:20:20+00:00"
+   "id": "f2f8a65b6347",
+   "topic": "Tech",
+   "title": "Vivo Pad 6, Pad SE 2 Confirmed to Launch on January 5; Design, Key Features Revealed",
+   "text": "Vivo Pad 6 and Vivo Pad SE 2 will be unveiled on January 5, 2027, alongside the Vivo Y700…",
+   "source": "Gadgets 360",
+   "url": "https://www.gadgets360.com/tablets/news/vivo-pad-6-se-2-launch-date-design-key-features-teaser-12526240",
+   "at": "2026-12-29T11:45:03+00:00"
   },
   {
-   "id": "ce230a399fd3",
+   "id": "3f4eb07d3d7f",
+   "topic": "Sport",
+   "title": "Four centuries in seven innings! Yashasvi Jaiswal equals Prithvi Shaw's VHT record",
+   "text": "Yashasvi Jaiswal scored his fourth century against Haryana, matching Prithvi Shaw’s Mumbai…",
+   "source": "Times of India",
+   "url": "https://timesofindia.indiatimes.com/sports/cricket/news/four-centuries-in-seven-innings-yashasvi-jaiswal-equals-prithvi-shaws-vijay-hazare-trophy-record/articleshow/137138564.cms",
+   "at": "2026-12-29T11:33:30+00:00"
+  },
+  {
+   "id": "de9fcafefcb8",
    "topic": "Business",
-   "title": "US markets today: How Nvidia, Broadcom, AMD and other AI stocks performed amid fall in Wall Street futures? Explained",
-   "text": "US markets today: Nvidia shares fell around 3% in pre-market trading, while AMD declined…",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-how-nvidia-broadcom-amd-and-other-ai-stocks-performed-amid-fall-in-wall-street-futures-explained-11798511715238.html",
-   "at": "2026-12-29T03:09:34+00:00"
+   "title": "SBI digital services restored after overnight outage; shares slip over 1%",
+   "text": "Following an outage owing to technical error, SBI said its digital banking services had…",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/business/Industry/sbi-digital-services-restored-after-overnight-outage-shares-slip-over-1/article71867774.ece",
+   "at": "2026-12-29T11:32:15+00:00"
   },
   {
-   "id": "b78ab2180c4b",
-   "topic": "Sport",
-   "title": "'Look in the mirror': Shami slams Azam Khan over estranged wife remarks",
-   "text": "Mohammed Shami recently joined the Rashtriya Lok Dal (RLD) and was appointed the party's…",
-   "source": "Times of India",
-   "url": "https://timesofindia.indiatimes.com/sports/cricket/news/look-in-the-mirror-mohammed-shami-hits-back-at-samajwadi-party-leader-azam-khan-over-estranged-wife-remarks/articleshow/137126077.cms",
-   "at": "2026-12-29T03:03:57+00:00"
+   "id": "054d565136b4",
+   "topic": "Tech",
+   "title": "South Korea Proposes Introducing Crypto Market Makers Under New Digital Asset Legislation",
+   "text": "South Korea has proposed introducing professional market makers on cryptocurrency…",
+   "source": "Gadgets 360",
+   "url": "https://www.gadgets360.com/cryptocurrency/news/south-korea-proposes-introducing-crypto-market-makers-under-new-digital-asset-legislation-crypto-regulations-adoptions-12526044",
+   "at": "2026-12-29T11:23:10+00:00"
   },
   {
-   "id": "6077bd1a41e2",
-   "topic": "Sport",
-   "title": "Yograj Singh's All-Time India T20 XI: No Virat Kohli Or Rohit Sharma, Vaibhav Sooryavanshi At No. 4",
-   "text": "Former India cricketer and Yuvraj Singh's father Yograj Singh did not hesitate to list…",
-   "source": "NDTV",
-   "url": "https://sports.ndtv.com/cricket/yograj-singhs-all-time-india-t20-xi-no-virat-kohli-or-rohit-sharma-vaibhav-sooryavanshi-at-no-4-12523293#publisher=newsstand",
-   "at": "2026-12-29T03:00:02+00:00"
-  },
-  {
-   "id": "29b67973c41f",
-   "topic": "Sport",
-   "title": "Pascal Siakam Gets Encouraging Injury Update Ahead Of Indiana Pacers' Clash With Los Angeles Clippers",
-   "text": "Pascal Siakam is questionable for the Indiana Pacers’ home game against the Los Angeles…",
-   "source": "NDTV",
-   "url": "https://sports.ndtv.com/us/nba/pascal-siakam-gets-encouraging-injury-update-ahead-of-indiana-pacers-clash-with-los-angeles-clippers-12524179#publisher=newsstand",
-   "at": "2026-12-29T02:57:37+00:00"
-  },
-  {
-   "id": "09b5bbc07880",
-   "topic": "Sport",
-   "title": "\"Thank God He Made It Out Alive\": Joe Burrow's Giant Flag Mishap Has NFL Fans Laughing",
-   "text": "Joe Burrow's pregame routine took a hilarious turn when a giant American flag left the…",
-   "source": "NDTV",
-   "url": "https://sports.ndtv.com/us/nfl/thank-god-he-made-it-out-alive-joe-burrows-giant-flag-mishap-has-nfl-fans-laughing-12524201#publisher=newsstand",
-   "at": "2026-12-29T02:57:32+00:00"
-  },
-  {
-   "id": "4c70350478c8",
-   "topic": "Sport",
-   "title": "A year of rising champions and failing administrators for Indian sport",
-   "text": "In a busy calendar for Indian sport, youngsters rose to the challenge while the…",
-   "source": "Times of India",
-   "url": "https://timesofindia.indiatimes.com/sports/more-sports/others/of-new-bubblies-same-bottles-and-old-whine-a-year-of-rising-champions-and-failing-administrators-for-indian-sport/articleshow/137125890.cms",
-   "at": "2026-12-29T02:52:01+00:00"
-  },
-  {
-   "id": "d79d35559972",
-   "topic": "Sport",
-   "title": "\"Retirement Is Approaching\": Thibaut Courtois' Big Admission Puts Real Madrid On Alert",
-   "text": "Thibaut Courtois admitted that he has started thinking about retirement but is hopeful of…",
-   "source": "NDTV",
-   "url": "https://sports.ndtv.com/football/retirement-is-approaching-thibaut-courtois-big-admission-puts-real-madrid-on-alert-12524121#publisher=newsstand",
-   "at": "2026-12-29T02:40:40+00:00"
-  },
-  {
-   "id": "ee69944e683f",
+   "id": "e44a71188dff",
    "topic": "Business",
-   "title": "Oil prices rise marginally as Gulf tensions keep markets on edge",
-   "text": "Supply risks continued to underpin oil prices Tuesday, even as traders assessed the…",
+   "title": "Kal, aaj, aur kal: FIIs love story with India",
+   "text": "In 2025 and for a majority of 2026, India was a story that most global investors were…",
    "source": "Times of India",
-   "url": "https://timesofindia.indiatimes.com/business/international-business/oil-prices-rise-marginally-as-gulf-tensions-keep-markets-on-edge/articleshow/137125743.cms",
-   "at": "2026-12-29T02:27:47+00:00"
+   "url": "https://timesofindia.indiatimes.com/business/india-business/kal-aaj-aur-kal-fiis-loved-india-then-dumped-it-but-are-back-again-will-they-stay-this-time/articleshow/137136897.cms",
+   "at": "2026-12-29T10:57:20+00:00"
   },
   {
-   "id": "fa498c082a15",
-   "topic": "India",
-   "title": "Contractual Service Not Valid For Multiple Promotions Of Professors: Court",
-   "text": "The court directed the state government to ensure strict compliance with the regulations…",
-   "source": "NDTV",
-   "url": "https://www.ndtv.com/india-news/contractual-service-not-valid-for-multiple-promotions-of-professors-allahabad-high-court-12524114#publisher=newsstand",
-   "at": "2026-12-29T01:59:18+00:00"
+   "id": "683a52ee27bb",
+   "topic": "Tech",
+   "title": "Delhi Metro Commuter Claims ChatGPT Reconstructed His Torn Ticket's QR Code, Helped Him Exit Station",
+   "text": "ChatGPT helped a user regenerate the QR code for a torn Delhi Metro ticket, according to a…",
+   "source": "Gadgets 360",
+   "url": "https://www.gadgets360.com/ai/news/delhi-metro-commuter-chatgpt-ai-regenerate-ticket-qr-code-12526011",
+   "at": "2026-12-29T10:55:28+00:00"
+  },
+  {
+   "id": "6a98f80af257",
+   "topic": "Tech",
+   "title": "Vivo Pad FE Reportedly Spotted on Google Play Console With Unisoc Chip, Android 17",
+   "text": "The Vivo Pad FE has appeared on the Google Play Console with the model number VP2601…",
+   "source": "Gadgets 360",
+   "url": "https://www.gadgets360.com/tablets/news/vivo-pad-fe-google-play-listing-features-expected-launch-report-12525996",
+   "at": "2026-12-29T10:53:28+00:00"
+  },
+  {
+   "id": "7ca89802d4d5",
+   "topic": "Business",
+   "title": "Households account for 58.3% of deposits, banks remained ‘resilient’ amid global uncertainties: RBI",
+   "text": "While deposit mobilisation gathered pace, credit growth continued to outstrip deposit…",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/business/Economy/households-account-for-583-of-deposits-banks-remained-resilient-amid-global-uncertainties-rbi/article71868156.ece",
+   "at": "2026-12-29T10:15:38+00:00"
+  },
+  {
+   "id": "24ef65fa53ee",
+   "topic": "Tech",
+   "title": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
+   "text": "Company reports near 80% drop in number of graduate jobs advertised on its website over…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+   "at": "2026-12-29T10:09:46+00:00"
+  },
+  {
+   "id": "46c76f7d6f23",
+   "topic": "Sport",
+   "title": "Mandhana extends lead at top of ODI rankings, Shafali climbs in T20Is",
+   "text": "The stylish left-hander's 137-run knock has extended her lead from 14 to 31 rating points…",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/sport/cricket/mandhana-extends-lead-at-top-of-odi-rankings-shafali-climbs-in-t20is/article71868295.ece",
+   "at": "2026-12-29T10:09:12+00:00"
+  },
+  {
+   "id": "7ed4f6d271fd",
+   "topic": "Business",
+   "title": "Weathering the 2026 storm: Gold and silver’s contrasting journey",
+   "text": "Gold's early-year rally gave way to a steep pullback.",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/infographics/2026-12-29/gold-silver-prices-2026-volatile-market-record-highs-steep-lows/index.html",
+   "at": "2026-12-29T09:53:31+00:00"
+  },
+  {
+   "id": "6580847e7d98",
+   "topic": "Science",
+   "title": "Wildlife shelter to honour farmer",
+   "text": "The project at Bere Marsh Farm, near Shillingstone, was in memory of livestock farmer John…",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cm9q89g7j358o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-29T08:11:52+00:00"
+  },
+  {
+   "id": "e19336a8f2c6",
+   "topic": "Sport",
+   "title": "Two beautiful years: Sindhu confirms end of partnership with coach Irwansyah",
+   "text": "Under the Indonesian coach, Sindhu won the Japan Open in July, her first title in 19…",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/sport/two-beautiful-years-sindhu-confirms-end-of-partnership-with-coach-irwansyah/article71867984.ece",
+   "at": "2026-12-29T08:11:08+00:00"
+  },
+  {
+   "id": "3afd557ce499",
+   "topic": "Science",
+   "title": "'Fireball' meteor shower to end the year and start 2027",
+   "text": "Sky watchers can expect a dazzling start to the new year as the Quadrantid meteor shower…",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/videos/c6qxx005l8xlo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-29T07:06:39+00:00"
+  },
+  {
+   "id": "6e673dcc453d",
+   "topic": "Science",
+   "title": "Cushendun teenager joins project to save hometown coastline",
+   "text": "Nineteen-year-old Xavier Logan says he worries about the change to the coast at Cushendun.",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/videos/c6lyyl8rvnzgo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-29T06:58:34+00:00"
+  },
+  {
+   "id": "00657e23a5cd",
+   "topic": "Tech",
+   "title": "Millions of UK televisions may stop working in 2038 owing to Y2K-style bug",
+   "text": "Issue will affect devices that rely on DTT services such as Freeview, still popular in…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/dec/29/millions-of-uk-televisions-may-stop-working-in-2038-owing-to-y2k-style-bug",
+   "at": "2026-12-29T05:00:40+00:00"
+  },
+  {
+   "id": "f92fbfe34ba9",
+   "topic": "Science",
+   "title": "In 2026, India’s space economy fell out of step with the space programme",
+   "text": "The Indian space programme in India has historically been an instrument of scientific and…",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/sci-tech/science/in-2026-india-space-economy-out-of-step-space-programme/article71862390.ece",
+   "at": "2026-12-29T03:14:49+00:00"
   },
   {
    "id": "15912ce7d5fb",
@@ -335,33 +479,6 @@
    "at": "2026-12-29T01:44:59+00:00"
   },
   {
-   "id": "e1f1e4156cbb",
-   "topic": "India",
-   "title": "Uttarakhand Congress Targets BJP, Seeks Faster CBI Probe In Ankita Bhandari Case",
-   "text": "He said the Congress had supported the demand for justice from the beginning and urged the…",
-   "source": "NDTV",
-   "url": "https://www.ndtv.com/india-news/uttarakhand-congress-targets-bjp-seeks-faster-cbi-probe-in-ankita-bhandari-case-12524096#publisher=newsstand",
-   "at": "2026-12-29T01:39:10+00:00"
-  },
-  {
-   "id": "f204f22caaa7",
-   "topic": "Business",
-   "title": "Indian Railways plans more Vande Bharat Sleeper trains for middle-class families",
-   "text": "Vande Bharat sleeper: These trains offer superior travel experience and comfort compared…",
-   "source": "Times of India",
-   "url": "https://timesofindia.indiatimes.com/business/india-business/vande-bharat-sleeper-trains-to-be-made-in-large-numbers-with-an-aim-to-cater-to-middle-class-families-ashwini-vaishnaw-says-train-very-successful-evening-departures-and-morning-arrivals-make-overnight-journeys-more-convenient/articleshow/137116398.cms",
-   "at": "2026-12-29T01:31:00+00:00"
-  },
-  {
-   "id": "b5d85a10bcf5",
-   "topic": "Sport",
-   "title": "'I was collateral damage': Bhogle on Gambhir's 'never ever held a bat' dig",
-   "text": "Speaking on the RCB Podcast, Bhogle said he was surprised to see himself being portrayed…",
-   "source": "Times of India",
-   "url": "https://timesofindia.indiatimes.com/sports/cricket/news/i-was-collateral-damage-harsha-bhogle-responds-to-gautam-gambhirs-indirect-never-ever-held-a-bat-dig/articleshow/137117217.cms",
-   "at": "2026-12-29T01:30:00+00:00"
-  },
-  {
    "id": "a5afb46d3620",
    "topic": "Tech",
    "title": "AI’s gift to workers in 2027 could be more security holes to patch",
@@ -369,15 +486,6 @@
    "source": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
    "at": "2026-12-28T22:30:28+00:00"
-  },
-  {
-   "id": "836ff51441b8",
-   "topic": "Sport",
-   "title": "Team India showcases its firepower in whitewash",
-   "text": "Explosive openers Sooryavanshi and Abhishek demonstrate their match-winning prowess in the…",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/sport/cricket/team-india-showcases-its-firepower-in-whitewash/article71866048.ece",
-   "at": "2026-12-28T22:05:03+00:00"
   },
   {
    "id": "89a3a6fec923",
@@ -396,24 +504,6 @@
    "source": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
    "at": "2026-12-28T21:24:37+00:00"
-  },
-  {
-   "id": "c7432ebaf234",
-   "topic": "Tech",
-   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-   "text": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech…",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-   "at": "2026-12-28T20:33:01+00:00"
-  },
-  {
-   "id": "275849169e9f",
-   "topic": "Sport",
-   "title": "Arteta fumes at sloppy Arsenal after Palace draw",
-   "text": "Arteta's side led through Kai Havertz's controversial second half goal at Selhurst Park",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/sport/football/arteta-fumes-at-sloppy-arsenal-after-palace-draw/article71866391.ece",
-   "at": "2026-12-28T17:36:00+00:00"
   },
   {
    "id": "baaf083e72fb",
@@ -441,157 +531,85 @@
    "source": "The Hindu",
    "url": "https://www.thehindu.com/sci-tech/science/the-sign-language-heard-at-last-in-india/article71852338.ece",
    "at": "2026-12-28T15:06:26+00:00"
-  },
-  {
-   "id": "6139d7144ccc",
-   "topic": "Science",
-   "title": "Listen to music and read books to improve mental health",
-   "text": "The Swiss psychologist Jean Piaget has shown that when young children play with friends…",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/sci-tech/science/listen-to-music-and-read-books-to-improve-mental-health/article71791129.ece",
-   "at": "2026-12-28T15:06:01+00:00"
-  },
-  {
-   "id": "6888ba84126b",
-   "topic": "Tech",
-   "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
-   "text": "Scrutiny intensifies after revelations ​Nvidia CEO Jensen Huang had an ​affair with…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
-   "at": "2026-12-28T14:35:19+00:00"
-  },
-  {
-   "id": "c51a9e4cc1bd",
-   "topic": "Science",
-   "title": "'Fireball' meteor shower to end the year and start 2027",
-   "text": "The Quadrantid meteor shower is active until 12 January 2027 with peak viewing expected…",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-28T14:16:14+00:00"
-  },
-  {
-   "id": "8c9c35a8fcc0",
-   "topic": "Tech",
-   "title": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
-   "text": "Conditions were ostensibly great for the cryptocurrency, and yet it lost almost half of…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype",
-   "at": "2026-12-28T14:15:21+00:00"
-  },
-  {
-   "id": "41b905df095d",
-   "topic": "Tech",
-   "title": "Samsung Unveils Near 1-Inch 200-Megapixel ISOCELL HPU Sensor With Better Light Sensitivity, 4x In-Sensor Zoom",
-   "text": "Samsung's new ISOCELL HPU image sensor features a 1/1.1-inch optical format and larger…",
-   "source": "Gadgets 360",
-   "url": "https://www.gadgets360.com/mobiles/news/samsung-unveils-nearly-1-inch-200-megapixel-isocell-hpu-sensor-with-4x-in-sensor-zoom-12522487",
-   "at": "2026-12-28T13:46:07+00:00"
-  },
-  {
-   "id": "29aca8868b37",
-   "topic": "Tech",
-   "title": "Solana Sees Record $21.87 Billion in Stablecoin Borrowing Over 30 Days",
-   "text": "Solana has recorded an all-time high of $21.87 billion in stablecoin borrowing over 30…",
-   "source": "Gadgets 360",
-   "url": "https://www.gadgets360.com/cryptocurrency/news/solana-sees-record-usd-21-87-billion-in-stablecoin-borrowing-over-30-days-crypto-sol-token-blockchain-usdt-usdc-12522409",
-   "at": "2026-12-28T13:44:05+00:00"
-  },
-  {
-   "id": "2cb6f7132ca0",
-   "topic": "Tech",
-   "title": "Samsung Galaxy Z Fold 9 Series Could Bring Back S Pen Support, Samsung Notes App Suggests",
-   "text": "Samsung has not confirmed any details about the Galaxy Z Fold 9 series, but Code in…",
-   "source": "Gadgets 360",
-   "url": "https://www.gadgets360.com/mobiles/news/samsung-galaxy-z-fold-9-series-ultra-s-pen-support-notes-app-code-report-12522149",
-   "at": "2026-12-28T13:43:23+00:00"
-  },
-  {
-   "id": "a671312055e4",
-   "topic": "Science",
-   "title": "Weight-loss drugs could slow ageing process, say scientists",
-   "text": "Studies in animals show GLP-1s have effect on life expectancy independent of their ability…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists",
-   "at": "2026-12-28T11:00:18+00:00"
   }
  ],
  "feeds": [
   {
    "source": "The Hindu",
    "topic": "India",
-   "stories": 46,
+   "stories": 57,
    "error": null
   },
   {
    "source": "The Hindu",
    "topic": "Business",
-   "stories": 19,
+   "stories": 18,
    "error": null
   },
   {
    "source": "The Hindu",
    "topic": "Sport",
-   "stories": 10,
+   "stories": 13,
    "error": null
   },
   {
    "source": "The Hindu",
    "topic": "Science",
-   "stories": 10,
+   "stories": 11,
    "error": null
   },
   {
    "source": "NDTV",
    "topic": "India",
-   "stories": 19,
+   "stories": 20,
    "error": null
   },
   {
    "source": "NDTV",
    "topic": "World",
-   "stories": 19,
+   "stories": 18,
    "error": null
   },
   {
    "source": "NDTV",
    "topic": "Sport",
-   "stories": 18,
+   "stories": 20,
    "error": null
   },
   {
    "source": "Gadgets 360",
    "topic": "Tech",
-   "stories": 26,
+   "stories": 31,
    "error": null
   },
   {
    "source": "Times of India",
    "topic": "India",
-   "stories": 0,
+   "stories": 4,
    "error": null
   },
   {
    "source": "Times of India",
    "topic": "World",
-   "stories": 12,
+   "stories": 15,
    "error": null
   },
   {
    "source": "Times of India",
    "topic": "Business",
-   "stories": 7,
+   "stories": 15,
    "error": null
   },
   {
    "source": "Times of India",
    "topic": "Sport",
-   "stories": 16,
+   "stories": 19,
    "error": null
   },
   {
    "source": "Hindustan Times",
    "topic": "India",
-   "stories": 69,
+   "stories": 81,
    "error": null
   },
   {
@@ -609,7 +627,7 @@
   {
    "source": "BBC",
    "topic": "World",
-   "stories": 9,
+   "stories": 13,
    "error": null
   },
   {
@@ -621,13 +639,13 @@
   {
    "source": "BBC",
    "topic": "Science",
-   "stories": 1,
+   "stories": 6,
    "error": null
   },
   {
    "source": "The Guardian",
    "topic": "World",
-   "stories": 29,
+   "stories": 26,
    "error": null
   },
   {
@@ -645,7 +663,7 @@
   {
    "source": "Al Jazeera",
    "topic": "World",
-   "stories": 23,
+   "stories": 21,
    "error": null
   },
   {
