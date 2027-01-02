@@ -1,293 +1,428 @@
 {
- "updatedAt": "2027-01-02T03:21:03+00:00",
+ "updatedAt": "2027-01-02T10:45:38+00:00",
  "items": [
   {
-   "id": "500cfa779169",
+   "id": "3b84c4ea45bf",
    "topic": "India",
-   "title": "Jammu & Kashmir Avalanche Updates: Death Count In Gurez Tragedy Rises To 72",
-   "text": "Jammu & Kashmir Avalanche Updates: Chief Minister Omar Abdullah's Office, in a post on X…",
-   "source": "NDTV",
-   "url": "https://www.ndtv.com/india-news/jammu-kashmir-avalanche-live-updates-gurez-bandipora-gund-gul-sheikh-village-loc-heavy-snowfall-rescue-operations-for-people-buried-under-snow-weather-12534076#publisher=newsstand",
-   "at": "2027-01-02T03:16:19+00:00"
+   "title": "Why delay oath-taking of Ladakh local body poll winners, asks Congress",
+   "text": "The Congress had emerged as the dominant political force in the first-ever elections to…",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/why-delay-oath-taking-of-ladakh-local-body-poll-winners-asks-congress/article71883211.ece",
+   "at": "2027-01-02T10:39:43+00:00"
   },
   {
-   "id": "909ff2337d16",
-   "topic": "Sport",
-   "title": "'If Wankhede is my mother, Eden is my mausi': Rohit's special date with destiny",
-   "text": "Rohit Sharma will play his 300th ODI at Eden Gardens, perhaps his final India appearance.",
-   "source": "Times of India",
-   "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-zimbabwe/if-wankhede-is-my-mother-eden-is-my-mausi-rohit-sharmas-special-date-with-destiny/articleshow/137237996.cms",
-   "at": "2027-01-02T03:03:28+00:00"
-  },
-  {
-   "id": "7a2eaf634d86",
+   "id": "17ac520ad8f0",
    "topic": "India",
-   "title": "SWAYAM July 2026 Semester Exam Admit Card Released: Check Direct Link To Download",
-   "text": "Candidates appearing for the examination can access their admit card from the official…",
-   "source": "NDTV",
-   "url": "https://www.ndtv.com/education/swayam-july-2026-semester-exam-admit-card-released-check-direct-link-to-download-12540484#publisher=newsstand",
-   "at": "2027-01-02T03:00:43+00:00"
+   "title": "T.N. Archaeology Dept. seeks ASI nod for excavations at Keeladi, seven other sites this year",
+   "text": "It is also planning another phase of underwater archaeological exploration off the coast…",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-archaeology-dept-seeks-asi-nod-for-excavations-at-keeladi-seven-other-sites-this-year/article71883140.ece",
+   "at": "2027-01-02T10:39:25+00:00"
   },
   {
-   "id": "35dfad700b02",
-   "topic": "Sport",
-   "title": "Woman bites cop as couple tries to breach Virat Kohli's security cordon",
-   "text": "Outside Eden Gardens, a police officer was injured while shielding Virat Kohli from fans…",
+   "id": "5dbe9b246aea",
+   "topic": "India",
+   "title": "Good performance on health indicators makes Andhra Pradesh eligible for Central funds",
+   "text": "As of January 2, ₹95 crore has been allocated to the State, the remaining may be allocated…",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/good-performance-on-health-indicators-makes-andhra-pradesh-eligible-for-central-funds/article71882934.ece",
+   "at": "2027-01-02T10:36:15+00:00"
+  },
+  {
+   "id": "98ba2d4e5a70",
+   "topic": "India",
+   "title": "Owaisi urges restraint on all sides following US-Israel attacks on Iran",
+   "text": "AIMIM presidents mourns death of an Indian national killed in Dubai",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/cities/Hyderabad/owaisi-urges-restraint-on-all-sides-following-us-israel-attacks-on-iran/article71883149.ece",
+   "at": "2027-01-02T10:33:20+00:00"
+  },
+  {
+   "id": "c4182975d35a",
+   "topic": "World",
+   "title": "West Virginia Roof Damage Dispute: Judge Allows Homeowner's Insurance Lawsuit To Proceed To Jury",
+   "text": "A West Virginia homeowner's dispute with Nationwide General Insurance over alleged hail…",
    "source": "Times of India",
-   "url": "https://timesofindia.indiatimes.com/sports/cricket/news/woman-bites-cop-as-couple-tries-to-breach-virat-kohlis-security-cordon/articleshow/137237914.cms",
-   "at": "2027-01-02T02:57:30+00:00"
+   "url": "https://timesofindia.indiatimes.com/world/us/a-west-virginia-man-claimed-hail-damage-to-his-roof-an-inspector-hired-by-his-insurer-said-some-marks-looked-like-an-attempt-to-fake-hail-but-a-judge-has-now-ruled-that-a-jury-can-hear-the-case/articleshow/137171489.cms",
+   "at": "2027-01-02T10:29:00+00:00"
   },
   {
-   "id": "6c0950bab659",
+   "id": "f247b8fef856",
+   "topic": "World",
+   "title": "Trump says ‘50-50’ chance Iran’s supreme leader killed as US and Israel launch wave of attacks – live",
+   "text": "The US also said it had dropped the ‘mother of all bombs’ on an island in the strait of…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+   "at": "2027-01-02T10:28:16+00:00"
+  },
+  {
+   "id": "ec92066b86b8",
+   "topic": "World",
+   "title": "13-year-old Indian-origin tennis player wins South Australian title, eyes $1 million prize",
+   "text": "Thirteen-year-old Indian-origin tennis player Anvitha Vinodkumar from Adelaide has…",
+   "source": "Times of India",
+   "url": "https://timesofindia.indiatimes.com/world/australia/meet-anvitha-vinodkumar-the-13-year-old-indian-origin-tennis-player-from-adelaide-who-won-a-south-australian-womens-title-and-will-compete-for-an-a1-million-prize-at-the-australian-open-1-point-slam/articleshow/137240137.cms",
+   "at": "2027-01-02T10:28:00+00:00"
+  },
+  {
+   "id": "2f38515cb70e",
+   "topic": "India",
+   "title": "Jaishankar speaks to Oman foreign minister over Indians’ safety as Iran declares ‘cross-border war’ after US-Israel strikes",
+   "text": "EAM S Jaishankar got on a call with Oman Foreign Minister Badr Albusaidi after Iran…",
+   "source": "Hindustan Times",
+   "url": "https://www.hindustantimes.com/india-news/external-affairs-minister-s-jaishankar-speaks-to-oman-foreign-minister-over-indians-safety-as-iran-declares-cross-border-war-after-us-israel-strikes-101798883778298.html",
+   "at": "2027-01-02T10:25:42+00:00"
+  },
+  {
+   "id": "97906ba201a8",
+   "topic": "World",
+   "title": "Scientists found microplastics inside 86% of olive ridley sea turtle eggs tested on a beach",
+   "text": "A study detected microplastics in olive ridley turtle eggs collected before they touched…",
+   "source": "Times of India",
+   "url": "https://timesofindia.indiatimes.com/science/wildlife/scientists-found-microplastics-inside-86-of-olive-ridley-sea-turtle-eggs-tested-on-a-panama-beach-and-every-mother-turtle-sampled-there-had-passed-plastic-into-at-least-one-egg-before-laying-it-in-the-sand/articleshow/137199677.cms",
+   "at": "2027-01-02T10:25:00+00:00"
+  },
+  {
+   "id": "c66942cf9021",
+   "topic": "World",
+   "title": "World leaders urge ‘immediate de-escalation’ as US-Israel strikes on Iran reignite West Asia conflict",
+   "text": "Australia, the United Kingdom, Japan and Germany have urged all sides to exercise…",
+   "source": "Hindustan Times",
+   "url": "https://www.hindustantimes.com/world-news/world-leaders-urge-restraint-diplomacy-as-us-israel-strikes-on-iran-reignite-west-asia-conflict-101798880606021.html",
+   "at": "2027-01-02T10:15:25+00:00"
+  },
+  {
+   "id": "bafa84fed3d0",
+   "topic": "World",
+   "title": "QatarEnergy suspends all port operations at Ras Laffan and Mesaieed ports amid renewed West Asia war",
+   "text": "The development comes amid escalating regional tensions following fresh US and Israeli…",
+   "source": "Hindustan Times",
+   "url": "https://www.hindustantimes.com/world-news/qatarenergy-suspends-all-port-operations-at-ras-laffan-and-mesaieed-ports-amid-renewed-west-asia-war-101798883028449.html",
+   "at": "2027-01-02T10:13:18+00:00"
+  },
+  {
+   "id": "778240d6e727",
    "topic": "Business",
-   "title": "RBI launches 4 initiatives to simplify banking: What changes for banks and customers",
-   "text": "RBI Governor Sanjay Malhotra unveiled four initiatives to streamline reporting and improve…",
-   "source": "Times of India",
-   "url": "https://timesofindia.indiatimes.com/business/india-business/rbi-launches-4-digital-initiatives-to-simplify-banking-what-changes-for-banks-and-customers/articleshow/137237753.cms",
-   "at": "2027-01-02T02:54:59+00:00"
-  },
-  {
-   "id": "2aba058da4d1",
-   "topic": "Sport",
-   "title": "Michael Schumacher 'no longer bedridden', can reportedly move around in wheelchair",
-   "text": "Michael Schumacher has remained away from public view since suffering a serious accident…",
-   "source": "Times of India",
-   "url": "https://timesofindia.indiatimes.com/sports/racing/top-stories/no-longer-bedridden-rare-update-on-michael-schumachers-health-emerges-13-years-after-skiing-accident/articleshow/137237783.cms",
-   "at": "2027-01-02T02:52:47+00:00"
-  },
-  {
-   "id": "2a16f1add756",
-   "topic": "Business",
-   "title": "Bitcoin Stalls Below $50,000 as Geopolitical Tensions Escalate",
-   "text": "Bitcoin dropped below $50,000 on Monday after the US launched an airstrike on military…",
+   "title": "Best 3 stocks to buy: Sumeet Bagadia recommends Nestle, Axis Bank, Coal India shares | Targets, stoploss, market outlook",
+   "text": "Stock market prediction: Sumeet Bagadia believes the near-term Dalal Street bias is subdued",
    "source": "Mint",
-   "url": "https://www.livemint.com/market/bitcoin-stalls-below-50-000-as-geopolitical-tensions-escalate-11798858351525.html",
-   "at": "2027-01-02T02:52:31+00:00"
+   "url": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-sumeet-bagadia-recommends-nestle-axis-bank-coal-india-shares-targets-stoploss-market-outlook-11798883351211.html",
+   "at": "2027-01-02T10:13:05+00:00"
   },
   {
-   "id": "ddc9c12f34a4",
-   "topic": "World",
-   "title": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
-   "text": "Footage shows smoke rising over Baghdad as explosions and sirens are heard in the Iraqi…",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss",
-   "at": "2027-01-02T02:47:19+00:00"
-  },
-  {
-   "id": "03cda60ea8e4",
-   "topic": "Sport",
-   "title": "BCCI wants Rohit, Kohli in leadership group to steady dressing room ahead of WC",
-   "text": "The BCCI is weighing adding Rohit Sharma and Virat Kohli to India's ODI leadership group…",
-   "source": "Times of India",
-   "url": "https://timesofindia.indiatimes.com/sports/cricket/news/bcci-wants-rohit-sharma-virat-kohli-in-leadership-group-to-steady-dressing-room-ahead-of-world-cup/articleshow/137237744.cms",
-   "at": "2027-01-02T02:47:01+00:00"
-  },
-  {
-   "id": "d05fb648a152",
-   "topic": "World",
-   "title": "Brighton vs Manchester United: Premier League – teams, prediction, lineups",
-   "text": "Man United seek to build on consecutive EPL wins when they travel to Brighton, who are…",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/sports/2027/1/2/brighton-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
-   "at": "2027-01-02T02:43:38+00:00"
-  },
-  {
-   "id": "a8f2b9cd577a",
-   "topic": "World",
-   "title": "US strikes Iran with ‘Mother of All Bombs’ for the first time in ongoing conflict: Report",
-   "text": "The United States reportedly deployed its largest non-nuclear bomb against Iran for the…",
-   "source": "Hindustan Times",
-   "url": "https://www.hindustantimes.com/world-news/us-news/us-strikes-iran-with-mother-of-all-bombs-for-first-time-in-nearly-a-decade-report-101798856885272.html",
-   "at": "2027-01-02T02:40:56+00:00"
-  },
-  {
-   "id": "e1fc06ac012c",
-   "topic": "World",
-   "title": "Iran Arrests Dozens Over Alleged Links To Anti-Government Protests",
-   "text": "Iranian authorities have accused their arch-foes the United States and Israel of fomenting…",
-   "source": "NDTV",
-   "url": "https://www.ndtv.com/world-news/iran-arrests-dozens-over-alleged-links-to-anti-government-protests-12540424#publisher=newsstand",
-   "at": "2027-01-02T02:35:31+00:00"
-  },
-  {
-   "id": "0fb4fda1c293",
-   "topic": "Sport",
-   "title": "'Team Is Being Compromised': Mohammed Shami's Explosive Allegation Amid India Snub",
-   "text": "Mohammed Shami on Friday took a veiled dig at head coach Gautam Gambhir's style of…",
-   "source": "NDTV",
-   "url": "https://sports.ndtv.com/cricket/mohammed-shamis-strong-message-to-gautam-gambhir-be-a-friend-to-players-not-a-hitler-12539780#publisher=newsstand",
-   "at": "2027-01-02T02:34:23+00:00"
-  },
-  {
-   "id": "e1438a451171",
-   "topic": "World",
-   "title": "\"Long Wait Is Over\": Trump After Launching New Strikes On Iran",
-   "text": "Donald Trump accused Iran of stepping up its hostile activities in recent months…",
-   "source": "NDTV",
-   "url": "https://www.ndtv.com/world-news/us-iran-isreal-war-long-wait-is-over-us-president-donald-trump-on-renewed-attacks-on-iran-mojtana-khamenei-target-12540334#publisher=newsstand",
-   "at": "2027-01-02T02:31:16+00:00"
-  },
-  {
-   "id": "8e4c04a52465",
+   "id": "7f622dcddd8a",
    "topic": "Business",
-   "title": "24 new Amrit Bharat trains in 2027; Delhi-Howrah fare may be one-third of Rajdhani",
-   "text": "Faster rail travel at a more affordable fare is the promise behind the proposed daily…",
-   "source": "Times of India",
-   "url": "https://timesofindia.indiatimes.com/business/india-business/indian-railways-plans-24-new-amrit-bharat-train-services-in-2027-first-a-daily-delhi-howrah-service-is-expected-to-cover-the-journey-in-under-20-hours-offering-common-man-a-cheaper-alternative-at-nearly-one-third-of-rajdhani-express-fare/articleshow/137227648.cms",
-   "at": "2027-01-02T02:31:00+00:00"
+   "title": "I.K. Amitha: The forgotten pioneer of the watch industry from Karnataka",
+   "text": "January 3, 2027, marks the birth centenary of the late I.K. Amitha, a pioneer of the…",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/cities/bangalore/ik-amitha-the-forgotten-pioneer-of-the-watch-industry-from-karnataka/article71882711.ece",
+   "at": "2027-01-02T10:11:27+00:00"
   },
   {
-   "id": "30f58f4bead1",
+   "id": "9e725006513b",
    "topic": "India",
-   "title": "Madhya Pradesh recorded 65 tiger deaths in 2026",
-   "text": "Experts linked the toll partly to the state’s growing tiger population of 785, while…",
+   "title": "Former foreign secretary Vikram Misri appointed additional NSA for 2-year term",
+   "text": "Vikram Misri will serve as Additional NSA for two years from the date he assumes charge…",
    "source": "Hindustan Times",
-   "url": "https://www.hindustantimes.com/india-news/madhya-pradesh-recorded-65-tiger-deaths-in-2026-101798856926058.html",
-   "at": "2027-01-02T02:30:31+00:00"
+   "url": "https://www.hindustantimes.com/india-news/vikram-misri-appointed-additional-nsa-for-2-year-term-national-security-advisor-101798884040229.html",
+   "at": "2027-01-02T10:02:48+00:00"
   },
   {
-   "id": "deb640d7ff4d",
+   "id": "bff70f44e0b7",
+   "topic": "World",
+   "title": "Dukes of Hazard: aristocratic drivers more likely to have UK penalty points",
+   "text": "Lords and ladies rack up motoring offences at twice the rate of commoners, DVLA figures…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2027/jan/02/aristocratic-drivers-more-likely-to-have-uk-penalty-points",
+   "at": "2027-01-02T10:00:46+00:00"
+  },
+  {
+   "id": "dae4ed87e221",
+   "topic": "World",
+   "title": "As US, Israel resume strikes on Iran, what happens next?",
+   "text": "Trump says attacks are 'not over by a long shot', while Tehran warns Washington, Israel to…",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next?traffic_source=rss",
+   "at": "2027-01-02T10:00:45+00:00"
+  },
+  {
+   "id": "1a9013129a9a",
+   "topic": "World",
+   "title": "Russia wants to crush Ukraine’s economy. Businesses are putting up a fight.",
+   "text": "Supermarkets and shopping centers represent a new first line of defense against the…",
+   "source": "Hindustan Times",
+   "url": "https://www.hindustantimes.com/world-news/russia-wants-to-crush-ukraine-s-economy-businesses-are-putting-up-a-fight-101798880164202.html",
+   "at": "2027-01-02T10:00:11+00:00"
+  },
+  {
+   "id": "443245aea25d",
+   "topic": "Sport",
+   "title": "Rohit Sharma on cusp of history, two sixes away from unprecedented ODI record",
+   "text": "Rohit Sharma is two sixes away from becoming the first batter to reach 400 ODI sixes as…",
+   "source": "Times of India",
+   "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-zimbabwe/rohit-sharma-on-cusp-of-history-two-sixes-away-to-from-unprecedented-odi-record/articleshow/137244947.cms",
+   "at": "2027-01-02T09:58:28+00:00"
+  },
+  {
+   "id": "9da7163d5b98",
+   "topic": "World",
+   "title": "Burnham urged Trump to consider ‘alternatives’ to Iran attacks in call",
+   "text": "British leader reiterated need for ‘meaningful diplomacy’ in call with US president…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/2027/jan/02/burnham-urged-trump-to-consider-alternatives-to-iran-attacks-in-call",
+   "at": "2027-01-02T09:56:52+00:00"
+  },
+  {
+   "id": "420273b30630",
+   "topic": "India",
+   "title": "‘Will continue to monitor the situation’: India on fresh US-Iran escalation in West Asia",
+   "text": "Many guest from the war-torn Gulf region are scheduled to attend the upcoming 19th Bharat…",
+   "source": "Hindustan Times",
+   "url": "https://www.hindustantimes.com/india-news/will-continue-to-monitor-the-situation-india-on-fresh-us-iran-escalation-in-west-asia-101798880555010.html",
+   "at": "2027-01-02T09:56:19+00:00"
+  },
+  {
+   "id": "2bc7e27aa11a",
+   "topic": "India",
+   "title": "Iran-US war: MEA sets up 24x7 special control room as tensions erupt in West Asia and Gulf region",
+   "text": "MEA on Saturday set up a 24x7 Control Room as fresh Israel-US strikes against Iran…",
+   "source": "Hindustan Times",
+   "url": "https://www.hindustantimes.com/india-news/iranus-war-mea-sets-up-24x7-special-control-room-as-tensions-erupt-in-west-asia-and-gulf-region-101798883360456.html",
+   "at": "2027-01-02T09:55:31+00:00"
+  },
+  {
+   "id": "143574665678",
+   "topic": "Business",
+   "title": "Stock split, bonus next week: Sheetal Cool Products, Stylam Industries shares in focus; check record date",
+   "text": "Stock split, bonus share record date next week: Two stocks will be in focus next week on…",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/stock-market-news/stock-split-bonus-next-week-sheetal-cool-products-stylam-industries-shares-in-focus-check-record-date-11798883124507.html",
+   "at": "2027-01-02T09:53:24+00:00"
+  },
+  {
+   "id": "d32a553b42e2",
+   "topic": "India",
+   "title": "NEET PG Counselling 2026: Candidates Who Quit Seats Can Participate In Round 3, Check Details",
+   "text": "NEET PG Counselling 2026: The Committee stated that choices filled by candidates before…",
+   "source": "NDTV",
+   "url": "https://www.ndtv.com/education/neet-pg-counselling-2026-candidates-who-quit-seats-can-participate-in-round-3-check-details-12541708#publisher=newsstand",
+   "at": "2027-01-02T09:52:57+00:00"
+  },
+  {
+   "id": "b6b0ac073a24",
+   "topic": "Sport",
+   "title": "4, 6, 6, 6, 4 : Ignored Yashasvi Jaiswal Lights Up Vijay Hazare Trophy Before Record 5th Century In 6 List A Matches",
+   "text": "It was pure carnage in Vizianagaram by Yashasvi Jaiswal on Saturday.",
+   "source": "NDTV",
+   "url": "https://sports.ndtv.com/cricket/4-6-6-6-4-ignored-yashasvi-jaiswal-lights-up-vijay-hazare-trophy-before-record-5th-century-in-6-list-a-matches-12541688#publisher=newsstand",
+   "at": "2027-01-02T09:47:05+00:00"
+  },
+  {
+   "id": "02e3161d5a38",
+   "topic": "Business",
+   "title": "10 money moments of 2026 that made our jaws drop",
+   "text": "Financial headlines in 2026 spanned soaring fortunes, market doubts and household pressures.",
+   "source": "Times of India",
+   "url": "https://timesofindia.indiatimes.com/business/international-business/10-money-moments-of-2026-that-made-our-jaws-drop/articleshow/137243843.cms",
+   "at": "2027-01-02T09:41:46+00:00"
+  },
+  {
+   "id": "61e4178cdda8",
+   "topic": "Sport",
+   "title": "No stopping Jaiswal! Southpaw takes VHT by storm with record-equalling fifth ton",
+   "text": "Jaiswal brought up his hundred with a single off the second ball of the 22nd over, bowled…",
+   "source": "Times of India",
+   "url": "https://timesofindia.indiatimes.com/sports/cricket/news/no-stopping-yashasvi-jaiswal-southpaw-takes-vijay-hazare-trophy-by-storm-with-record-equalling-fifth-century/articleshow/137244656.cms",
+   "at": "2027-01-02T09:38:20+00:00"
+  },
+  {
+   "id": "39f3de938a33",
+   "topic": "Business",
+   "title": "US-Iran war, Dubai strike impact on Indian OMC Stocks: Indian Oil, BPCL, HPCL in focus on Monday; crude hits $90/barrel",
+   "text": "Indian oil marketing companies IOC, BPCL and HPCL may face pressure as escalating US-Iran…",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/usiran-war-dubai-strike-impact-on-indian-omc-stocks-indian-oil-bpcl-hpcl-in-focus-on-monday-crude-hits-90barrel-11798877243282.html",
+   "at": "2027-01-02T09:33:24+00:00"
+  },
+  {
+   "id": "6cd3d7ef9e11",
+   "topic": "India",
+   "title": "West Asia war: MEA monitoring situation, says impact on Indian travellers and Bharat Pravasi Diwas registrations unclear",
+   "text": "India monitors renewed West Asia strikes while assessing travel risks for Bharat Pravasi…",
+   "source": "Times of India",
+   "url": "https://timesofindia.indiatimes.com/india/west-asia-war-mea-monitoring-situation-says-impact-on-indian-travellers-and-bharat-pravasi-diwas-registrations-unclear/articleshow/137244278.cms",
+   "at": "2027-01-02T09:23:08+00:00"
+  },
+  {
+   "id": "9e17538357bd",
+   "topic": "Business",
+   "title": "Zepto's pre-IPO fundraising begins: Quick commerce startup raises ₹444 cr from 10 investors - Who are they? Full list",
+   "text": "Zepto raised ₹444.36 crore from 10 investors in the first tranche of its pre-IPO…",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/ipo/zeptos-pre-ipo-fundraising-begins-quick-commerce-startup-raises-rs-444-cr-from-10-investors-who-are-they-full-list-11798878688909.html",
+   "at": "2027-01-02T09:13:00+00:00"
+  },
+  {
+   "id": "2b3b654904ae",
+   "topic": "Sport",
+   "title": "Sami Zayn's WWE Title Reign Faces A New Threat After Unexpected SmackDown Warning",
+   "text": "Sami Zayn received an unexpected warning on WWE SmackDown after Danhausen approached him…",
+   "source": "NDTV",
+   "url": "https://sports.ndtv.com/us/wwe/sami-zayns-wwe-title-reign-faces-a-new-threat-after-unexpected-smackdown-warning-12541526#publisher=newsstand",
+   "at": "2027-01-02T09:07:00+00:00"
+  },
+  {
+   "id": "5c1d98af087c",
+   "topic": "Sport",
+   "title": "Victor Wembanyama's Message To Young Athletes Sparks A Different Debate: Why Loving Your Work Matters Most",
+   "text": "The San Antonio Spurs star has a message for young athletes about chasing success.",
+   "source": "NDTV",
+   "url": "https://sports.ndtv.com/us/nba/victor-wembanyamas-message-to-young-athletes-sparks-a-different-debate-why-loving-your-work-matters-most-12541492#publisher=newsstand",
+   "at": "2027-01-02T08:53:49+00:00"
+  },
+  {
+   "id": "e37a4346564d",
+   "topic": "Sport",
+   "title": "\"Bro Hit Us With 2008 Borat\"- TheBurntPeanut Promises To Donate All His 2027 Earnings, But Why Aren’t Fans Buying It",
+   "text": "TheBurntPeanut claimed he would donate all his 2027 earnings to people without food…",
+   "source": "NDTV",
+   "url": "https://sports.ndtv.com/us/us-streamers/bro-hit-us-with-2008-borat-theburntpeanut-promises-to-donate-all-his-2027-earnings-but-why-aren-t-fans-buying-it-12541465#publisher=newsstand",
+   "at": "2027-01-02T08:53:26+00:00"
+  },
+  {
+   "id": "f43afec66182",
+   "topic": "Sport",
+   "title": "'Last time in India?' Ex-cricketer on Kohli, Rohit ahead of Zimbabwe series",
+   "text": "Chopra believes fans could be watching Kohli and Rohit’s final international matches for…",
+   "source": "Times of India",
+   "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-zimbabwe/last-chance-to-watch-them-in-india-ex-cricketer-weighs-in-on-virat-kohli-rohit-sharma-ahead-of-zimbabwe-series/articleshow/137243690.cms",
+   "at": "2027-01-02T08:49:44+00:00"
+  },
+  {
+   "id": "2ad39d0ca0f1",
    "topic": "Tech",
-   "title": "Oppo Reno 17 5G Roundup: Launch Date, Expected Price in India and Specifications",
-   "text": "Oppo Reno 17 5G is set to be launched in India on January 7, 2027.",
+   "title": "Best Camera Phones Under Rs 40,000 in India for Low-Light Photography",
+   "text": "A night out, a concert or dinner with friends can be a good opportunity for photographs…",
    "source": "Gadgets 360",
-   "url": "https://www.gadgets360.com/mobiles/features/oppo-reno-17-5g-roundup-leaks-price-in-india-launch-date-availability-specifications-features-12521890",
-   "at": "2027-01-02T02:30:01+00:00"
+   "url": "https://www.gadgets360.com/mobiles/features/best-camera-phones-under-rs-40000-in-india-for-low-light-photography-12527641",
+   "at": "2027-01-02T08:30:26+00:00"
   },
   {
-   "id": "9ccb04d80505",
-   "topic": "World",
-   "title": "‘Find secure location, stock food and water’: US issues stay-home advisory for personnel in UAE after Iran strikes",
-   "text": "Along with the directive to remain indoors, the US mission issued a set of precautionary…",
-   "source": "Hindustan Times",
-   "url": "https://www.hindustantimes.com/world-news/find-secure-location-keep-travel-documents-handy-us-issues-stay-home-advisory-for-personnel-in-uae-after-iran-strikes-101798856295343.html",
-   "at": "2027-01-02T02:29:52+00:00"
-  },
-  {
-   "id": "dbd5c32ef30e",
-   "topic": "Sport",
-   "title": "Will India Take Part In Asia Cup 2027? Report Reveals Mohsin Naqvi's Concerns",
-   "text": "Pakistan Cricket Board (PCB) chief Mohsin Naqvi's concerns over the future of Asian…",
-   "source": "NDTV",
-   "url": "https://sports.ndtv.com/cricket/will-india-take-part-in-asia-cup-2027-report-reveals-mohsin-naqvis-concerns-12538733#publisher=newsstand",
-   "at": "2027-01-02T02:28:53+00:00"
-  },
-  {
-   "id": "942b21d4b516",
-   "topic": "World",
-   "title": "Trump faces impeachment push as Democrats move to block further US military action in Iran: ‘We have no choice’",
-   "text": "Ro Khanna says he is working with Representative-elect Angela Gonzales-Torres on articles…",
-   "source": "Hindustan Times",
-   "url": "https://www.hindustantimes.com/world-news/us-news/trump-faces-impeachment-push-as-democrats-move-to-block-further-us-military-action-in-iran-we-have-no-choice-101798855876793.html",
-   "at": "2027-01-02T02:27:11+00:00"
-  },
-  {
-   "id": "7ebcc50266b8",
-   "topic": "World",
-   "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
-   "text": "Days after the missile strike on Cuba – and days before the Democratic-controlled Congress…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
-   "at": "2027-01-02T02:24:40+00:00"
-  },
-  {
-   "id": "874eaf8fe3e3",
-   "topic": "India",
-   "title": "Local Jammu and Kashmir villagers continue their protests",
-   "text": "Authorities suspended searches because of bad weather, while Chief Minister Omar Abdullah…",
-   "source": "Hindustan Times",
-   "url": "https://www.hindustantimes.com/india-news/local-jammu-and-kashmir-villagers-continue-their-protests-101798856400766.html",
-   "at": "2027-01-02T02:22:14+00:00"
-  },
-  {
-   "id": "5a203b60c10e",
-   "topic": "India",
-   "title": "Asia’s biggest semiconductor packaging plant to be inaugurated in Assam in 2027",
-   "text": "Asia’s biggest semiconductor packaging plant, coming up in Assam, will be inaugurated in…",
-   "source": "Hindustan Times",
-   "url": "https://www.hindustantimes.com/india-news/asias-biggest-semiconductor-packaging-plant-to-be-inaugurated-in-assam-in-2027-101798831778062.html",
-   "at": "2027-01-02T02:20:00+00:00"
-  },
-  {
-   "id": "97c28a86e426",
-   "topic": "India",
-   "title": "Pearls Group fraud case: Nirmal Bhangoo's daughter gets two-week interim bail",
-   "text": "Barinder Kaur, daughter of Pearls Group founder Nirmal Singh Bhangoo, was granted interim…",
-   "source": "Hindustan Times",
-   "url": "https://www.hindustantimes.com/india-news/pearls-group-fraud-case-nirmal-bhangoos-daughter-gets-two-week-interim-bail-101798855242507.html",
-   "at": "2027-01-02T02:16:15+00:00"
-  },
-  {
-   "id": "68a786843b8b",
-   "topic": "Sport",
-   "title": "Inside Patrick Mahomes' Life Beyond The Kansas City Chiefs And His $450,000 Charity Effort",
-   "text": "Patrick Mahomes' legacy in Kansas City goes beyond his success with the Chiefs.",
-   "source": "NDTV",
-   "url": "https://sports.ndtv.com/us/nfl/inside-patrick-mahomes-life-beyond-the-kansas-city-chiefs-and-his-450-000-charity-effort-12540388#publisher=newsstand",
-   "at": "2027-01-02T02:15:44+00:00"
-  },
-  {
-   "id": "5bb84ed341b5",
-   "topic": "World",
-   "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
-   "text": "US president announces ‘missile, aerial, and drone attack’ as Iran reports explosions in…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
-   "at": "2027-01-02T02:14:50+00:00"
-  },
-  {
-   "id": "4fe6c5bc2c36",
-   "topic": "Sport",
-   "title": "Ex-India Star Makes His 'Boldest Cricket Prediction For 2027'. It's Regarding IPL",
-   "text": "After the Australia Test series, the Indian players will have a short break before the…",
-   "source": "NDTV",
-   "url": "https://sports.ndtv.com/ipl-2027/ex-india-star-makes-his-boldest-cricket-prediction-for-2027-its-regarding-ipl-12539319#publisher=newsstand",
-   "at": "2027-01-02T02:14:16+00:00"
-  },
-  {
-   "id": "5bc2c4d9266c",
-   "topic": "World",
-   "title": "Iran Launches Missile, Drone Attacks On US, Israeli Targets",
-   "text": "Saudi Arabia's defence ministry said Saturday that it had intercepted and destroyed five…",
-   "source": "NDTV",
-   "url": "https://www.ndtv.com/world-news/iran-launches-missile-drone-attacks-on-us-israeli-targets-12540386#publisher=newsstand",
-   "at": "2027-01-02T02:11:03+00:00"
-  },
-  {
-   "id": "1439e76e7699",
+   "id": "0c55232c659e",
    "topic": "Business",
-   "title": "The Iran war reignites. Markets face a rocky start to 2027.",
-   "text": "Investors had already begun pricing in the possibility of renewed hostilities on Thursday.",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/stock-market-news/the-iran-war-reignites-markets-face-a-rocky-start-to-2027-11798855097578.html",
-   "at": "2027-01-02T02:00:44+00:00"
-  },
-  {
-   "id": "6271a84488cd",
-   "topic": "India",
-   "title": "MCC allows resigned candidates to re-enter NEET-PG Round 3",
-   "text": "MCC will let candidates resigning within the allowed window re-enter Round 3 of NEET-PG…",
+   "title": "More than half of India's power capacity to come from renewables by FY2031: Crisil",
+   "text": "CRISIL estimates that renewables could make up 52–57 per cent of India’s generation…",
    "source": "Times of India",
-   "url": "https://timesofindia.indiatimes.com/india/mcc-allows-resigned-candidates-to-re-enter-neet-pg-round-3/articleshow/137237115.cms",
-   "at": "2027-01-02T01:40:34+00:00"
+   "url": "https://timesofindia.indiatimes.com/business/india-business/more-than-half-of-indias-power-capacity-to-come-from-renewables-by-fy2031-crisil/articleshow/137243085.cms",
+   "at": "2027-01-02T08:20:45+00:00"
   },
   {
-   "id": "af5e7dc8482c",
-   "topic": "India",
-   "title": "AIIMS-led Indian trial helps stroke device secure European certification",
-   "text": "A multicentre Indian trial led by AIIMS explored the Supernova stent retriever as a…",
+   "id": "317259440862",
+   "topic": "Science",
+   "title": "There’s a 70% likelihood of a global pandemic in the next 25 years. Are we prepared for it? | Devi Sridhar",
+   "text": "The re-emergence of Mers has raised fears of an imminent Covid-style outbreak – but there…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/commentisfree/2027/jan/02/global-pandemic-prepared-mers-covid-lessons",
+   "at": "2027-01-02T08:00:42+00:00"
+  },
+  {
+   "id": "50e65cf53272",
+   "topic": "Sport",
+   "title": "'Pick him at No. 6': Ex-Aussie captain makes strong case for Sooryavanshi in BGT",
+   "text": "Greg Chappell has backed Vaibhav Sooryavanshi's inclusion in India's squad for the…",
    "source": "Times of India",
-   "url": "https://timesofindia.indiatimes.com/india/aiims-led-indian-trial-helps-stroke-device-secure-european-certification/articleshow/137237081.cms",
-   "at": "2027-01-02T01:36:23+00:00"
+   "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-australia/pick-him-at-no-6-former-australia-captain-makes-strong-case-for-vaibhav-sooryavanshi-in-bgt/articleshow/137242497.cms",
+   "at": "2027-01-02T07:44:29+00:00"
   },
   {
-   "id": "c3fe783ef76d",
+   "id": "6d261874c096",
+   "topic": "Science",
+   "title": "Will Trump’s bunker buster bombs punch through Iran’s Pickaxe Mountain?",
+   "text": "The U.S. faces a complex challenge at Iran’s Pickaxe Mountain, where powerful bunker…",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/sci-tech/science/trump-bunker-buster-bombs-punch-through-iran-pickaxe-mountain-centrifuges/article71256189.ece",
+   "at": "2027-01-02T07:25:34+00:00"
+  },
+  {
+   "id": "dc24c9150e07",
+   "topic": "Science",
+   "title": "Four new year wildlife walks in Lincolnshire",
+   "text": "From coastal marshes to woodland trails, there are plenty of opportunities to spot winter…",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cm36grrpd6l1o?at_medium=RSS&at_campaign=rss",
+   "at": "2027-01-02T07:25:34+00:00"
+  },
+  {
+   "id": "7f441396a340",
+   "topic": "Science",
+   "title": "Storm Eric brings snow and ice for parts of the UK",
+   "text": "Temperatures dropped as low as -5 or -6C (23 or 21F) in rural parts of northern England…",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+   "at": "2027-01-02T07:05:48+00:00"
+  },
+  {
+   "id": "e25290333150",
+   "topic": "Science",
+   "title": "Turbulent times for farming and environment - but what's ahead?",
+   "text": "After enduring a testing year, some of those in the sectors set out hopes and expectations…",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c6d011gn00njo?at_medium=RSS&at_campaign=rss",
+   "at": "2027-01-02T06:50:25+00:00"
+  },
+  {
+   "id": "2164ae46cec7",
+   "topic": "Tech",
+   "title": "iQOO 16 Roundup: Launch Date, Expected Price in India, Specifications, Features and More",
+   "text": "The iQOO 16 is scheduled to launch in India next month alongside the iQOO 16s.",
+   "source": "Gadgets 360",
+   "url": "https://www.gadgets360.com/mobiles/features/iqoo-16-launch-date-expected-price-in-india-specifications-features-roundup-12522026",
+   "at": "2027-01-02T06:30:26+00:00"
+  },
+  {
+   "id": "5224ea41b572",
    "topic": "Business",
-   "title": "Five defence stocks to watch ahead of Budget 2027",
-   "text": "Last year, defence stocks fell across the board as the Budget delivered a…",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/stock-market-news/defence-stocks-india-defence-stocks-budget-2027-11798806985236.html",
-   "at": "2027-01-02T01:30:03+00:00"
+   "title": "NRI visits India for 26 days, deposits Rs 4.35 lakh & gets tax notice; what ITAT ruled",
+   "text": "An NRI visited India in 2010 and converted foreign currency into Indian rupees.",
+   "source": "Times of India",
+   "url": "https://timesofindia.indiatimes.com/business/india-business/in-2010-an-nri-visited-india-for-26-days-and-had-rs-4-35-lakh-deposited-in-his-nro-account-tax-officials-treated-it-as-unexplained-cash-but-itat-ahmedabad-accepts-his-explanation-supported-by-bank-statements-currency-conversion-records/articleshow/137240017.cms",
+   "at": "2027-01-02T06:01:55+00:00"
+  },
+  {
+   "id": "466406a506ae",
+   "topic": "Tech",
+   "title": "AI mob bosses and the first kill by a robot: 2027’s most troubling tech predictions",
+   "text": "From credit card outages to life losing meaning, experts are forecasting a turbulent year…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/news/2027/jan/02/ai-mob-bosses-first-kill-by-robot-technology-predictions-2027",
+   "at": "2027-01-02T06:00:43+00:00"
+  },
+  {
+   "id": "b5e5f65bbf85",
+   "topic": "Business",
+   "title": "SpiceJet delays June quarter results for second time, January 30 is new deadline",
+   "text": "SpiceJet has postponed its June 2026 quarter results for a second time, now targeting…",
+   "source": "Times of India",
+   "url": "https://timesofindia.indiatimes.com/business/india-business/spicejet-delays-june-quarter-results-for-second-time-january-30-is-new-deadline/articleshow/137240197.cms",
+   "at": "2027-01-02T05:47:36+00:00"
+  },
+  {
+   "id": "7e79ced47e49",
+   "topic": "Business",
+   "title": "Why is the GI amendment Bill in focus amid EU trade talks | Explained",
+   "text": "What does a Geographical Indication protect? What are the major changes proposed to the…",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/business/why-is-the-gi-amendment-bill-in-focus-amid-eu-trade-talks/article71882646.ece",
+   "at": "2027-01-02T05:07:30+00:00"
+  },
+  {
+   "id": "3c146b0bb311",
+   "topic": "Tech",
+   "title": "Best Phones With 7,000mAh or Bigger Batteries Under Rs. 30,000 in India",
+   "text": "Here we have shortlisted a few smartphones currently available in India with 7,000mAh or…",
+   "source": "Gadgets 360",
+   "url": "https://www.gadgets360.com/mobiles/features/best-phone-70000-mah-battery-bigger-realme-p4r-vivo-t5x-oneplus-nord-ce-6-lite-poco-x8-features-12526842",
+   "at": "2027-01-02T04:30:45+00:00"
   },
   {
    "id": "00078afc114a",
@@ -299,67 +434,13 @@
    "at": "2027-01-02T01:17:07+00:00"
   },
   {
-   "id": "7f441396a340",
-   "topic": "Science",
-   "title": "Storm Eric brings snow and ice for parts of the UK",
-   "text": "New ice warnings are issued and the Cheltenham New Year's Day meet was cancelled as snow…",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
-   "at": "2027-01-02T00:36:58+00:00"
-  },
-  {
-   "id": "2cf71b369b04",
-   "topic": "India",
-   "title": "More Snowfall Expected, Avalanche Threat In Himalayas Is Far From Over",
-   "text": "What worries weather experts is the massive accumulation of snow on mountain slopes…",
-   "source": "NDTV",
-   "url": "https://www.ndtv.com/india-news/as-more-snowfall-expected-why-avalanche-threat-in-himalayas-is-far-from-over-12539239#publisher=newsstand",
-   "at": "2027-01-02T00:28:06+00:00"
-  },
-  {
-   "id": "7722bf157da0",
-   "topic": "Science",
-   "title": "Kashmir's locals become lifeline for tourists stranded in snowfall",
-   "text": "Tourists stranded by heavy snowfall in Indian-administered Kashmir say they found kindness…",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o?at_medium=RSS&at_campaign=rss",
-   "at": "2027-01-01T22:23:24+00:00"
-  },
-  {
-   "id": "6d2d9f1980c7",
-   "topic": "India",
-   "title": "ACB to use AI to track assets held by benamis of corrupt officials: DG",
-   "text": "Conviction rate rose to 51.6% in 2026; assets worth ₹54.10 crore unearthed in 17 DA cases…",
+   "id": "45f386cc165d",
+   "topic": "Sport",
+   "title": "Woman bites cop as husband tries to breach Eden Gardens security to reach Kohli; couple booked",
+   "text": "The incident occurred as Indian cricketers alighted from their team bus for a practice…",
    "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/acb-to-use-ai-to-track-assets-held-by-benamis-of-corrupt-officials-dg/article71880360.ece",
-   "at": "2027-01-01T22:07:16+00:00"
-  },
-  {
-   "id": "28a76b328d8c",
-   "topic": "Business",
-   "title": "Small exporters hit as govt scraps duty refund",
-   "text": "The Centre has allowed export duty refund schemes RoDTEP and RoSCTL to lapse, triggering…",
-   "source": "Times of India",
-   "url": "https://timesofindia.indiatimes.com/business/india-business/small-exporters-hit-as-govt-scraps-duty-refund/articleshow/137234092.cms",
-   "at": "2027-01-01T21:57:35+00:00"
-  },
-  {
-   "id": "f33bc3025718",
-   "topic": "Science",
-   "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
-   "text": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New…",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-   "at": "2027-01-01T21:48:47+00:00"
-  },
-  {
-   "id": "65312c67efd3",
-   "topic": "Business",
-   "title": "Succession battles to keep India Inc on edge",
-   "text": "India's prominent business families, including the Tatas, Kalyanis, TVS and Kapurs, face…",
-   "source": "Times of India",
-   "url": "https://timesofindia.indiatimes.com/business/india-business/succession-battles-to-keep-india-inc-on-edge/articleshow/137233858.cms",
-   "at": "2027-01-01T21:14:08+00:00"
+   "url": "https://www.thehindu.com/sport/cricket/woman-bites-cop-as-husband-tries-to-breach-eden-gardens-security-to-reach-kohli-couple-booked/article71881454.ece",
+   "at": "2027-01-01T19:29:24+00:00"
   },
   {
    "id": "b966293a0f61",
@@ -380,15 +461,6 @@
    "at": "2027-01-01T18:00:00+00:00"
   },
   {
-   "id": "d618a59f6023",
-   "topic": "Sport",
-   "title": "Alcaraz, Rybakina eye more success as new tennis season begins in Australia",
-   "text": "The new tennis campaign gets under way with the mixed-teams United Cup in Perth and…",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/sport/tennis/alcaraz-rybakina-eye-more-success-as-new-tennis-season-begins-in-australia/article71881418.ece",
-   "at": "2027-01-01T17:58:50+00:00"
-  },
-  {
    "id": "bea80968eec1",
    "topic": "Science",
    "title": "The Guardian view on early-onset cancer: a medical mystery and a societal wake-up call",
@@ -405,33 +477,6 @@
    "source": "TechCrunch",
    "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
    "at": "2027-01-01T17:00:00+00:00"
-  },
-  {
-   "id": "8ecceb251200",
-   "topic": "Business",
-   "title": "Adani Group bets $100 billion on AI data centres, energy and manufacturing",
-   "text": "The Group plans to develop 5 GW of green-powered AI data centre capacity by 2035, with 3…",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/business/adani-group-bets-100-billion-on-ai-data-centres-energy-and-manufacturing/article71881345.ece",
-   "at": "2027-01-01T16:49:34+00:00"
-  },
-  {
-   "id": "3905a463ed34",
-   "topic": "Business",
-   "title": "Pawan Hans plans fixed wing foray next fiscal; eyes ₹2,500-crore turnover in five years",
-   "text": "The Pawan Hans Board gives in-principle approval for the proposed aircraft venture; Prime…",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/business/Industry/pawan-hans-plans-fixed-wing-foray-next-fiscal-eyes-2500-crore-turnover-in-five-years/article71876787.ece",
-   "at": "2027-01-01T16:23:38+00:00"
-  },
-  {
-   "id": "e7a793a7ae5a",
-   "topic": "Business",
-   "title": "Explained: How Polycab, KEI and RR Kabel could face margin pressure as Trump’s 15% copper tariff sends prices soaring",
-   "text": "Trump’s 15% copper tariff has triggered a global price rally, putting Polycab, KEI…",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/explained-how-polycab-kei-and-rr-kabel-could-face-margin-pressure-as-trump-s-15-copper-tariff-sends-prices-soaring-11798817586086.html",
-   "at": "2027-01-01T16:08:07+00:00"
   },
   {
    "id": "eb7bb0a546ac",
@@ -477,91 +522,37 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
    "at": "2027-01-01T14:11:33+00:00"
-  },
-  {
-   "id": "9b29e9cfd2be",
-   "topic": "Tech",
-   "title": "Black Box: The Chatbots | The Line | Episode 5",
-   "text": "Five stories that feel like five answers to one important question: in a world where AI…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/video/2027/jan/01/black-box-the-chatbots-the-line-episode-5",
-   "at": "2027-01-01T14:00:22+00:00"
-  },
-  {
-   "id": "249d2a476caa",
-   "topic": "Tech",
-   "title": "HP OmniBook 5 (2026) Review: A Premium-Looking Thin-and-Light Laptop That Gets the Basics Right",
-   "text": "The HP OmniBook 5 (2026) is a premium-looking laptop with a well-balanced set of specs.",
-   "source": "Gadgets 360",
-   "url": "https://www.gadgets360.com/laptops/reviews/hp-omnibook-5-2026-review-12533941",
-   "at": "2027-01-01T10:30:24+00:00"
-  },
-  {
-   "id": "27bce5959c11",
-   "topic": "Science",
-   "title": "ISRO invites proposals to study data from XPoSat mission",
-   "text": "60% of total observing time is open to Indian scientists and researchers residing and…",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/sci-tech/science/isro-invites-proposals-to-study-data-from-xposat-mission/article71879459.ece",
-   "at": "2027-01-01T09:01:49+00:00"
-  },
-  {
-   "id": "894e51ebf46e",
-   "topic": "Science",
-   "title": "Set small goals, start something new: how to make new year resolutions that stick, from the experts",
-   "text": "Thinking of ringing the changes this year? Scientists advise on the best approaches With…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/lifeandstyle/2027/jan/01/how-to-make-new-year-resolutions-that-stick-experts-scientists",
-   "at": "2027-01-01T09:00:17+00:00"
-  },
-  {
-   "id": "2cbd8fecc3f5",
-   "topic": "Tech",
-   "title": "Best Noise-Cancelling Headphones in India in 2026",
-   "text": "From premium over-ear headphones to budget-friendly true wireless earbuds, 2026 brought…",
-   "source": "Gadgets 360",
-   "url": "https://www.gadgets360.com/audio/features/best-noise-cancelling-headphones-and-earbuds-in-india-in-2026-12505731",
-   "at": "2027-01-01T08:30:21+00:00"
-  },
-  {
-   "id": "2461694e22f3",
-   "topic": "Science",
-   "title": "First usable electricity from nuclear energy",
-   "text": "Seventy five years ago, on December 20, 1951, usable electricity was produced for the…",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/sci-tech/science/first-usable-electricity-from-nuclear-energy/article71799183.ece",
-   "at": "2027-01-01T05:51:49+00:00"
   }
  ],
  "feeds": [
   {
    "source": "The Hindu",
    "topic": "India",
-   "stories": 45,
+   "stories": 59,
    "error": null
   },
   {
    "source": "The Hindu",
    "topic": "Business",
-   "stories": 21,
+   "stories": 15,
    "error": null
   },
   {
    "source": "The Hindu",
    "topic": "Sport",
-   "stories": 11,
+   "stories": 8,
    "error": null
   },
   {
    "source": "The Hindu",
    "topic": "Science",
-   "stories": 2,
+   "stories": 1,
    "error": null
   },
   {
    "source": "NDTV",
    "topic": "India",
-   "stories": 19,
+   "stories": 20,
    "error": null
   },
   {
@@ -579,55 +570,55 @@
   {
    "source": "Gadgets 360",
    "topic": "Tech",
-   "stories": 7,
+   "stories": 6,
    "error": null
   },
   {
    "source": "Times of India",
    "topic": "India",
-   "stories": 9,
+   "stories": 6,
    "error": null
   },
   {
    "source": "Times of India",
    "topic": "World",
-   "stories": 15,
+   "stories": 17,
    "error": null
   },
   {
    "source": "Times of India",
    "topic": "Business",
-   "stories": 15,
+   "stories": 14,
    "error": null
   },
   {
    "source": "Times of India",
    "topic": "Sport",
-   "stories": 20,
+   "stories": 19,
    "error": null
   },
   {
    "source": "Hindustan Times",
    "topic": "India",
-   "stories": 88,
+   "stories": 66,
    "error": null
   },
   {
    "source": "Hindustan Times",
    "topic": "World",
-   "stories": 42,
+   "stories": 54,
    "error": null
   },
   {
    "source": "Mint",
    "topic": "Business",
-   "stories": 35,
+   "stories": 25,
    "error": null
   },
   {
    "source": "BBC",
    "topic": "World",
-   "stories": 13,
+   "stories": 18,
    "error": null
   },
   {
@@ -639,7 +630,7 @@
   {
    "source": "BBC",
    "topic": "Science",
-   "stories": 9,
+   "stories": 11,
    "error": null
   },
   {
@@ -651,7 +642,7 @@
   {
    "source": "The Guardian",
    "topic": "Tech",
-   "stories": 10,
+   "stories": 9,
    "error": null
   },
   {
