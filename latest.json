@@ -1,50 +1,320 @@
 {
- "updatedAt": "2027-01-01T22:52:05+00:00",
+ "updatedAt": "2027-01-02T03:21:03+00:00",
  "items": [
   {
-   "id": "debe8cc48d58",
-   "topic": "World",
-   "title": "Did Iran supply Cuba with drones? What we know about US claims",
-   "text": "The claims linking Iran to a Cuban drone programme date back to a July 2025 State…",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
-   "at": "2027-01-01T22:32:50+00:00"
-  },
-  {
-   "id": "730b07b2f07e",
-   "topic": "World",
-   "title": "81-year-old widower agreed to sell home for $4 million, then backed out; judges order new hearing",
-   "text": "David Pellone agreed to sell his California home for $4 million after meeting a buyer.",
-   "source": "Times of India",
-   "url": "https://timesofindia.indiatimes.com/world/us/an-81-year-old-california-widower-agreed-to-sell-his-home-of-over-40-years-for-4-million-after-an-agent-knocked-on-his-door-higher-offers-followed-he-refused-to-go-ahead-and-judges-have-now-ordered-a-new-hearing/articleshow/137190797.cms",
-   "at": "2027-01-01T22:32:00+00:00"
-  },
-  {
-   "id": "f589d8a285e8",
-   "topic": "World",
-   "title": "Texas Man Turns Backyard Fishpond Into Bethlehem Model That Has Drawn 10,000 Visitors in a Decade",
-   "text": "Since 2014, Jorge Villanueva has transformed his Cedar Park pond into a Bethlehem scene…",
-   "source": "Times of India",
-   "url": "https://timesofindia.indiatimes.com/world/us/a-texas-man-began-transforming-his-backyard-fishpond-into-a-handmade-model-of-bethlehem-in-2014-and-opened-it-to-visitors-two-years-later-he-estimates-the-display-will-have-drawn-more-than-10000-people-in-a-decade/articleshow/137196541.cms",
-   "at": "2027-01-01T22:29:00+00:00"
-  },
-  {
-   "id": "16ee22ed30ac",
-   "topic": "World",
-   "title": "New Year Ceasefire Between Russia And Ukraine Ends",
-   "text": "A 48-hour New Year ceasefire between Russia and Ukraine came to an end on Friday, with an…",
+   "id": "500cfa779169",
+   "topic": "India",
+   "title": "Jammu & Kashmir Avalanche Updates: Death Count In Gurez Tragedy Rises To 72",
+   "text": "Jammu & Kashmir Avalanche Updates: Chief Minister Omar Abdullah's Office, in a post on X…",
    "source": "NDTV",
-   "url": "https://www.ndtv.com/world-news/new-year-ceasefire-between-russia-and-ukraine-ends-12540067#publisher=newsstand",
-   "at": "2027-01-01T22:25:33+00:00"
+   "url": "https://www.ndtv.com/india-news/jammu-kashmir-avalanche-live-updates-gurez-bandipora-gund-gul-sheikh-village-loc-heavy-snowfall-rescue-operations-for-people-buried-under-snow-weather-12534076#publisher=newsstand",
+   "at": "2027-01-02T03:16:19+00:00"
   },
   {
-   "id": "a5bb6423c0d2",
-   "topic": "World",
-   "title": "Dodo Skull Study: CT scans suggest brain matched body size; small optic lobes hint at low-light activity",
-   "text": "A study suggests the dodo’s brain matched pigeons in size and cognition-related regions.",
+   "id": "909ff2337d16",
+   "topic": "Sport",
+   "title": "'If Wankhede is my mother, Eden is my mausi': Rohit's special date with destiny",
+   "text": "Rohit Sharma will play his 300th ODI at Eden Gardens, perhaps his final India appearance.",
    "source": "Times of India",
-   "url": "https://timesofindia.indiatimes.com/science/archaeology/the-dodo-has-been-called-stupid-for-300-years-but-ct-scans-of-the-only-three-complete-dodo-skulls-show-its-brain-was-as-big-for-its-body-as-other-pigeons-and-it-may-have-been-active-at-dusk-or-even-at-night/articleshow/137190510.cms",
-   "at": "2027-01-01T22:25:00+00:00"
+   "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-zimbabwe/if-wankhede-is-my-mother-eden-is-my-mausi-rohit-sharmas-special-date-with-destiny/articleshow/137237996.cms",
+   "at": "2027-01-02T03:03:28+00:00"
+  },
+  {
+   "id": "7a2eaf634d86",
+   "topic": "India",
+   "title": "SWAYAM July 2026 Semester Exam Admit Card Released: Check Direct Link To Download",
+   "text": "Candidates appearing for the examination can access their admit card from the official…",
+   "source": "NDTV",
+   "url": "https://www.ndtv.com/education/swayam-july-2026-semester-exam-admit-card-released-check-direct-link-to-download-12540484#publisher=newsstand",
+   "at": "2027-01-02T03:00:43+00:00"
+  },
+  {
+   "id": "35dfad700b02",
+   "topic": "Sport",
+   "title": "Woman bites cop as couple tries to breach Virat Kohli's security cordon",
+   "text": "Outside Eden Gardens, a police officer was injured while shielding Virat Kohli from fans…",
+   "source": "Times of India",
+   "url": "https://timesofindia.indiatimes.com/sports/cricket/news/woman-bites-cop-as-couple-tries-to-breach-virat-kohlis-security-cordon/articleshow/137237914.cms",
+   "at": "2027-01-02T02:57:30+00:00"
+  },
+  {
+   "id": "6c0950bab659",
+   "topic": "Business",
+   "title": "RBI launches 4 initiatives to simplify banking: What changes for banks and customers",
+   "text": "RBI Governor Sanjay Malhotra unveiled four initiatives to streamline reporting and improve…",
+   "source": "Times of India",
+   "url": "https://timesofindia.indiatimes.com/business/india-business/rbi-launches-4-digital-initiatives-to-simplify-banking-what-changes-for-banks-and-customers/articleshow/137237753.cms",
+   "at": "2027-01-02T02:54:59+00:00"
+  },
+  {
+   "id": "2aba058da4d1",
+   "topic": "Sport",
+   "title": "Michael Schumacher 'no longer bedridden', can reportedly move around in wheelchair",
+   "text": "Michael Schumacher has remained away from public view since suffering a serious accident…",
+   "source": "Times of India",
+   "url": "https://timesofindia.indiatimes.com/sports/racing/top-stories/no-longer-bedridden-rare-update-on-michael-schumachers-health-emerges-13-years-after-skiing-accident/articleshow/137237783.cms",
+   "at": "2027-01-02T02:52:47+00:00"
+  },
+  {
+   "id": "2a16f1add756",
+   "topic": "Business",
+   "title": "Bitcoin Stalls Below $50,000 as Geopolitical Tensions Escalate",
+   "text": "Bitcoin dropped below $50,000 on Monday after the US launched an airstrike on military…",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/bitcoin-stalls-below-50-000-as-geopolitical-tensions-escalate-11798858351525.html",
+   "at": "2027-01-02T02:52:31+00:00"
+  },
+  {
+   "id": "ddc9c12f34a4",
+   "topic": "World",
+   "title": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
+   "text": "Footage shows smoke rising over Baghdad as explosions and sirens are heard in the Iraqi…",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss",
+   "at": "2027-01-02T02:47:19+00:00"
+  },
+  {
+   "id": "03cda60ea8e4",
+   "topic": "Sport",
+   "title": "BCCI wants Rohit, Kohli in leadership group to steady dressing room ahead of WC",
+   "text": "The BCCI is weighing adding Rohit Sharma and Virat Kohli to India's ODI leadership group…",
+   "source": "Times of India",
+   "url": "https://timesofindia.indiatimes.com/sports/cricket/news/bcci-wants-rohit-sharma-virat-kohli-in-leadership-group-to-steady-dressing-room-ahead-of-world-cup/articleshow/137237744.cms",
+   "at": "2027-01-02T02:47:01+00:00"
+  },
+  {
+   "id": "d05fb648a152",
+   "topic": "World",
+   "title": "Brighton vs Manchester United: Premier League – teams, prediction, lineups",
+   "text": "Man United seek to build on consecutive EPL wins when they travel to Brighton, who are…",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/sports/2027/1/2/brighton-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
+   "at": "2027-01-02T02:43:38+00:00"
+  },
+  {
+   "id": "a8f2b9cd577a",
+   "topic": "World",
+   "title": "US strikes Iran with ‘Mother of All Bombs’ for the first time in ongoing conflict: Report",
+   "text": "The United States reportedly deployed its largest non-nuclear bomb against Iran for the…",
+   "source": "Hindustan Times",
+   "url": "https://www.hindustantimes.com/world-news/us-news/us-strikes-iran-with-mother-of-all-bombs-for-first-time-in-nearly-a-decade-report-101798856885272.html",
+   "at": "2027-01-02T02:40:56+00:00"
+  },
+  {
+   "id": "e1fc06ac012c",
+   "topic": "World",
+   "title": "Iran Arrests Dozens Over Alleged Links To Anti-Government Protests",
+   "text": "Iranian authorities have accused their arch-foes the United States and Israel of fomenting…",
+   "source": "NDTV",
+   "url": "https://www.ndtv.com/world-news/iran-arrests-dozens-over-alleged-links-to-anti-government-protests-12540424#publisher=newsstand",
+   "at": "2027-01-02T02:35:31+00:00"
+  },
+  {
+   "id": "0fb4fda1c293",
+   "topic": "Sport",
+   "title": "'Team Is Being Compromised': Mohammed Shami's Explosive Allegation Amid India Snub",
+   "text": "Mohammed Shami on Friday took a veiled dig at head coach Gautam Gambhir's style of…",
+   "source": "NDTV",
+   "url": "https://sports.ndtv.com/cricket/mohammed-shamis-strong-message-to-gautam-gambhir-be-a-friend-to-players-not-a-hitler-12539780#publisher=newsstand",
+   "at": "2027-01-02T02:34:23+00:00"
+  },
+  {
+   "id": "e1438a451171",
+   "topic": "World",
+   "title": "\"Long Wait Is Over\": Trump After Launching New Strikes On Iran",
+   "text": "Donald Trump accused Iran of stepping up its hostile activities in recent months…",
+   "source": "NDTV",
+   "url": "https://www.ndtv.com/world-news/us-iran-isreal-war-long-wait-is-over-us-president-donald-trump-on-renewed-attacks-on-iran-mojtana-khamenei-target-12540334#publisher=newsstand",
+   "at": "2027-01-02T02:31:16+00:00"
+  },
+  {
+   "id": "8e4c04a52465",
+   "topic": "Business",
+   "title": "24 new Amrit Bharat trains in 2027; Delhi-Howrah fare may be one-third of Rajdhani",
+   "text": "Faster rail travel at a more affordable fare is the promise behind the proposed daily…",
+   "source": "Times of India",
+   "url": "https://timesofindia.indiatimes.com/business/india-business/indian-railways-plans-24-new-amrit-bharat-train-services-in-2027-first-a-daily-delhi-howrah-service-is-expected-to-cover-the-journey-in-under-20-hours-offering-common-man-a-cheaper-alternative-at-nearly-one-third-of-rajdhani-express-fare/articleshow/137227648.cms",
+   "at": "2027-01-02T02:31:00+00:00"
+  },
+  {
+   "id": "30f58f4bead1",
+   "topic": "India",
+   "title": "Madhya Pradesh recorded 65 tiger deaths in 2026",
+   "text": "Experts linked the toll partly to the state’s growing tiger population of 785, while…",
+   "source": "Hindustan Times",
+   "url": "https://www.hindustantimes.com/india-news/madhya-pradesh-recorded-65-tiger-deaths-in-2026-101798856926058.html",
+   "at": "2027-01-02T02:30:31+00:00"
+  },
+  {
+   "id": "deb640d7ff4d",
+   "topic": "Tech",
+   "title": "Oppo Reno 17 5G Roundup: Launch Date, Expected Price in India and Specifications",
+   "text": "Oppo Reno 17 5G is set to be launched in India on January 7, 2027.",
+   "source": "Gadgets 360",
+   "url": "https://www.gadgets360.com/mobiles/features/oppo-reno-17-5g-roundup-leaks-price-in-india-launch-date-availability-specifications-features-12521890",
+   "at": "2027-01-02T02:30:01+00:00"
+  },
+  {
+   "id": "9ccb04d80505",
+   "topic": "World",
+   "title": "‘Find secure location, stock food and water’: US issues stay-home advisory for personnel in UAE after Iran strikes",
+   "text": "Along with the directive to remain indoors, the US mission issued a set of precautionary…",
+   "source": "Hindustan Times",
+   "url": "https://www.hindustantimes.com/world-news/find-secure-location-keep-travel-documents-handy-us-issues-stay-home-advisory-for-personnel-in-uae-after-iran-strikes-101798856295343.html",
+   "at": "2027-01-02T02:29:52+00:00"
+  },
+  {
+   "id": "dbd5c32ef30e",
+   "topic": "Sport",
+   "title": "Will India Take Part In Asia Cup 2027? Report Reveals Mohsin Naqvi's Concerns",
+   "text": "Pakistan Cricket Board (PCB) chief Mohsin Naqvi's concerns over the future of Asian…",
+   "source": "NDTV",
+   "url": "https://sports.ndtv.com/cricket/will-india-take-part-in-asia-cup-2027-report-reveals-mohsin-naqvis-concerns-12538733#publisher=newsstand",
+   "at": "2027-01-02T02:28:53+00:00"
+  },
+  {
+   "id": "942b21d4b516",
+   "topic": "World",
+   "title": "Trump faces impeachment push as Democrats move to block further US military action in Iran: ‘We have no choice’",
+   "text": "Ro Khanna says he is working with Representative-elect Angela Gonzales-Torres on articles…",
+   "source": "Hindustan Times",
+   "url": "https://www.hindustantimes.com/world-news/us-news/trump-faces-impeachment-push-as-democrats-move-to-block-further-us-military-action-in-iran-we-have-no-choice-101798855876793.html",
+   "at": "2027-01-02T02:27:11+00:00"
+  },
+  {
+   "id": "7ebcc50266b8",
+   "topic": "World",
+   "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
+   "text": "Days after the missile strike on Cuba – and days before the Democratic-controlled Congress…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
+   "at": "2027-01-02T02:24:40+00:00"
+  },
+  {
+   "id": "874eaf8fe3e3",
+   "topic": "India",
+   "title": "Local Jammu and Kashmir villagers continue their protests",
+   "text": "Authorities suspended searches because of bad weather, while Chief Minister Omar Abdullah…",
+   "source": "Hindustan Times",
+   "url": "https://www.hindustantimes.com/india-news/local-jammu-and-kashmir-villagers-continue-their-protests-101798856400766.html",
+   "at": "2027-01-02T02:22:14+00:00"
+  },
+  {
+   "id": "5a203b60c10e",
+   "topic": "India",
+   "title": "Asia’s biggest semiconductor packaging plant to be inaugurated in Assam in 2027",
+   "text": "Asia’s biggest semiconductor packaging plant, coming up in Assam, will be inaugurated in…",
+   "source": "Hindustan Times",
+   "url": "https://www.hindustantimes.com/india-news/asias-biggest-semiconductor-packaging-plant-to-be-inaugurated-in-assam-in-2027-101798831778062.html",
+   "at": "2027-01-02T02:20:00+00:00"
+  },
+  {
+   "id": "97c28a86e426",
+   "topic": "India",
+   "title": "Pearls Group fraud case: Nirmal Bhangoo's daughter gets two-week interim bail",
+   "text": "Barinder Kaur, daughter of Pearls Group founder Nirmal Singh Bhangoo, was granted interim…",
+   "source": "Hindustan Times",
+   "url": "https://www.hindustantimes.com/india-news/pearls-group-fraud-case-nirmal-bhangoos-daughter-gets-two-week-interim-bail-101798855242507.html",
+   "at": "2027-01-02T02:16:15+00:00"
+  },
+  {
+   "id": "68a786843b8b",
+   "topic": "Sport",
+   "title": "Inside Patrick Mahomes' Life Beyond The Kansas City Chiefs And His $450,000 Charity Effort",
+   "text": "Patrick Mahomes' legacy in Kansas City goes beyond his success with the Chiefs.",
+   "source": "NDTV",
+   "url": "https://sports.ndtv.com/us/nfl/inside-patrick-mahomes-life-beyond-the-kansas-city-chiefs-and-his-450-000-charity-effort-12540388#publisher=newsstand",
+   "at": "2027-01-02T02:15:44+00:00"
+  },
+  {
+   "id": "5bb84ed341b5",
+   "topic": "World",
+   "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
+   "text": "US president announces ‘missile, aerial, and drone attack’ as Iran reports explosions in…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+   "at": "2027-01-02T02:14:50+00:00"
+  },
+  {
+   "id": "4fe6c5bc2c36",
+   "topic": "Sport",
+   "title": "Ex-India Star Makes His 'Boldest Cricket Prediction For 2027'. It's Regarding IPL",
+   "text": "After the Australia Test series, the Indian players will have a short break before the…",
+   "source": "NDTV",
+   "url": "https://sports.ndtv.com/ipl-2027/ex-india-star-makes-his-boldest-cricket-prediction-for-2027-its-regarding-ipl-12539319#publisher=newsstand",
+   "at": "2027-01-02T02:14:16+00:00"
+  },
+  {
+   "id": "5bc2c4d9266c",
+   "topic": "World",
+   "title": "Iran Launches Missile, Drone Attacks On US, Israeli Targets",
+   "text": "Saudi Arabia's defence ministry said Saturday that it had intercepted and destroyed five…",
+   "source": "NDTV",
+   "url": "https://www.ndtv.com/world-news/iran-launches-missile-drone-attacks-on-us-israeli-targets-12540386#publisher=newsstand",
+   "at": "2027-01-02T02:11:03+00:00"
+  },
+  {
+   "id": "1439e76e7699",
+   "topic": "Business",
+   "title": "The Iran war reignites. Markets face a rocky start to 2027.",
+   "text": "Investors had already begun pricing in the possibility of renewed hostilities on Thursday.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/stock-market-news/the-iran-war-reignites-markets-face-a-rocky-start-to-2027-11798855097578.html",
+   "at": "2027-01-02T02:00:44+00:00"
+  },
+  {
+   "id": "6271a84488cd",
+   "topic": "India",
+   "title": "MCC allows resigned candidates to re-enter NEET-PG Round 3",
+   "text": "MCC will let candidates resigning within the allowed window re-enter Round 3 of NEET-PG…",
+   "source": "Times of India",
+   "url": "https://timesofindia.indiatimes.com/india/mcc-allows-resigned-candidates-to-re-enter-neet-pg-round-3/articleshow/137237115.cms",
+   "at": "2027-01-02T01:40:34+00:00"
+  },
+  {
+   "id": "af5e7dc8482c",
+   "topic": "India",
+   "title": "AIIMS-led Indian trial helps stroke device secure European certification",
+   "text": "A multicentre Indian trial led by AIIMS explored the Supernova stent retriever as a…",
+   "source": "Times of India",
+   "url": "https://timesofindia.indiatimes.com/india/aiims-led-indian-trial-helps-stroke-device-secure-european-certification/articleshow/137237081.cms",
+   "at": "2027-01-02T01:36:23+00:00"
+  },
+  {
+   "id": "c3fe783ef76d",
+   "topic": "Business",
+   "title": "Five defence stocks to watch ahead of Budget 2027",
+   "text": "Last year, defence stocks fell across the board as the Budget delivered a…",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/stock-market-news/defence-stocks-india-defence-stocks-budget-2027-11798806985236.html",
+   "at": "2027-01-02T01:30:03+00:00"
+  },
+  {
+   "id": "00078afc114a",
+   "topic": "Science",
+   "title": "Another solar eclipse? Five celestial highlights to look forward to in 2027",
+   "text": "A remarkable solar eclipse, summer shooting stars and an unusually low full Moon are among…",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/weather/articles/cj7520xvewpwo?at_medium=RSS&at_campaign=rss",
+   "at": "2027-01-02T01:17:07+00:00"
+  },
+  {
+   "id": "7f441396a340",
+   "topic": "Science",
+   "title": "Storm Eric brings snow and ice for parts of the UK",
+   "text": "New ice warnings are issued and the Cheltenham New Year's Day meet was cancelled as snow…",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+   "at": "2027-01-02T00:36:58+00:00"
+  },
+  {
+   "id": "2cf71b369b04",
+   "topic": "India",
+   "title": "More Snowfall Expected, Avalanche Threat In Himalayas Is Far From Over",
+   "text": "What worries weather experts is the massive accumulation of snow on mountain slopes…",
+   "source": "NDTV",
+   "url": "https://www.ndtv.com/india-news/as-more-snowfall-expected-why-avalanche-threat-in-himalayas-is-far-from-over-12539239#publisher=newsstand",
+   "at": "2027-01-02T00:28:06+00:00"
   },
   {
    "id": "7722bf157da0",
@@ -56,49 +326,13 @@
    "at": "2027-01-01T22:23:24+00:00"
   },
   {
-   "id": "b03f61a69359",
-   "topic": "World",
-   "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
-   "text": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office…",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-   "at": "2027-01-01T22:20:53+00:00"
-  },
-  {
-   "id": "476c10025fc8",
-   "topic": "World",
-   "title": "18 Killed, Including 2 Children, In Israeli Strikes On Gaza",
-   "text": "The Israeli army said in a statement that it carried out several strikes in Gaza on Friday…",
-   "source": "NDTV",
-   "url": "https://www.ndtv.com/world-news/gaza-officials-say-israeli-strikes-kill-at-least-18-including-two-children-12540047#publisher=newsstand",
-   "at": "2027-01-01T22:20:27+00:00"
-  },
-  {
-   "id": "41d4fb7a0a28",
-   "topic": "World",
-   "title": "UK embassy pulls staff from Iran amid fresh strike fears as Trump says Tehran is ‘misbehaving’",
-   "text": "UK withdraws diplomatic staff from Iran as Trump weighs possible fresh strikes with Israel…",
-   "source": "Hindustan Times",
-   "url": "https://www.hindustantimes.com/world-news/us-news/uk-embassy-pulls-staff-from-iran-amid-fresh-strike-fears-as-trump-says-tehran-is-misbehaving-101798838203926.html",
-   "at": "2027-01-01T22:16:44+00:00"
-  },
-  {
-   "id": "c1eb665a97dc",
+   "id": "6d2d9f1980c7",
    "topic": "India",
-   "title": "Karnataka gets new Chief Justice",
-   "text": "The incumbent Chief Justice of the Karnataka High Court, Justice Vibhu Bakhru, has been…",
+   "title": "ACB to use AI to track assets held by benamis of corrupt officials: DG",
+   "text": "Conviction rate rose to 51.6% in 2026; assets worth ₹54.10 crore unearthed in 17 DA cases…",
    "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/karnataka/karnataka-gets-new-chief-justice/article71881192.ece",
-   "at": "2027-01-01T22:02:19+00:00"
-  },
-  {
-   "id": "95fee147e034",
-   "topic": "World",
-   "title": "Man in custody after woman dies and another hospitalised following alleged attack in WA",
-   "text": "Public helps track down Tristan Lemuel Archer, 37, after Friday morning incident Get our…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/australia-news/2027/jan/02/man-in-custody-after-woman-dies-and-another-hospitalised-after-alleged-attack-in-wa-ntwnfb",
-   "at": "2027-01-01T21:59:00+00:00"
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/acb-to-use-ai-to-track-assets-held-by-benamis-of-corrupt-officials-dg/article71880360.ece",
+   "at": "2027-01-01T22:07:16+00:00"
   },
   {
    "id": "28a76b328d8c",
@@ -110,33 +344,6 @@
    "at": "2027-01-01T21:57:35+00:00"
   },
   {
-   "id": "79730323f917",
-   "topic": "World",
-   "title": "Burst of diplomatic activity on Iran as US reportedly mulling renewed strikes",
-   "text": "Britain withdraws diplomatic staff and Israeli military on high alert as Tehran holds…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
-   "at": "2027-01-01T21:56:51+00:00"
-  },
-  {
-   "id": "1d1e46ec97fd",
-   "topic": "Sport",
-   "title": "Luke Hughes Injury Update: Devils Defenseman Returns Against Ducks After One-Game Absence",
-   "text": "Luke Hughes is back in New Jersey’s lineup against Anaheim after a lower-body injury kept…",
-   "source": "NDTV",
-   "url": "https://sports.ndtv.com/us/nfl/luke-hughes-injury-update-devils-defenseman-returns-against-ducks-after-one-game-absence-12540040#publisher=newsstand",
-   "at": "2027-01-01T21:51:27+00:00"
-  },
-  {
-   "id": "a016fb010cd9",
-   "topic": "Sport",
-   "title": "Jahmyr Gibbs Injury Update: Dan Campbell Says Lions Star Is \"Good To Go\" Against Bears",
-   "text": "Dan Campbell says Jahmyr Gibbs will be ready for Chicago after a precautionary practice…",
-   "source": "NDTV",
-   "url": "https://sports.ndtv.com/us/nfl/jahmyr-gibbs-injury-update-dan-campbell-says-lions-star-is-good-to-go-against-bears-12539960#publisher=newsstand",
-   "at": "2027-01-01T21:49:27+00:00"
-  },
-  {
    "id": "f33bc3025718",
    "topic": "Science",
    "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
@@ -144,33 +351,6 @@
    "source": "BBC",
    "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
    "at": "2027-01-01T21:48:47+00:00"
-  },
-  {
-   "id": "9c1981aa7190",
-   "topic": "India",
-   "title": "J&K avalanche updates on January 1, 2027: Death toll rises to 72; J&K CM says inquiry ordered into delay in mitigation works",
-   "text": "Rescue operations had to be halted as darkness set in and bad weather continued",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece",
-   "at": "2027-01-01T21:22:17+00:00"
-  },
-  {
-   "id": "b54a4f854f6e",
-   "topic": "India",
-   "title": "Maharashtra to set up medicine warehouses with cold-chain facilities in 20 districts, including Mumbai",
-   "text": "CM Devendra Fadnavis also directs digitisation of patient-related systems, audit of…",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/maharashtra/maharashtra-to-set-up-medicine-warehouses-with-cold-chain-facilities-in-20-districts-including-mumbai/article71880870.ece",
-   "at": "2027-01-01T21:21:52+00:00"
-  },
-  {
-   "id": "48f03952228b",
-   "topic": "India",
-   "title": "SBI data theft case: Maharashtra Cyber arrests 20-year-old polytechnic student from Madhya Pradesh",
-   "text": "The accused allegedly operated a Telegram channel named ‘Scam Privately’ and circulated…",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/sbi-data-theft-case-maharashtra-cyber-arrests-20-year-old-polytechnic-student-from-madhya-pradesh/article71880729.ece",
-   "at": "2027-01-01T21:18:22+00:00"
   },
   {
    "id": "65312c67efd3",
@@ -182,87 +362,6 @@
    "at": "2027-01-01T21:14:08+00:00"
   },
   {
-   "id": "07f93cbb7b9d",
-   "topic": "Business",
-   "title": "In a 1st, online FMCG sales top supermarts in 8 metros",
-   "text": "Online sales of FMCG products overtook supermarkets and hypermarkets in India's eight…",
-   "source": "Times of India",
-   "url": "https://timesofindia.indiatimes.com/business/india-business/in-a-1st-online-fmcg-sales-top-supermarts-in-8-metros/articleshow/137233788.cms",
-   "at": "2027-01-01T20:54:35+00:00"
-  },
-  {
-   "id": "9acab4b534d6",
-   "topic": "India",
-   "title": "Hormuz crisis turns Indian ports into transshipment hubs",
-   "text": "Indian ports, particularly government-owned major ports, are emerging as safe havens for…",
-   "source": "Times of India",
-   "url": "https://timesofindia.indiatimes.com/india/hormuz-crisis-turns-indian-ports-into-transshipment-hubs/articleshow/137233605.cms",
-   "at": "2027-01-01T20:03:44+00:00"
-  },
-  {
-   "id": "911d3ea3797c",
-   "topic": "India",
-   "title": "MCC lets aspirants who quit seats re-enter NEET-PG Round 3",
-   "text": "MCC has allowed candidates who resigned from allotted seats within the prescribed window…",
-   "source": "Times of India",
-   "url": "https://timesofindia.indiatimes.com/india/mcc-lets-aspirants-who-quit-seats-re-enter-neet-pg-round-3/articleshow/137233420.cms",
-   "at": "2027-01-01T19:36:42+00:00"
-  },
-  {
-   "id": "3da66bbd19c3",
-   "topic": "India",
-   "title": "40-Year-Old Man Killed During New Year Celebrations In UP: Cops",
-   "text": "The incident took place at a mango orchard in Aonla town on Thursday night when some men…",
-   "source": "NDTV",
-   "url": "https://www.ndtv.com/india-news/40-year-old-man-killed-during-new-year-celebrations-in-ups-bareilly-cops-12539940#publisher=newsstand",
-   "at": "2027-01-01T19:32:47+00:00"
-  },
-  {
-   "id": "6012bac47cc7",
-   "topic": "Sport",
-   "title": "Miami Heat Bench Andrew Wiggins And Bobby Portis As Losing Streak Reaches Five",
-   "text": "Miami's losing streak has reached five games, and Andrew Wiggins and Bobby Portis were…",
-   "source": "NDTV",
-   "url": "https://sports.ndtv.com/us/nba/miami-heat-bench-andrew-wiggins-and-bobby-portis-as-losing-streak-reaches-five-12539894#publisher=newsstand",
-   "at": "2027-01-01T19:31:26+00:00"
-  },
-  {
-   "id": "7f441396a340",
-   "topic": "Science",
-   "title": "Storm Eric brings snow and ice for parts of the UK",
-   "text": "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow…",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
-   "at": "2027-01-01T19:31:21+00:00"
-  },
-  {
-   "id": "b5ab0bb6686a",
-   "topic": "Sport",
-   "title": "Jauan Jennings Set For Commanders Debut Against Jaguars After Practice Squad Call-Up: Report",
-   "text": "Jauan Jennings is reportedly set to face Jacksonville just days after joining Washington…",
-   "source": "NDTV",
-   "url": "https://sports.ndtv.com/us/nfl/jauan-jennings-set-for-commanders-debut-against-jaguars-after-practice-squad-call-up-report-12539937#publisher=newsstand",
-   "at": "2027-01-01T19:30:13+00:00"
-  },
-  {
-   "id": "45f386cc165d",
-   "topic": "Sport",
-   "title": "Woman bites cop as husband tries to breach Eden Gardens security to reach Kohli; couple booked",
-   "text": "The incident occurred as Indian cricketers alighted from their team bus for a practice…",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/sport/cricket/woman-bites-cop-as-husband-tries-to-breach-eden-gardens-security-to-reach-kohli-couple-booked/article71881454.ece",
-   "at": "2027-01-01T19:29:24+00:00"
-  },
-  {
-   "id": "749e4fead99c",
-   "topic": "India",
-   "title": "BJP earned 5.8 times over Cong, spent 3.3 times more in FY26",
-   "text": "BJP reported ₹3,178 crore income and ₹1,789 crore spending in 2025-26, far above Congress…",
-   "source": "Hindustan Times",
-   "url": "https://www.hindustantimes.com/india-news/bjp-earned-five-times-over-cong-spent-3-3-times-more-in-fy26-101798831299632.html",
-   "at": "2027-01-01T19:21:39+00:00"
-  },
-  {
    "id": "b966293a0f61",
    "topic": "Sport",
    "title": "Sports Ministry invites IPL stakeholders for brainstorming session on Jan 13",
@@ -270,33 +369,6 @@
    "source": "The Hindu",
    "url": "https://www.thehindu.com/sport/cricket/sports-ministry-invites-ipl-stakeholders-for-brainstorming-session-on-jan-13/article71881456.ece",
    "at": "2027-01-01T19:18:38+00:00"
-  },
-  {
-   "id": "7689e816f6d9",
-   "topic": "India",
-   "title": "7 burnt alive in Andhra Pradesh as India sees 30 road deaths on 1st day of year",
-   "text": "At least 30 people were killed and 20 injured in multiple road accidents across India…",
-   "source": "Times of India",
-   "url": "https://timesofindia.indiatimes.com/india/7-burnt-alive-in-andhra-pradesh-as-india-sees-30-road-deaths-on-1st-day-of-year/articleshow/137233264.cms",
-   "at": "2027-01-01T19:16:47+00:00"
-  },
-  {
-   "id": "2ae46f3a31f4",
-   "topic": "India",
-   "title": "After Muizzu's attack, Delhi says Maldives remains an important ally",
-   "text": "India said immigration procedures were followed in denying entry to Maldivian official…",
-   "source": "Times of India",
-   "url": "https://timesofindia.indiatimes.com/india/after-muizzus-attack-delhi-says-maldives-remains-an-important-ally/articleshow/137233144.cms",
-   "at": "2027-01-01T19:08:31+00:00"
-  },
-  {
-   "id": "e044c17659b4",
-   "topic": "Science",
-   "title": "Kashmir avalanches kill at least 72 people",
-   "text": "The death toll is expected to go up as rescue operations continue at the remote village in…",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-   "at": "2027-01-01T18:29:39+00:00"
   },
   {
    "id": "141e9de57286",
@@ -317,15 +389,6 @@
    "at": "2027-01-01T17:58:50+00:00"
   },
   {
-   "id": "a764d40cb29d",
-   "topic": "Sport",
-   "title": "Man Utd face stiff Brighton test as Liverpool eye second spot",
-   "text": "Inspired by a rejuvenated Marcus Rashford, United have beaten Nottingham Forest and…",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/sport/football/man-utd-face-stiff-brighton-test-as-liverpool-eye-second-spot/article71881420.ece",
-   "at": "2027-01-01T17:54:50+00:00"
-  },
-  {
    "id": "bea80968eec1",
    "topic": "Science",
    "title": "The Guardian view on early-onset cancer: a medical mystery and a societal wake-up call",
@@ -333,15 +396,6 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/commentisfree/2027/jan/01/the-guardian-view-on-early-onset-cancer-a-medical-mystery-and-a-societal-wake-up-call",
    "at": "2027-01-01T17:30:25+00:00"
-  },
-  {
-   "id": "4dd6a13d4c03",
-   "topic": "Sport",
-   "title": "'Telling it affects his life': Shami keeps Sooryavanshi's batting flaws secret",
-   "text": "When asked what technical areas of Sooryavanshi's batting could be targeted by bowlers…",
-   "source": "Times of India",
-   "url": "https://timesofindia.indiatimes.com/sports/cricket/news/telling-it-affects-his-life-mohammed-shami-keeps-sooryavanshis-batting-flaws-secret-says-career-should-not-suffer/articleshow/137229107.cms",
-   "at": "2027-01-01T17:10:56+00:00"
   },
   {
    "id": "5090f6b18d17",
@@ -362,13 +416,13 @@
    "at": "2027-01-01T16:49:34+00:00"
   },
   {
-   "id": "12ecaa851381",
-   "topic": "Sport",
-   "title": "'They look up to Virat and Rohit': Kanitkar on senior duo's influence on youngsters",
-   "text": "India coach Hrishikesh Kanitkar said Virat Kohli and Rohit Sharma shape younger players…",
-   "source": "Times of India",
-   "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-zimbabwe/they-look-up-to-virat-and-rohit-indias-batting-coach-on-how-veteran-duo-continues-to-inspire-next-generation/articleshow/137228782.cms",
-   "at": "2027-01-01T16:14:56+00:00"
+   "id": "3905a463ed34",
+   "topic": "Business",
+   "title": "Pawan Hans plans fixed wing foray next fiscal; eyes ₹2,500-crore turnover in five years",
+   "text": "The Pawan Hans Board gives in-principle approval for the proposed aircraft venture; Prime…",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/business/Industry/pawan-hans-plans-fixed-wing-foray-next-fiscal-eyes-2500-crore-turnover-in-five-years/article71876787.ece",
+   "at": "2027-01-01T16:23:38+00:00"
   },
   {
    "id": "e7a793a7ae5a",
@@ -387,51 +441,6 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/science/2027/jan/01/a-hidden-gem-quadrantid-meteor-shower-set-to-peak-on-sunday-night",
    "at": "2027-01-01T16:03:57+00:00"
-  },
-  {
-   "id": "3a5f35fc66df",
-   "topic": "Business",
-   "title": "New Rs 100 notes to have glossy finish as RBI adds protective varnish",
-   "text": "The Reserve Bank of India will issue Rs 100 banknotes with varnish in existing design.",
-   "source": "Times of India",
-   "url": "https://timesofindia.indiatimes.com/business/india-business/rbi-to-introduce-varnished-rs-100-notes-to-protect-against-dirt-moisture-and-extreme-weather/articleshow/137228743.cms",
-   "at": "2027-01-01T16:00:01+00:00"
-  },
-  {
-   "id": "73bd4fa9fe56",
-   "topic": "Business",
-   "title": "Avenue Supermarts Q3 results: DMart to declare December quarter earnings on January 9; stock down 41% from peak",
-   "text": "Avenue Supermarts will consider its Q3FY27 results on January 9, 2027, as investors watch…",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/stock-market-news/avenue-supermarts-q3-results-dmart-to-declare-december-quarter-earnings-on-january-9-stock-down-41-from-peak-11798818257078.html",
-   "at": "2027-01-01T15:52:24+00:00"
-  },
-  {
-   "id": "d6ac0aa9de46",
-   "topic": "Business",
-   "title": "NMDC iron ore output rose 19.5% to 44 MT upto Q3",
-   "text": "“We remain focused on strengthening evacuation efficiencies to match our robust production…",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/business/Economy/nmdc-iron-ore-output-rose-195-to-44-mt-upto-q3/article71881030.ece",
-   "at": "2027-01-01T15:44:13+00:00"
-  },
-  {
-   "id": "8b7e0055659d",
-   "topic": "Business",
-   "title": "Rupee ends 2027’s first session weaker at 93.55 as crude, dollar weigh",
-   "text": "“Overall, the rupee ended marginally weaker, with the strong dollar and elevated crude…",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/business/markets/rupee-closes-first-trading-session-of-2027-down-10-paise-at-9356/article71879984.ece",
-   "at": "2027-01-01T15:30:20+00:00"
-  },
-  {
-   "id": "acd3f4b83330",
-   "topic": "Business",
-   "title": "IRDAI proposes product, claim, grievance redressal reforms",
-   "text": "From simplifying and standardised policy wordings, coverage and exclusions, enabling…",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/business/irdai-proposes-product-claim-grievance-redressal-reforms/article71880581.ece",
-   "at": "2027-01-01T15:27:47+00:00"
   },
   {
    "id": "d78118109f33",
@@ -477,15 +486,6 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/technology/video/2027/jan/01/black-box-the-chatbots-the-line-episode-5",
    "at": "2027-01-01T14:00:22+00:00"
-  },
-  {
-   "id": "04141f8762e7",
-   "topic": "Tech",
-   "title": "Xiaomi 18 Pro Roundup: Expected Price, Launch Date, Specifications, and Features",
-   "text": "The Xiaomi 18 Pro will bring a 6.4-inch Xiaomi Privacy Display, a secondary AMOLED screen…",
-   "source": "Gadgets 360",
-   "url": "https://www.gadgets360.com/mobiles/features/xiaomi-18-pro-roundup-expected-price-launch-date-specifications-features-12522969",
-   "at": "2027-01-01T12:30:45+00:00"
   },
   {
    "id": "249d2a476caa",
@@ -537,19 +537,19 @@
   {
    "source": "The Hindu",
    "topic": "India",
-   "stories": 43,
+   "stories": 45,
    "error": null
   },
   {
    "source": "The Hindu",
    "topic": "Business",
-   "stories": 18,
+   "stories": 21,
    "error": null
   },
   {
    "source": "The Hindu",
    "topic": "Sport",
-   "stories": 9,
+   "stories": 11,
    "error": null
   },
   {
@@ -561,13 +561,13 @@
   {
    "source": "NDTV",
    "topic": "India",
-   "stories": 20,
+   "stories": 19,
    "error": null
   },
   {
    "source": "NDTV",
    "topic": "World",
-   "stories": 20,
+   "stories": 19,
    "error": null
   },
   {
@@ -579,13 +579,13 @@
   {
    "source": "Gadgets 360",
    "topic": "Tech",
-   "stories": 6,
+   "stories": 7,
    "error": null
   },
   {
    "source": "Times of India",
    "topic": "India",
-   "stories": 8,
+   "stories": 9,
    "error": null
   },
   {
@@ -597,7 +597,7 @@
   {
    "source": "Times of India",
    "topic": "Business",
-   "stories": 14,
+   "stories": 15,
    "error": null
   },
   {
@@ -609,13 +609,13 @@
   {
    "source": "Hindustan Times",
    "topic": "India",
-   "stories": 89,
+   "stories": 88,
    "error": null
   },
   {
    "source": "Hindustan Times",
    "topic": "World",
-   "stories": 36,
+   "stories": 42,
    "error": null
   },
   {
@@ -627,7 +627,7 @@
   {
    "source": "BBC",
    "topic": "World",
-   "stories": 16,
+   "stories": 13,
    "error": null
   },
   {
@@ -645,13 +645,13 @@
   {
    "source": "The Guardian",
    "topic": "World",
-   "stories": 26,
+   "stories": 27,
    "error": null
   },
   {
    "source": "The Guardian",
    "topic": "Tech",
-   "stories": 9,
+   "stories": 10,
    "error": null
   },
   {
@@ -663,13 +663,13 @@
   {
    "source": "Al Jazeera",
    "topic": "World",
-   "stories": 24,
+   "stories": 23,
    "error": null
   },
   {
    "source": "TechCrunch",
    "topic": "Tech",
-   "stories": 3,
+   "stories": 2,
    "error": null
   }
  ]
